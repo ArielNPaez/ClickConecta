@@ -1,4 +1,4 @@
- tailwind.config = {
+        tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
@@ -25,20 +25,7 @@
             }
         }
 
-
-        const CONFIG_CLICKCONECTA = {
-            // Tu número de WhatsApp con código de país (Argentina: 549 + 2901 + número sin 15)
-            whatsappNumero: "5493815454742",
-            mensajeInicial: "Hola Ariel! Vi tu web de ClickConecta y quiero consultar por el desarrollo de mi marca y página web.",
-            // Ruta de tu foto en tu espacio de trabajo (subila a tu repo de GitHub como 'ariel-workspace.jpg')
-            rutaFotoWorkspace: "./images/ariel-workspace.jpeg",
-            // Tu correo y GitHub
-            email: "contacto@clickconecta.net",
-            githubUrl: "https://github.com/arielnpaez",
-            dominio: "clickconecta.net"
-        };
-
-       document.addEventListener('DOMContentLoaded', () => {
+        document.addEventListener('DOMContentLoaded', () => {
             // 1. Configurar enlaces globales de WhatsApp, Email y GitHub desde CONFIG_CLICKCONECTA
             const waUrl = `https://wa.me/${CONFIG_CLICKCONECTA.whatsappNumero}?text=${encodeURIComponent(CONFIG_CLICKCONECTA.mensajeInicial)}`;
             document.querySelectorAll('[data-wa-link]').forEach(link => {
@@ -58,42 +45,7 @@
                 githubLink.href = CONFIG_CLICKCONECTA.githubUrl;
             }
 
-            // 2. Configurar ruta inicial de foto de Ariel en ambos contenedores
-            const heroImg = document.getElementById('hero-ariel-img');
-            const aboutImg = document.getElementById('about-ariel-img');
-            if (CONFIG_CLICKCONECTA.rutaFotoWorkspace) {
-                if (heroImg) heroImg.src = CONFIG_CLICKCONECTA.rutaFotoWorkspace;
-                if (aboutImg) aboutImg.src = CONFIG_CLICKCONECTA.rutaFotoWorkspace;
-            }
-
-            // 3. Permitir previsualizar la foto real de Ariel en ambos espacios simultáneamente
-            function aplicarFotoLocal(file) {
-                if (!file) return;
-                const reader = new FileReader();
-                reader.onload = (ev) => {
-                    const dataUrl = ev.target.result;
-                    if (heroImg) {
-                        heroImg.src = dataUrl;
-                        heroImg.style.display = 'block';
-                        const fb1 = document.getElementById('hero-workspace-fallback');
-                        if (fb1) fb1.classList.add('hidden');
-                    }
-                    if (aboutImg) {
-                        aboutImg.src = dataUrl;
-                        aboutImg.style.display = 'block';
-                        const fb2 = document.getElementById('about-workspace-fallback');
-                        if (fb2) fb2.classList.add('hidden');
-                    }
-                };
-                reader.readAsDataURL(file);
-            }
-
-            const upload1 = document.getElementById('upload-ariel-photo');
-            const upload2 = document.getElementById('upload-ariel-photo-2');
-            if (upload1) upload1.addEventListener('change', (e) => aplicarFotoLocal(e.target.files[0]));
-            if (upload2) upload2.addEventListener('change', (e) => aplicarFotoLocal(e.target.files[0]));
-
-            // 4. Formulario Generador de Mensaje Personalizado para WhatsApp
+            // 2. Formulario Generador de Mensaje Personalizado para WhatsApp
             const waForm = document.getElementById('whatsapp-builder-form');
             if (waForm) {
                 waForm.addEventListener('submit', (e) => {
@@ -112,7 +64,7 @@
                 });
             }
 
-            // 5. Menú Móvil Toggle
+            // 3. Menú Móvil Toggle
             const mobileBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             if (mobileBtn && mobileMenu) {
@@ -124,7 +76,7 @@
                 });
             }
 
-            // 6. Animación Reveal al hacer scroll
+            // 4. Animación Reveal al hacer scroll
             const reveals = document.querySelectorAll('.reveal');
             const revealOnScroll = () => {
                 const windowHeight = window.innerHeight;
@@ -138,7 +90,7 @@
             window.addEventListener('scroll', revealOnScroll);
             revealOnScroll();
 
-            // 7. Canvas de partículas conectadas en Cyan Eléctrico (#00D2FF)
+            // 5. Canvas de partículas conectadas en Cyan Eléctrico (#00D2FF)
             iniciarCanvasNodos();
         });
 
