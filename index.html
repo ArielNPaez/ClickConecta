@@ -5,134 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ClickConecta | Ariel Páez — Desarrollo Web, Marca & Estrategia con IA</title>
     <meta name="description" content="Transformo tu idea desde cero en una marca completa y una web profesional que vende. Desarrollo web, branding, marketing e ingeniería de prompts por Ariel Páez en Ushuaia.">
-    
-    <!-- Favicon SVG Vectorial Inline con identidad ClickConecta (#00D2FF y #2563EB) -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300D2FF'/%3E%3Cstop offset='100%25' stop-color='%232563EB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230B1120'/%3E%3Cpath d='M32 12a20 20 0 1 0 14.1 34.1' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 19a13 13 0 1 0 9.2 22.2' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='16' r='3' fill='%2300D2FF'/%3E%3Cpath d='M32 32 L50 39 L42 43 L38 51 Z' fill='%2300D2FF' stroke='%23FFFFFF' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E">
-
-    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Inter"', 'sans-serif'],
-                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        mono: ['"JetBrains Mono"', 'monospace'],
-                    },
-                    colors: {
-                        navy: {
-                            950: '#070B14',
-                            900: '#0B1120', // Fondo principal
-                            850: '#0F172A', // Secciones alternas
-                            800: '#131C31', // Tarjetas
-                        },
-                        electric: '#00D2FF', // Cyan Eléctrico
-                        conecta: '#2563EB',  // Azul Conecta
-                    },
-                    boxShadow: {
-                        'glow': '0 0 35px -5px rgba(0, 210, 255, 0.22)',
-                        'glow-blue': '0 10px 30px -5px rgba(37, 99, 235, 0.35)',
-                        'card-dark': '0 20px 40px -15px rgba(0, 0, 0, 0.5)',
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        /* Estilos personalizados para la identidad visual oscura y tecnológica de ClickConecta */
-        body {
-            background-color: #0B1120;
-            color: #FFFFFF;
-            overflow-x: hidden;
-        }
-
-        h1, h2, h3, h4, .font-heading {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-
-        /* Degradado característico Cyan Eléctrico -> Azul Conecta */
-        .text-gradient-brand {
-            background: linear-gradient(135deg, #00D2FF 0%, #2563EB 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .bg-gradient-brand {
-            background: linear-gradient(135deg, #00D2FF 0%, #2563EB 100%);
-        }
-
-        /* Borde luminoso sutil */
-        .border-glow {
-            border: 1px solid rgba(30, 41, 59, 0.9);
-            transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .border-glow:hover {
-            border-color: rgba(0, 210, 255, 0.45);
-            box-shadow: 0 15px 35px -10px rgba(0, 210, 255, 0.14);
-        }
-
-        /* Animación flotante suave */
-        @keyframes floatSlow {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-6px); }
-        }
-        .animate-float {
-            animation: floatSlow 4.5s ease-in-out infinite;
-        }
-
-        /* Revelado suave al hacer scroll */
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Canvas de nodos conectados en el Hero */
-        #network-canvas {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* Patrón de grilla tecnológica muy sutil */
-        .bg-tech-grid {
-            background-image: radial-gradient(rgba(0, 210, 255, 0.08) 1px, transparent 1px);
-            background-size: 28px 28px;
-        }
-    </style>
+    <link rel="stylesheet" href="./assets/styles.css">
 </head>
-<body class="antialiased selection:bg-electric selection:text-navy-900">
 
-    <!-- =====================================================================
-         CONFIGURACIÓN CENTRALIZADA (EDITAR AQUÍ TUS DATOS EN SEGUNDOS)
-         ===================================================================== -->
-    <script>
-        const CONFIG_CLICKCONECTA = {
-            // Tu número de WhatsApp con código de país (Argentina: 549 + 2901 + número sin 15)
-            whatsappNumero: "5492901491740",
-            mensajeInicial: "Hola Ariel! Vi tu web de ClickConecta y quiero consultar por el desarrollo de mi marca y página web.",
-            // Ruta de tu foto en tu espacio de trabajo (subila a tu repo de GitHub como 'ariel-workspace.jpg')
-            rutaFotoWorkspace: "./ariel-workspace.jpg",
-            // Tu correo y GitHub
-            email: "contacto@clickconecta.net",
-            githubUrl: "https://github.com/arielnpaez",
-            dominio: "clickconecta.net"
-        };
-    </script>
+<body class="antialiased selection:bg-electric selection:text-navy-900">
 
     <!-- =====================================================================
          NAVBAR FIJO CON GLASSMORPHISM Y LOGO VECTORIAL CLICKCONECTA
@@ -289,7 +170,7 @@
                             <div class="relative aspect-[4/4.6] rounded-xl overflow-hidden bg-navy-900 border border-slate-800">
                                 <!-- Imagen real de Ariel en su espacio de trabajo (si existe el archivo local o cargado) -->
                                 <img id="hero-ariel-img" 
-                                     src="./Images/foto-yo.jpeg"
+                                     src="./ariel-workspace.jpg" 
                                      alt="Ariel Páez programando desde su notebook en su espacio de trabajo con el logo de ClickConecta"
                                      onerror="this.style.display='none'; document.getElementById('hero-workspace-fallback').classList.remove('hidden');"
                                      class="w-full h-full object-cover object-center">
@@ -349,7 +230,7 @@
                                             Ariel Páez
                                         </p>
                                         <p class="text-xs text-electric font-medium mt-0.5">
-                                            Desarrollador Web • Ushuaia, Argentina
+                                            Desarrollador Web Full-Stack • Ushuaia, Argentina
                                         </p>
                                     </div>
                                     <span class="px-2.5 py-1 rounded-lg bg-conecta/20 border border-conecta/40 text-electric font-mono text-[11px] font-bold shrink-0">
@@ -357,13 +238,6 @@
                                     </span>
                                 </div>
                             </div>
-
-                            <!-- Barra inferior discreta para previsualizar/cargar la foto real de Ariel -->
-                            <div class="mt-3 px-1 flex items-center justify-between text-xs">
-                                <span class="text-slate-400 flex items-center gap-1.5">
-                                    <svg class="w-3.5 h-3.5 text-electric" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                    Ushuaia, Tierra del Fuego
-                                </span>
 
                         <!-- Badge flotante de conversión -->
                         <div class="hidden sm:flex items-center gap-3 bg-navy-850 border border-slate-700 shadow-glow rounded-xl p-3.5 absolute -bottom-5 -left-6 animate-float">
@@ -813,17 +687,11 @@
                                     <div class="my-auto space-y-4">
                                         <div class="p-4 rounded-xl bg-navy-850 border border-slate-700/80">
                                             <p class="text-xs font-mono text-electric mb-1">// Setup diario</p>
-                                            <p class="text-sm font-bold text-white">Notebook + Segunda Pantalla + Mate</p>
                                             <p class="text-xs text-slate-400 mt-1">
                                                 Programando cada proyecto desde casa con foco total en los objetivos de cada cliente.
                                             </p>
                                         </div>
-                                        <div class="p-4 rounded-xl bg-conecta/10 border border-conecta/30">
-                                            <p class="text-xs font-semibold text-white mb-1">¿Querés ver tu foto real aquí?</p>
-                                            <p class="text-xs text-slate-300">
-                                                Guardá tu imagen como <code class="text-electric font-mono">ariel-workspace.jpg</code> junto a este archivo o probala ahora mismo con el botón de abajo.
-                                            </p>
-                                        </div>
+
                                     </div>
 
                                     <div class="text-xs text-slate-400 font-mono border-t border-slate-800 pt-3">
@@ -837,10 +705,6 @@
                                 <span class="text-xs text-slate-300 font-medium truncate">
                                     Foto real en mi escritorio
                                 </span>
-                                <label for="upload-ariel-photo-2" class="cursor-pointer inline-flex items-center gap-1.5 bg-conecta/20 hover:bg-conecta text-electric hover:text-white text-xs font-bold px-3 py-1.5 rounded-lg transition-colors shrink-0">
-                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                                    <span>Probar foto</span>
-                                </label>
                                 <input type="file" id="upload-ariel-photo-2" accept="image/*" class="hidden">
                             </div>
                         </div>
@@ -1076,176 +940,7 @@
         <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
         <span class="hidden sm:inline font-extrabold text-sm pr-1">WhatsApp</span>
     </a>
+    <script src="./assets/script.js"></script>
 
-    <!-- =====================================================================
-         JAVASCRIPT: INTERACTIVIDAD, PREVISUALIZACIÓN DE FOTO Y WHATSAPP
-         ===================================================================== -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // 1. Configurar enlaces globales de WhatsApp, Email y GitHub desde CONFIG_CLICKCONECTA
-            const waUrl = `https://wa.me/${CONFIG_CLICKCONECTA.whatsappNumero}?text=${encodeURIComponent(CONFIG_CLICKCONECTA.mensajeInicial)}`;
-            document.querySelectorAll('[data-wa-link]').forEach(link => {
-                link.setAttribute('href', waUrl);
-                link.setAttribute('target', '_blank');
-                link.setAttribute('rel', 'noopener noreferrer');
-            });
-
-            const emailLink = document.getElementById('contact-email-link');
-            if (emailLink && CONFIG_CLICKCONECTA.email) {
-                emailLink.href = `mailto:${CONFIG_CLICKCONECTA.email}`;
-                emailLink.textContent = CONFIG_CLICKCONECTA.email;
-            }
-
-            const githubLink = document.getElementById('contact-github-link');
-            if (githubLink && CONFIG_CLICKCONECTA.githubUrl) {
-                githubLink.href = CONFIG_CLICKCONECTA.githubUrl;
-            }
-
-            // 2. Configurar ruta inicial de foto de Ariel en ambos contenedores
-            const heroImg = document.getElementById('hero-ariel-img');
-            const aboutImg = document.getElementById('about-ariel-img');
-            if (CONFIG_CLICKCONECTA.rutaFotoWorkspace) {
-                if (heroImg) heroImg.src = CONFIG_CLICKCONECTA.rutaFotoWorkspace;
-                if (aboutImg) aboutImg.src = CONFIG_CLICKCONECTA.rutaFotoWorkspace;
-            }
-
-            // 3. Permitir previsualizar la foto real de Ariel en ambos espacios simultáneamente
-            function aplicarFotoLocal(file) {
-                if (!file) return;
-                const reader = new FileReader();
-                reader.onload = (ev) => {
-                    const dataUrl = ev.target.result;
-                    if (heroImg) {
-                        heroImg.src = dataUrl;
-                        heroImg.style.display = 'block';
-                        const fb1 = document.getElementById('hero-workspace-fallback');
-                        if (fb1) fb1.classList.add('hidden');
-                    }
-                    if (aboutImg) {
-                        aboutImg.src = dataUrl;
-                        aboutImg.style.display = 'block';
-                        const fb2 = document.getElementById('about-workspace-fallback');
-                        if (fb2) fb2.classList.add('hidden');
-                    }
-                };
-                reader.readAsDataURL(file);
-            }
-
-            const upload1 = document.getElementById('upload-ariel-photo');
-            const upload2 = document.getElementById('upload-ariel-photo-2');
-            if (upload1) upload1.addEventListener('change', (e) => aplicarFotoLocal(e.target.files[0]));
-            if (upload2) upload2.addEventListener('change', (e) => aplicarFotoLocal(e.target.files[0]));
-
-            // 4. Formulario Generador de Mensaje Personalizado para WhatsApp
-            const waForm = document.getElementById('whatsapp-builder-form');
-            if (waForm) {
-                waForm.addEventListener('submit', (e) => {
-                    e.preventDefault();
-                    const nombre = document.getElementById('client-name').value.trim();
-                    const tipo = document.getElementById('project-type').value;
-                    const detalle = document.getElementById('project-detail').value.trim();
-
-                    let texto = `Hola Ariel! Soy *${nombre}*. Vi tu web de ClickConecta y me interesa cotizar: *${tipo}*.`;
-                    if (detalle) {
-                        texto += `\n\nDetalles de mi proyecto: ${detalle}`;
-                    }
-
-                    const customWaUrl = `https://wa.me/${CONFIG_CLICKCONECTA.whatsappNumero}?text=${encodeURIComponent(texto)}`;
-                    window.open(customWaUrl, '_blank', 'noopener,noreferrer');
-                });
-            }
-
-            // 5. Menú Móvil Toggle
-            const mobileBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            if (mobileBtn && mobileMenu) {
-                mobileBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
-                });
-                mobileMenu.querySelectorAll('a').forEach(a => {
-                    a.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-                });
-            }
-
-            // 6. Animación Reveal al hacer scroll
-            const reveals = document.querySelectorAll('.reveal');
-            const revealOnScroll = () => {
-                const windowHeight = window.innerHeight;
-                reveals.forEach(el => {
-                    const elementTop = el.getBoundingClientRect().top;
-                    if (elementTop < windowHeight - 60) {
-                        el.classList.add('active');
-                    }
-                });
-            };
-            window.addEventListener('scroll', revealOnScroll);
-            revealOnScroll();
-
-            // 7. Canvas de partículas conectadas en Cyan Eléctrico (#00D2FF)
-            iniciarCanvasNodos();
-        });
-
-        function iniciarCanvasNodos() {
-            const canvas = document.getElementById('network-canvas');
-            if (!canvas) return;
-            const ctx = canvas.getContext('2d');
-            let width, height, particles;
-
-            function resize() {
-                width = canvas.width = canvas.parentElement.offsetWidth;
-                height = canvas.height = canvas.parentElement.offsetHeight;
-                crearParticulas();
-            }
-
-            function crearParticulas() {
-                const count = Math.min(Math.floor(width / 32), 40);
-                particles = [];
-                for (let i = 0; i < count; i++) {
-                    particles.push({
-                        x: Math.random() * width,
-                        y: Math.random() * height,
-                        vx: (Math.random() - 0.5) * 0.45,
-                        vy: (Math.random() - 0.5) * 0.45,
-                        r: Math.random() * 2 + 1.2
-                    });
-                }
-            }
-
-            function animate() {
-                ctx.clearRect(0, 0, width, height);
-                for (let i = 0; i < particles.length; i++) {
-                    const p = particles[i];
-                    p.x += p.vx;
-                    p.y += p.vy;
-
-                    if (p.x < 0 || p.x > width) p.vx *= -1;
-                    if (p.y < 0 || p.y > height) p.vy *= -1;
-
-                    ctx.beginPath();
-                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                    ctx.fillStyle = 'rgba(0, 210, 255, 0.35)';
-                    ctx.fill();
-
-                    for (let j = i + 1; j < particles.length; j++) {
-                        const p2 = particles[j];
-                        const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
-                        if (dist < 140) {
-                            ctx.beginPath();
-                            ctx.moveTo(p.x, p.y);
-                            ctx.lineTo(p2.x, p2.y);
-                            ctx.strokeStyle = `rgba(0, 210, 255, ${0.16 * (1 - dist / 140)})`;
-                            ctx.lineWidth = 1;
-                            ctx.stroke();
-                        }
-                    }
-                }
-                requestAnimationFrame(animate);
-            }
-
-            window.addEventListener('resize', resize);
-            resize();
-            animate();
-        }
-    </script>
 </body>
 </html>
