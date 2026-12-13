@@ -24,10 +24,81 @@
                 }
             }
         }
+        // Número de WhatsApp de ClickConecta (549 + código de área + número sin 15)
+        const WHATSAPP_NUMBER = "5493815454742";
+        const WHATSAPP_DEFAULT_MSG = "Hola Ariel! Visité la web de ClickConecta y quiero consultar por un proyecto digital.";
+
+        // Referencia cambiaria: Dólar Oficial Banco Nación Argentina (BNA Venta)
+        const BNA_OFICIAL_VENTA_ARS = 1655;
+        const BNA_FECHA_ACTUALIZACION = "13/12/2026";
+
+        // Datos de contacto
+        const STUDIO_EMAIL = "arielnpaez@gmail.com";
+        const STUDIO_GITHUB = "arielnpaez@gmail.com";
+
+        // Función para preseleccionar un servicio desde cualquier botón y bajar al cotizador
+        function seleccionarServicio(valorServicio) {
+            const select = document.getElementById('project-type');
+            const contactoSection = document.getElementById('contacto');
+            if (select) {
+                let encontrado = false;
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value === valorServicio) {
+                        select.selectedIndex = i;
+                        encontrado = true;
+                        break;
+                    }
+                }
+                if (!encontrado) {
+                    const opt = document.createElement('option');
+                    opt.value = valorServicio;
+                    opt.text = valorServicio;
+                    select.add(opt);
+                    select.value = valorServicio;
+                }
+            }
+            if (contactoSection) {
+                contactoSection.scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    const nameInput = document.getElementById('client-name');
+                    if (nameInput) nameInput.focus();
+                }, 600);
+            }
+        }
 
         document.addEventListener('DOMContentLoaded', () => {
-            // 1. Configurar enlaces globales de WhatsApp, Email y GitHub desde CONFIG_CLICKCONECTA
-            const waUrl = `https://wa.me/${CONFIG_CLICKCONECTA.whatsappNumero}?text=${encodeURIComponent(CONFIG_CLICKCONECTA.mensajeInicial)}`;
+            // 1. Calcular conversiones orientativas de USD a ARS según BNA_OFICIAL_VENTA_ARS
+            const bnaRateEl = document.getElementById('bna-rate-display');
+            const bnaDateEl = document.getElementById('bna-date-display');
+            if (bnaRateEl) {
+                bnaRateEl.textContent = `$${BNA_OFICIAL_VENTA_ARS.toLocaleString('es-AR')} ARS`;
+            }
+            if (bnaDateEl) {
+                bnaDateEl.textContent = BNA_FECHA_ACTUALIZACION;
+            }
+
+            // Actualizar filas de servicios
+            document.querySelectorAll('#pricing-rows [data-usd]').forEach(row => {
+                const usdValue = parseFloat(row.getAttribute('data-usd'));
+                const arsTarget = row.querySelector('.ars-equiv');
+                if (!isNaN(usdValue) && arsTarget && BNA_OFICIAL_VENTA_ARS > 0) {
+                    const arsTotal = Math.round(usdValue * BNA_OFICIAL_VENTA_ARS);
+                    arsTarget.textContent = `≈ $${arsTotal.toLocaleString('es-AR')} ARS`;
+                }
+            });
+
+            // Actualizar tarjetas de mantenimiento opcional
+            document.querySelectorAll('#maintenance-cards [data-usd]').forEach(card => {
+                const usdValue = parseFloat(card.getAttribute('data-usd'));
+                const arsTarget = card.querySelector('.ars-equiv');
+                if (!isNaN(usdValue) && arsTarget && BNA_OFICIAL_VENTA_ARS > 0) {
+                    const arsTotal = Math.round(usdValue * BNA_OFICIAL_VENTA_ARS);
+                    arsTarget.textContent = `≈ $${arsTotal.toLocaleString('es-AR')} ARS (BNA Oficial)`;
+                }
+            });
+
+            // 2. Configurar enlaces globales de WhatsApp, Email y GitHub
+            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_DEFAULT_MSG)}`;
             document.querySelectorAll('[data-wa-link]').forEach(link => {
                 link.setAttribute('href', waUrl);
                 link.setAttribute('target', '_blank');
@@ -35,36 +106,36 @@
             });
 
             const emailLink = document.getElementById('contact-email-link');
-            if (emailLink && CONFIG_CLICKCONECTA.email) {
-                emailLink.href = `mailto:${CONFIG_CLICKCONECTA.email}`;
-                emailLink.textContent = CONFIG_CLICKCONECTA.email;
+            if (emailLink && STUDIO_EMAIL) {
+                emailLink.href = `mailto:${STUDIO_EMAIL}`;
+                emailLink.textContent = STUDIO_EMAIL;
             }
 
             const githubLink = document.getElementById('contact-github-link');
-            if (githubLink && CONFIG_CLICKCONECTA.githubUrl) {
-                githubLink.href = CONFIG_CLICKCONECTA.githubUrl;
+            if (githubLink && STUDIO_GITHUB) {
+                githubLink.href = STUDIO_GITHUB;
             }
 
-            // 2. Formulario Generador de Mensaje Personalizado para WhatsApp
+            // 3. Formulario Generador de Mensaje Personalizado para WhatsApp
             const waForm = document.getElementById('whatsapp-builder-form');
             if (waForm) {
                 waForm.addEventListener('submit', (e) => {
                     e.preventDefault();
                     const nombre = document.getElementById('client-name').value.trim();
-                    const tipo = document.getElementById('project-type').value;
+                    const servicio = document.getElementById('project-type').value;
                     const detalle = document.getElementById('project-detail').value.trim();
 
-                    let texto = `Hola Ariel! Soy *${nombre}*. Vi tu web de ClickConecta y me interesa cotizar: *${tipo}*.`;
+                    let texto = `Hola Ariel! Soy *${nombre}*. Visité la web de ClickConecta y quiero consultar por: *${servicio}*.`;
                     if (detalle) {
                         texto += `\n\nDetalles de mi proyecto: ${detalle}`;
                     }
 
-                    const customWaUrl = `https://wa.me/${CONFIG_CLICKCONECTA.whatsappNumero}?text=${encodeURIComponent(texto)}`;
+                    const customWaUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`;
                     window.open(customWaUrl, '_blank', 'noopener,noreferrer');
                 });
             }
 
-            // 3. Menú Móvil Toggle
+            // 4. Menú Móvil Toggle
             const mobileBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             if (mobileBtn && mobileMenu) {
@@ -76,7 +147,7 @@
                 });
             }
 
-            // 4. Animación Reveal al hacer scroll
+            // 5. Animación Reveal al hacer scroll
             const reveals = document.querySelectorAll('.reveal');
             const revealOnScroll = () => {
                 const windowHeight = window.innerHeight;
@@ -90,7 +161,7 @@
             window.addEventListener('scroll', revealOnScroll);
             revealOnScroll();
 
-            // 5. Canvas de partículas conectadas en Cyan Eléctrico (#00D2FF)
+            // 6. Canvas de partículas conectadas en Cyan Eléctrico (#00D2FF)
             iniciarCanvasNodos();
         });
 

@@ -1,5 +1,4 @@
-       /* Estilos personalizados para la identidad visual oscura y tecnológica de ClickConecta */
-        body {
+       body {
             background-color: #0B1120;
             color: #FFFFFF;
             overflow-x: hidden;
@@ -9,7 +8,6 @@
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
 
-        /* Degradado característico Cyan Eléctrico -> Azul Conecta */
         .text-gradient-brand {
             background: linear-gradient(135deg, #00D2FF 0%, #2563EB 100%);
             -webkit-background-clip: text;
@@ -20,7 +18,6 @@
             background: linear-gradient(135deg, #00D2FF 0%, #2563EB 100%);
         }
 
-        /* Borde luminoso sutil */
         .border-glow {
             border: 1px solid rgba(30, 41, 59, 0.9);
             transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
@@ -30,7 +27,6 @@
             box-shadow: 0 15px 35px -10px rgba(0, 210, 255, 0.14);
         }
 
-        /* Animación flotante suave */
         @keyframes floatSlow {
             0%, 100% { transform: translateY(0px); }
             50% { transform: translateY(-6px); }
@@ -39,7 +35,6 @@
             animation: floatSlow 4.5s ease-in-out infinite;
         }
 
-        /* Revelado suave al hacer scroll */
         .reveal {
             opacity: 0;
             transform: translateY(24px);
@@ -50,7 +45,6 @@
             transform: translateY(0);
         }
 
-        /* Canvas de nodos conectados en el Hero */
         #network-canvas {
             position: absolute;
             inset: 0;
@@ -60,7 +54,6 @@
             z-index: 0;
         }
 
-        /* Patrón de grilla tecnológica muy sutil */
         .bg-tech-grid {
             background-image: radial-gradient(rgba(0, 210, 255, 0.08) 1px, transparent 1px);
             background-size: 28px 28px;

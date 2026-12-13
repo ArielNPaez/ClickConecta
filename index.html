@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ClickConecta | Ariel Páez — Desarrollo Web, Marca & Estrategia con IA</title>
-    <meta name="description" content="Transformo tu idea desde cero en una marca completa y una web profesional que vende. Desarrollo web, branding, marketing e ingeniería de prompts por Ariel Páez en Ushuaia.">
+    <title>ClickConecta | Estudio Digital de Ariel Páez — Web, Marca &amp; Estrategia con IA</title>
+    <meta name="description" content="ClickConecta es un estudio digital argentino que acompaña a emprendedores, comercios, profesionales, pequeñas empresas y organizaciones de todo el mundo con atención y gestión 100% remota.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300D2FF'/%3E%3Cstop offset='100%25' stop-color='%232563EB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230B1120'/%3E%3Cpath d='M32 12a20 20 0 1 0 14.1 34.1' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 19a13 13 0 1 0 9.2 22.2' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='16' r='3' fill='%2300D2FF'/%3E%3Cpath d='M32 32 L50 39 L42 43 L38 51 Z' fill='%2300D2FF' stroke='%23FFFFFF' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,23 +15,6 @@
 <body class="antialiased selection:bg-electric selection:text-navy-900">
 
     <!-- =====================================================================
-         CONFIGURACIÓN CENTRALIZADA (EDITAR AQUÍ TUS DATOS EN SEGUNDOS)
-         ===================================================================== -->
-    <script>
-        const CONFIG_CLICKCONECTA = {
-            // Tu número de WhatsApp con código de país (Argentina: 549 + 2901 + número sin 15)
-            whatsappNumero: "5493815454742",
-            mensajeInicial: "Hola Ariel! Vi tu web de ClickConecta y quiero consultar por el desarrollo de mi marca y página web.",
-            // Ruta exacta de tu foto en tu repositorio de GitHub
-            rutaFotoWorkspace: "./ariel-workspace.jpeg",
-            // Tu correo y GitHub
-            email: "arielnpaez@gmail.com",
-            githubUrl: "https://arielnpaez.github.io/ClickConecta/",
-            dominio: "https://arielnpaez.github.io/ClickConecta/"
-        };
-    </script>
-
-    <!-- =====================================================================
          NAVBAR FIJO CON GLASSMORPHISM Y LOGO VECTORIAL CLICKCONECTA
          ===================================================================== -->
     <header class="sticky top-0 z-50 bg-navy-900/85 backdrop-blur-xl border-b border-slate-800/80">
@@ -40,7 +23,6 @@
                 
                 <!-- Logotipo Principal Vectorial SVG ClickConecta -->
                 <a href="#" class="flex items-center gap-3 group focus:outline-none">
-                    <!-- Isotipo SVG: Ondas de circuito + Cursor haciendo clic -->
                     <svg class="w-10 h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                         <defs>
                             <linearGradient id="logoGradNav" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
@@ -48,18 +30,13 @@
                                 <stop offset="100%" stop-color="#2563EB"/>
                             </linearGradient>
                         </defs>
-                        <!-- Arco exterior -->
                         <path d="M31 10C19.402 10 10 19.402 10 31C10 42.598 19.402 52 31 52C36.8 52 42.05 49.65 45.85 45.85" stroke="url(#logoGradNav)" stroke-width="4.2" stroke-linecap="round"/>
-                        <!-- Arco medio -->
                         <path d="M31 17.5C23.544 17.5 17.5 23.544 17.5 31C17.5 38.456 23.544 44.5 31 44.5C34.4 44.5 37.5 43.25 39.88 41.18" stroke="url(#logoGradNav)" stroke-width="3.8" stroke-linecap="round"/>
-                        <!-- Arco interior -->
                         <path d="M31 24.5C27.41 24.5 24.5 27.41 24.5 31C24.5 34.59 27.41 37.5 31 37.5" stroke="#00D2FF" stroke-width="3.5" stroke-linecap="round"/>
-                        <!-- Nodos de conexión -->
                         <line x1="36.5" y1="25.5" x2="46" y2="16" stroke="#00D2FF" stroke-width="3" stroke-linecap="round"/>
                         <circle cx="48" cy="14" r="3.5" stroke="#00D2FF" stroke-width="2.6" fill="#0B1120"/>
                         <line x1="41" y1="30" x2="50" y2="30" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
                         <circle cx="53" cy="30" r="3.2" stroke="#2563EB" stroke-width="2.6" fill="#0B1120"/>
-                        <!-- Cursor haciendo clic -->
                         <path d="M32 32L51 39.5L42.5 43.2L38.8 51.8L32 32Z" fill="url(#logoGradNav)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
                     </svg>
 
@@ -68,24 +45,25 @@
                             Click<span class="text-electric">Conecta</span>
                         </span>
                         <span class="text-[10px] font-semibold tracking-[0.16em] text-slate-400 uppercase mt-1">
-                            DESARROLLO WEB • ARIEL PÁEZ
+                            ESTUDIO DIGITAL • ARIEL PÁEZ
                         </span>
                     </div>
                 </a>
 
-                <!-- Enlaces de navegación (Escritorio) -->
+                <!-- Enlaces de navegación (Escritorio - Orden persuasivo) -->
                 <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
                     <a href="#servicios" class="hover:text-electric transition-colors">Servicios</a>
-                    <a href="#caso-la-herencia" class="hover:text-electric transition-colors">Branding &amp; IA</a>
+                    <a href="#caso-la-herencia" class="hover:text-electric transition-colors">Caso de Éxito</a>
                     <a href="#proyectos" class="hover:text-electric transition-colors">Proyectos</a>
+                    <a href="#proceso" class="hover:text-electric transition-colors">Proceso</a>
                     <a href="#sobre-mi" class="hover:text-electric transition-colors">Sobre Mí</a>
-                    <a href="#contacto" class="hover:text-electric transition-colors">Contacto</a>
+                    <a href="#planes" class="hover:text-electric transition-colors">Planes</a>
                 </nav>
 
-                <!-- Botón CTA Agendar Consulta -->
+                <!-- Botón CTA Directo -->
                 <div class="hidden sm:flex items-center gap-3">
-                    <a href="#contacto" class="inline-flex items-center gap-2 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-sm px-5 py-2.5 rounded-xl transition-all duration-300 shadow-glow-blue">
-                        <span>Agendar Consulta</span>
+                    <a href="#" data-wa-link class="inline-flex items-center gap-2 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-sm px-5 py-2.5 rounded-xl transition-all duration-300 shadow-glow-blue">
+                        <span>Hablemos</span>
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
                     </a>
                 </div>
@@ -101,11 +79,12 @@
 
         <!-- Menú Desplegable Móvil -->
         <div id="mobile-menu" class="hidden lg:hidden bg-navy-850 border-b border-slate-800 px-4 pt-3 pb-6 space-y-2">
-            <a href="#servicios" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Servicios Integrales</a>
+            <a href="#servicios" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Servicios &amp; Soluciones</a>
             <a href="#caso-la-herencia" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Caso de Éxito: La Herencia</a>
-            <a href="#proyectos" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Proyectos Reales</a>
+            <a href="#proyectos" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Proyectos en Vivo</a>
+            <a href="#proceso" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Proceso de Trabajo</a>
             <a href="#sobre-mi" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Sobre Mí (Ariel Páez)</a>
-            <a href="#contacto" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Contacto</a>
+            <a href="#planes" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Inversión &amp; Planes</a>
             <div class="pt-3">
                 <a href="#" data-wa-link class="w-full flex items-center justify-center gap-2 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold py-3 px-4 rounded-xl transition-colors">
                     <span>Hablemos por WhatsApp</span>
@@ -115,10 +94,9 @@
     </header>
 
     <!-- =====================================================================
-         HERO SECTION DE ALTO IMPACTO (PROPUESTA DE VALOR)
+         1. HERO SECTION: POSICIONAMIENTO GLOBAL + IDENTIDAD HUMANA
          ===================================================================== -->
     <section class="relative pt-14 pb-20 lg:pt-20 lg:pb-28 overflow-hidden border-b border-slate-800/80 bg-tech-grid">
-        <!-- Halo luminoso ambiental -->
         <div class="absolute -top-32 -left-32 w-96 h-96 bg-conecta/20 rounded-full blur-[120px] pointer-events-none"></div>
         <div class="absolute top-1/3 -right-32 w-96 h-96 bg-electric/15 rounded-full blur-[130px] pointer-events-none"></div>
 
@@ -128,26 +106,25 @@
         <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
                 
-                <!-- Columna Izquierda: Mensaje Persuasivo -->
+                <!-- Columna Izquierda: Slogan y Propuesta de Valor -->
                 <div class="lg:col-span-7 text-left">
-                    <!-- Badge de Disponibilidad -->
                     <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-navy-850/90 border border-slate-700/80 text-xs sm:text-sm font-semibold text-slate-200 mb-6 shadow-sm">
                         <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-electric opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-electric"></span>
                         </span>
-                        <span>Desarrollo Web • Branding desde Cero • Marketing &amp; IA</span>
+                        <span>Estudio Digital Argentino • Atención y Gestión 100% Remota al Mundo</span>
                     </div>
 
-                    <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-extrabold text-white tracking-tight leading-[1.12] mb-6">
-                        De una idea inicial a una <span class="text-gradient-brand">marca completa y una web que vende</span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-[50px] font-extrabold text-white tracking-tight leading-[1.12] mb-6">
+                        De una idea inicial a una <span class="text-gradient-brand">marca sólida y una presencia digital que vende</span>
                     </h1>
 
                     <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8 max-w-2xl">
-                        ¿Tenés solo la idea de un negocio pero todavía no tenés nombre, logo ni página? Te acompaño desde cero combinando <strong class="text-white">desarrollo web a medida, identidad de marca, marketing digital e ingeniería de prompts con IA</strong> para lanzar tu proyecto con nivel profesional.
+                        <strong class="text-white">ClickConecta</strong> es un estudio digital argentino que acompaña a emprendedores, comercios, profesionales, pequeñas empresas y organizaciones de todo el mundo a mejorar su <strong class="text-electric">presencia, comunicación y operación digital</strong>, con atención y gestión 100% remota.
                     </p>
 
-                    <!-- Botones de Acción -->
+                    <!-- Botones de Acción (Enfocados en conversar y ver resultados primero) -->
                     <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
                         <a href="#" data-wa-link class="inline-flex items-center justify-center gap-2.5 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-base px-7 py-4 rounded-xl shadow-glow-blue transition-all duration-300 transform hover:-translate-y-0.5">
                             <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
@@ -159,49 +136,57 @@
                         </a>
                     </div>
 
-                    <!-- Métricas de Confianza Rápida -->
+                    <!-- Pilares Rápidos -->
                     <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/90">
                         <div>
-                            <p class="font-mono text-lg sm:text-xl font-bold text-electric">0 → 100%</p>
-                            <p class="text-xs sm:text-sm text-slate-400">De idea a marca lanzada</p>
+                            <p class="font-mono text-lg sm:text-xl font-bold text-electric">GLOBAL</p>
+                            <p class="text-xs sm:text-sm text-slate-400">Gestión 100% remota</p>
                         </div>
                         <div>
-                            <p class="font-mono text-lg sm:text-xl font-bold text-white">MKT + IA</p>
+                            <p class="font-mono text-lg sm:text-xl font-bold text-white">0 → 100</p>
+                            <p class="text-xs sm:text-sm text-slate-400">Marca, diseño y web</p>
+                        </div>
+                        <div>
+                            <p class="font-mono text-lg sm:text-xl font-bold text-electric">MKT + IA</p>
                             <p class="text-xs sm:text-sm text-slate-400">Estrategia y prompts pro</p>
-                        </div>
-                        <div>
-                            <p class="font-mono text-lg sm:text-xl font-bold text-electric">1 a 1</p>
-                            <p class="text-xs sm:text-sm text-slate-400">Trato directo con Ariel</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Columna Derecha: Tarjeta Visual del Perfil Humano + Espacio de Trabajo -->
+                <!-- Columna Derecha: Tarjeta Visual del Fundador con Foto Real -->
                 <div class="lg:col-span-5">
                     <div class="relative mx-auto max-w-md lg:max-w-none">
-                        <!-- Marco con brillo tecnológico -->
                         <div class="bg-navy-850/90 backdrop-blur-md rounded-2xl border border-slate-700/80 p-3.5 shadow-card-dark relative">
-                            
-                            <!-- Contenedor de Retrato / Espacio de Trabajo Real -->
                             <div class="relative aspect-[4/4.6] rounded-xl overflow-hidden bg-navy-900 border border-slate-800">
                                 <img src="./ariel-workspace.jpeg" 
-                                     alt="Ariel Páez programando desde su notebook en su espacio de trabajo con el logo de ClickConecta"
+                                     alt="Ariel Páez - Fundador de ClickConecta"
                                      class="w-full h-full object-cover object-top">
 
-                                <!-- Tarjeta superpuesta inferior con Identidad de Ariel Páez -->
+                                <!-- Tarjeta superpuesta inferior con Identidad -->
                                 <div class="absolute bottom-3 left-3 right-3 bg-navy-900/90 backdrop-blur-md border border-slate-700/90 rounded-xl p-3.5 flex items-center justify-between gap-3">
                                     <div>
                                         <p class="font-heading text-sm sm:text-base font-extrabold text-white leading-tight">
                                             Ariel Páez
                                         </p>
                                         <p class="text-xs text-electric font-medium mt-0.5">
-                                            Desarrollador Web • Ushuaia, Argentina
+                                            Fundador de ClickConecta • Ushuaia para el mundo
                                         </p>
                                     </div>
                                     <span class="px-2.5 py-1 rounded-lg bg-conecta/20 border border-conecta/40 text-electric font-mono text-[11px] font-bold shrink-0">
                                         &lt;/&gt;
                                     </span>
                                 </div>
+                            </div>
+                        </div>
+
+                        <!-- Badge flotante -->
+                        <div class="hidden sm:flex items-center gap-3 bg-navy-850 border border-slate-700 shadow-glow rounded-xl p-3.5 absolute -bottom-5 -left-6 animate-float">
+                            <div class="w-10 h-10 rounded-lg bg-gradient-brand text-navy-900 flex items-center justify-center font-bold">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-extrabold text-white">Alcance Internacional</p>
+                                <p class="text-[11px] text-slate-400">Atención directa desde Argentina</p>
                             </div>
                         </div>
                     </div>
@@ -212,140 +197,77 @@
     </section>
 
     <!-- =====================================================================
-         SECCIÓN 2: SERVICIOS ORIENTADOS A SOLUCIONES (6 PILARES INTEGRALES)
+         2. SERVICIOS Y SOLUCIONES (ENFOQUE EN VALOR ANTES DE HABLAR DE PRECIOS)
          ===================================================================== -->
     <section id="servicios" class="py-20 lg:py-28 bg-navy-850 border-b border-slate-800/80">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-14 reveal">
                 <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                    &lt;ecosistema_digital&gt;
+                    &lt;soluciones_integrales&gt;
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-                    Mucho más que código: construyo tu marca, tu estrategia y tu web
+                    Todo lo que tu negocio necesita para crecer en digital
                 </h2>
                 <p class="text-base sm:text-lg text-slate-400">
-                    Muchos emprendedores frenan porque no saben por dónde empezar. Yo me encargo de todo el proceso: desde crear la identidad desde cero hasta poner en marcha una web optimizada con marketing e Inteligencia Artificial.
+                    Ya sea que partas únicamente con una idea o busques profesionalizar un comercio o empresa en marcha, diseñamos la solución exacta para mejorar tu comunicación, imagen y ventas.
                 </p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
-                <!-- Servicio 1: Desarrollo de Marca desde Cero (NUEVO DESTACADO) -->
-                <div class="reveal bg-navy-900/95 rounded-2xl p-7 border-glow flex flex-col justify-between group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 px-3 py-1 bg-electric/15 border-b border-l border-electric/30 rounded-bl-xl text-[10px] font-mono font-bold text-electric">
-                        DE CERO A LANZAMIENTO
-                    </div>
+            <div class="grid md:grid-cols-3 gap-7 reveal">
+                <!-- Pilar 1: Desarrollo Web & Tiendas -->
+                <div class="bg-navy-900 rounded-2xl p-7 border-glow flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/15 border border-conecta/30 text-electric group-hover:bg-electric group-hover:text-navy-900 flex items-center justify-center mb-6 transition-all">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                        <div class="w-12 h-12 rounded-xl bg-conecta/20 border border-conecta/40 text-electric flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                         </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">
-                            1. Desarrollo de Marca Integral desde Cero
-                        </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Si hoy solo tenés la idea de qué querés vender, creamos juntos toda la identidad: definición del nombre (<em class="text-slate-300">Naming</em>), diseño de logotipo, paleta de colores, estilo visual, gráficas para redes y propuesta comercial lista para salir al mercado.
+                        <h3 class="text-xl font-extrabold text-white mb-3">Desarrollo Web, Catálogos y Tiendas</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                            Construimos sitios rápidos, modernos y adaptados a celulares, pensados para convertir visitantes en clientes reales:
                         </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
-                        <span class="text-slate-300">Naming, Logo &amp; Identidad</span>
-                        <span class="font-mono text-electric">Marca Real</span>
+                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Landing Pages de alta conversión</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Webs Corporativas e Institucionales</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Catálogos digitales con pedidos a WhatsApp</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Tiendas Online completas autogestionables</li>
+                        </ul>
                     </div>
                 </div>
 
-                <!-- Servicio 2: Marketing Digital + Ingeniería de Prompts con IA (NUEVO DESTACADO) -->
-                <div class="reveal bg-navy-900/95 rounded-2xl p-7 border-glow flex flex-col justify-between group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 px-3 py-1 bg-conecta/25 border-b border-l border-conecta/40 rounded-bl-xl text-[10px] font-mono font-bold text-sky-300">
-                        MKT + AI PROMPTS
-                    </div>
+                <!-- Pilar 2: Identidad Visual y Marca desde Cero -->
+                <div class="bg-navy-900 rounded-2xl p-7 border-glow flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/15 border border-conecta/30 text-electric group-hover:bg-electric group-hover:text-navy-900 flex items-center justify-center mb-6 transition-all">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                        <div class="w-12 h-12 rounded-xl bg-electric/15 border border-electric/35 text-electric flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
                         </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">
-                            2. Marketing Digital &amp; Potencia con IA
-                        </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Aplico conocimientos reales de marketing y <strong class="text-slate-200">ingeniería de prompts de Inteligencia Artificial</strong> para redactar textos persuasivos, crear visuales comerciales de alto impacto, estructurar ofertas irresistibles y acelerar cada etapa sin perder autenticidad.
+                        <h3 class="text-xl font-extrabold text-white mb-3">Creación de Marca e Identidad Visual</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                            Si solo tenés la idea de lo que querés vender o ofrecer, te acompaño en todo el nacimiento visual y conceptual de tu proyecto:
                         </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
-                        <span class="text-slate-300">Estrategia + Prompts Avanzados</span>
-                        <span class="font-mono text-electric">Nivel Agencia</span>
+                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Creación de nombre (Naming) y concepto</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Diseño de logotipo principal y variantes</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Paleta cromática y sistema tipográfico</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Piezas gráficas para redes y lanzamiento</li>
+                        </ul>
                     </div>
                 </div>
 
-                <!-- Servicio 3: Landing Pages de Alta Conversión -->
-                <div class="reveal bg-navy-900/90 rounded-2xl p-7 border-glow flex flex-col justify-between group">
+                <!-- Pilar 3: Marketing Digital + Ingeniería de Prompts IA -->
+                <div class="bg-navy-900 rounded-2xl p-7 border-glow flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/15 border border-conecta/30 text-electric group-hover:bg-electric group-hover:text-navy-900 flex items-center justify-center mb-6 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-conecta/20 border border-conecta/40 text-electric flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
                         </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">
-                            3. Landing Pages de Alta Conversión
-                        </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Páginas enfocadas en un objetivo claro: transformar visitantes en consultas reales. Estructura pensada con psicología de ventas, carga ultrarrápida y llamados a la acción directos a tu WhatsApp.
+                        <h3 class="text-xl font-extrabold text-white mb-3">Marketing Digital &amp; Estrategia con IA</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                            Combinamos criterio comercial real con dominio avanzado de prompts e Inteligencia Artificial para potenciar cada entrega:
                         </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
-                        <span class="text-slate-300">Ideal para servicios y campañas</span>
-                        <span class="font-mono text-electric">+ Conversión</span>
-                    </div>
-                </div>
-
-                <!-- Servicio 4: Catálogos Digitales y Tiendas por WhatsApp -->
-                <div class="reveal bg-navy-900/90 rounded-2xl p-7 border-glow flex flex-col justify-between group">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/15 border border-conecta/30 text-electric group-hover:bg-electric group-hover:text-navy-900 flex items-center justify-center mb-6 transition-all">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">
-                            4. Catálogos Digitales y Tiendas Online
-                        </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Exhibí tus productos o combos las 24 horas desde cualquier celular. Tus clientes arman su pedido fácilmente y lo envían listo a tu WhatsApp, sin pagar comisiones abusivas por venta.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
-                        <span class="text-slate-300">Comercios, gastronomía y locales</span>
-                        <span class="font-mono text-electric">+ Ventas 24/7</span>
-                    </div>
-                </div>
-
-                <!-- Servicio 5: Sitios Web Institucionales y Corporativos -->
-                <div class="reveal bg-navy-900/90 rounded-2xl p-7 border-glow flex flex-col justify-between group">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/15 border border-conecta/30 text-electric group-hover:bg-electric group-hover:text-navy-900 flex items-center justify-center mb-6 transition-all">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">
-                            5. Sitios Institucionales y Profesionales
-                        </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Construí una presencia digital sólida que transmita autoridad y confianza. Ideal para estudios jurídicos, consultoras, profesionales independientes y empresas que buscan diferenciarse.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
-                        <span class="text-slate-300">Estudios, consultoras y empresas</span>
-                        <span class="font-mono text-electric">+ Autoridad</span>
-                    </div>
-                </div>
-
-                <!-- Servicio 6: Rediseño, Optimización y Soporte -->
-                <div class="reveal bg-navy-900/90 rounded-2xl p-7 border-glow flex flex-col justify-between group">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/15 border border-conecta/30 text-electric group-hover:bg-electric group-hover:text-navy-900 flex items-center justify-center mb-6 transition-all">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">
-                            6. Rediseño Web y Optimización SEO
-                        </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Si tu sitio actual quedó desactualizado, carga lento o no se adapta bien a los teléfonos, lo renovamos por completo con arquitectura moderna y posicionamiento técnico en buscadores.
-                        </p>
-                    </div>
-                    <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
-                        <span class="text-slate-300">Velocidad, móvil y actualización</span>
-                        <span class="font-mono text-electric">100% Optimizado</span>
+                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Estructura comercial y propuesta de valor</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Copywriting persuasivo orientado a venta</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Generación visual asistida con IA de nivel estudio</li>
+                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Optimización de procesos y operación digital</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -353,11 +275,10 @@
     </section>
 
     <!-- =====================================================================
-         SECCIÓN DESTACADA: CASO DE ESTUDIO REAL "DE CERO A MARCA COMPLETA"
+         3. CASO DE ESTUDIO REAL "DE CERO A MARCA COMPLETA"
          HISTORIA DE "LA HERENCIA — RECETAS DE FAMILIA" + MARKETING & IA
          ===================================================================== -->
     <section id="caso-la-herencia" class="py-20 lg:py-28 bg-navy-900 border-b border-slate-800/80 relative overflow-hidden">
-        <!-- Halo sutil -->
         <div class="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 bg-electric/10 rounded-full blur-[130px] pointer-events-none"></div>
 
         <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -379,10 +300,8 @@
                     </a>
                 </div>
 
-                <!-- Contenido en 2 columnas: La Historia Real + El Proceso Paso a Paso -->
+                <!-- Contenido en 2 columnas -->
                 <div class="grid lg:grid-cols-12 gap-10 items-start">
-                    
-                    <!-- Columna Izquierda: Historia Auténtica (5 cols) -->
                     <div class="lg:col-span-5 space-y-5">
                         <div class="bg-navy-900/90 border border-slate-800 rounded-2xl p-6">
                             <p class="font-mono text-xs text-electric font-bold uppercase mb-2">El punto de partida</p>
@@ -390,26 +309,24 @@
                                 "Lo único que sabíamos era que íbamos a vender prepizzas con mi mujer"
                             </h3>
                             <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-4">
-                                No teníamos nombre, ni logotipo, ni paleta de colores, ni página web. Solo teníamos una receta casera buenísima y las ganas de emprender juntos en Ushuaia.
+                                No teníamos nombre, ni logotipo, ni paleta de colores, ni página web. Solo teníamos una receta casera buenísima y las ganas de emprender juntos.
                             </p>
                             <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
                                 A partir de esa única certeza, apliqué mi metodología combinando <strong class="text-white">branding, marketing digital e ingeniería de prompts con Inteligencia Artificial</strong> para construir una identidad cálida, memorable y lista para vender desde el primer día.
                             </p>
                         </div>
 
-                        <!-- Bloque Diferencial Marketing + Prompts IA -->
                         <div class="bg-conecta/10 border border-conecta/35 rounded-2xl p-6">
                             <div class="flex items-center gap-2.5 mb-3">
                                 <span class="w-8 h-8 rounded-lg bg-electric/20 text-electric flex items-center justify-center font-mono font-bold text-xs">AI</span>
                                 <h4 class="font-extrabold text-white text-base">Marketing + Ingeniería de Prompts</h4>
                             </div>
                             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                                Hoy la Inteligencia Artificial es una herramienta poderosa, pero <strong class="text-white">el secreto está en saber qué pedirle y cómo dirigirla con criterio comercial</strong>. Uso prompts estratégicos y conocimientos de marketing para crear conceptos de marca, copywriting que conecta emocionalmente, estructura de combos y visuales comerciales de altísimo nivel.
+                                Hoy la Inteligencia Artificial es una herramienta poderosa, pero <strong class="text-white">el valor está en saber qué pedirle y cómo dirigirla con criterio comercial</strong>. Uso prompts estratégicos y conocimientos de marketing para crear conceptos de marca, copywriting persuasivo y visuales comerciales de nivel agencia con agilidad.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Columna Derecha: Los 5 Entregables Creados desde Cero (7 cols) -->
                     <div class="lg:col-span-7">
                         <p class="font-mono text-xs text-slate-400 uppercase tracking-wider mb-4">
                             Todo lo que se desarrolló desde cero en este proyecto:
@@ -419,7 +336,7 @@
                                 <span class="font-mono text-xs font-bold text-electric block mb-1">01. NAMING &amp; CONCEPTO</span>
                                 <h4 class="font-bold text-white text-base mb-1.5">Creación del Nombre e Identidad</h4>
                                 <p class="text-xs text-slate-400 leading-relaxed">
-                                    Nació <strong class="text-slate-200">"La Herencia — Recetas de Familia"</strong>, un nombre que transmite tradición artesanal, confianza y sabor casero hecho con dedicación.
+                                    Nació <strong class="text-slate-200">"La Herencia — Recetas de Familia"</strong>, un nombre que transmite tradición artesanal, confianza y sabor casero.
                                 </p>
                             </div>
 
@@ -441,33 +358,31 @@
 
                             <div class="bg-navy-900/80 border border-slate-800 rounded-xl p-5">
                                 <span class="font-mono text-xs font-bold text-electric block mb-1">04. TIENDA &amp; PEDIDOS WHATSAPP</span>
-                                <h4 class="font-bold text-white text-base mb-1.5">Web con Carrito Directo</h4>
+                                <h4 class="font-bold text-white text-base mb-1.5">Catálogo Web Interactivo</h4>
                                 <p class="text-xs text-slate-400 leading-relaxed">
-                                    Sitio web responsive donde cada cliente elige sus prepizzas y combos, y envía el pedido armado directo al WhatsApp del emprendimiento.
+                                    Sitio web responsive donde cada cliente elige sus productos y combos, y envía el pedido armado directo a WhatsApp.
                                 </p>
                             </div>
                         </div>
 
-                        <!-- Llamado a la acción dentro del caso -->
                         <div class="mt-6 p-5 rounded-2xl bg-navy-950/90 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                             <div>
                                 <p class="text-sm font-bold text-white">¿Tenés una idea de negocio y no sabés cómo darle forma?</p>
                                 <p class="text-xs text-slate-400 mt-0.5">Hacemos exactamente este mismo proceso de cero a lanzamiento para tu proyecto.</p>
                             </div>
-                            <a href="#" data-wa-link class="inline-flex items-center gap-2 bg-electric hover:bg-white text-navy-950 font-extrabold text-xs px-4 py-2.5 rounded-xl transition-colors shrink-0">
+                            <button type="button" onclick="seleccionarServicio('Marca integral + página web (Solo tengo la idea inicial)')" class="inline-flex items-center gap-2 bg-electric hover:bg-white text-navy-950 font-extrabold text-xs px-4 py-2.5 rounded-xl transition-colors shrink-0">
                                 <span>Contame tu idea</span>
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
     </section>
 
     <!-- =====================================================================
-         SECCIÓN 3: PORTAFOLIO DE PROYECTOS REALES ENLAZADOS
+         4. PORTAFOLIO DE PROYECTOS REALES ENLAZADOS
          ===================================================================== -->
     <section id="proyectos" class="py-20 lg:py-28 bg-navy-850 border-b border-slate-800/80">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -480,7 +395,7 @@
                         Proyectos reales desarrollados y en línea
                     </h2>
                     <p class="text-base sm:text-lg text-slate-400">
-                        Sitios creados a medida que hoy representan negocios, sistemas y profesionales reales. Explorá cada plataforma en vivo.
+                        Sitios creados a medida que hoy representan negocios, consultoras y profesionales reales. Explorá cada plataforma en vivo.
                     </p>
                 </div>
                 <div class="inline-flex items-center gap-2 text-xs font-mono text-electric bg-electric/10 border border-electric/25 px-3.5 py-2 rounded-lg">
@@ -488,48 +403,8 @@
                 </div>
             </div>
 
-            <!-- Grid de 3 Proyectos Reales -->
             <div class="grid lg:grid-cols-3 gap-8">
-                
-                <!-- PROYECTO 1: La Herencia — Recetas de Familia -->
-                <article class="reveal flex flex-col bg-navy-900 rounded-2xl border-glow overflow-hidden group">
-                    <div class="bg-gradient-to-br from-amber-950/60 to-navy-950 p-5 border-b border-slate-800 h-52 flex flex-col justify-between relative">
-                        <div class="flex items-center justify-between">
-                            <span class="text-[11px] font-mono text-slate-400 truncate max-w-[210px]">la-herencia.github.io/recetasdefamilia</span>
-                            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold">EN LÍNEA</span>
-                        </div>
-                        <div class="bg-navy-850/95 border border-slate-700/80 rounded-xl p-4 my-auto group-hover:border-electric/50 transition-colors">
-                            <div class="flex items-center gap-2.5 mb-2">
-                                <div class="w-7 h-7 rounded-lg bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400 font-bold text-xs">LH</div>
-                                <span class="text-white font-bold text-sm">La Herencia — Recetas de Familia</span>
-                            </div>
-                            <p class="text-slate-300 text-xs leading-relaxed">
-                                Marca creada desde cero: naming, logo, combos, estrategia visual y catálogo web con pedidos directos a WhatsApp.
-                            </p>
-                        </div>
-                        <div class="flex gap-2">
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Branding 0→100</span>
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Pedidos WhatsApp</span>
-                        </div>
-                    </div>
-
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <h3 class="text-xl font-extrabold text-white mb-2 group-hover:text-electric transition-colors">
-                                La Herencia — Recetas de Familia
-                            </h3>
-                            <p class="text-sm text-slate-400 leading-relaxed mb-6">
-                                Desarrollo integral de identidad de marca, gráfica promocional y tienda web responsive para venta de prepizzas artesanales en Ushuaia.
-                            </p>
-                        </div>
-                        <a href="https://la-herencia.github.io/recetasdefamilia/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
-                            <span>Visitar proyecto en vivo</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- PROYECTO 2: Números Claros -->
+                <!-- PROYECTO 1: Números Claros -->
                 <article class="reveal flex flex-col bg-navy-900 rounded-2xl border-glow overflow-hidden group">
                     <div class="bg-gradient-to-br from-slate-900 to-navy-950 p-5 border-b border-slate-800 h-52 flex flex-col justify-between relative">
                         <div class="flex items-center justify-between">
@@ -542,12 +417,12 @@
                                 <span class="text-white font-bold text-sm">Números Claros</span>
                             </div>
                             <p class="text-slate-300 text-xs leading-relaxed">
-                                Sistema y plataforma web clara, estructurada y funcional para gestión y control numérico.
+                                Plataforma web de consultoría financiera y de gestión con enfoque claro, ordenado y ejecutivo.
                             </p>
                         </div>
                         <div class="flex gap-2">
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Sistema Web</span>
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">UI Clara</span>
+                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Consultoría Financiera</span>
+                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Gestión</span>
                         </div>
                     </div>
 
@@ -557,10 +432,48 @@
                                 Números Claros
                             </h3>
                             <p class="text-sm text-slate-400 leading-relaxed mb-6">
-                                Plataforma web enfocada en claridad visual, orden financiero y facilidad de uso desde cualquier dispositivo.
+                                Sitio profesional diseñado para consultoría financiera y de gestión, enfocado en claridad visual, confianza y contacto directo.
                             </p>
                         </div>
                         <a href="https://claudiojgodoy.github.io/numeros-claros/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
+                            <span>Visitar proyecto en vivo</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROYECTO 2: La Herencia — Recetas de Familia -->
+                <article class="reveal flex flex-col bg-navy-900 rounded-2xl border-glow overflow-hidden group">
+                    <div class="bg-gradient-to-br from-amber-950/60 to-navy-950 p-5 border-b border-slate-800 h-52 flex flex-col justify-between relative">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-slate-400 truncate max-w-[210px]">la-herencia.github.io/recetasdefamilia</span>
+                            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold">EN LÍNEA</span>
+                        </div>
+                        <div class="bg-navy-850/95 border border-slate-700/80 rounded-xl p-4 my-auto group-hover:border-electric/50 transition-colors">
+                            <div class="flex items-center gap-2.5 mb-2">
+                                <div class="w-7 h-7 rounded-lg bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400 font-bold text-xs">LH</div>
+                                <span class="text-white font-bold text-sm">La Herencia — Recetas de Familia</span>
+                            </div>
+                            <p class="text-slate-300 text-xs leading-relaxed">
+                                Marca integral y catálogo web gastronómico con pedidos armados y enviados directo a WhatsApp.
+                            </p>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Branding 0→100</span>
+                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Catálogo WhatsApp</span>
+                        </div>
+                    </div>
+
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-extrabold text-white mb-2 group-hover:text-electric transition-colors">
+                                La Herencia — Recetas de Familia
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                                Desarrollo completo desde cero: naming, identidad visual, gráfica promocional y catálogo web interactivo para gastronomía artesanal.
+                            </p>
+                        </div>
+                        <a href="https://la-herencia.github.io/recetasdefamilia/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
                             <span>Visitar proyecto en vivo</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
@@ -580,7 +493,7 @@
                                 <span class="text-white font-bold text-sm">Estudio Dra. Mercedes Páez</span>
                             </div>
                             <p class="text-slate-300 text-xs leading-relaxed">
-                                Web profesional para servicios legales con áreas de práctica claras y solicitud rápida de consultas.
+                                Presencia digital profesional y captación ágil de consultas jurídicas.
                             </p>
                         </div>
                         <div class="flex gap-2">
@@ -595,7 +508,7 @@
                                 Estudio Jurídico Dra. Mercedes Páez
                             </h3>
                             <p class="text-sm text-slate-400 leading-relaxed mb-6">
-                                Presencia institucional sobria y confiable diseñada para asesoramiento jurídico y atención directa a clientes.
+                                Sitio institucional sobrio y confiable diseñado para presentar áreas de práctica legal y facilitar la captación directa de consultas.
                             </p>
                         </div>
                         <a href="https://dramercedes.github.io/estudio/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
@@ -604,80 +517,130 @@
                         </a>
                     </div>
                 </article>
-
             </div>
         </div>
     </section>
 
     <!-- =====================================================================
-         SECCIÓN 4: IDENTIDAD HUMANA ("DETRÁS DEL CÓDIGO" - ARIEL PÁEZ)
+         5. PROCESO DE TRABAJO REMOTO EN 4 PASOS CLAROS
          ===================================================================== -->
-    <section id="sobre-mi" class="py-20 lg:py-28 bg-navy-900 border-b border-slate-800/80">
+    <section id="proceso" class="py-20 lg:py-24 bg-navy-900 border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14 reveal">
+                <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
+                    &lt;metodología_remota&gt;
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+                    Cómo trabajamos juntos de forma ágil y 100% remota
+                </h2>
+                <p class="text-base sm:text-lg text-slate-400">
+                    Un proceso claro, ordenado y sin tecnicismos innecesarios para acompañarte desde la primera charla hasta la publicación.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
+                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">01</span>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Diagnóstico y Alcance</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        Conversamos sobre tu idea, negocio u organización, definimos objetivos concretos y armamos una propuesta a medida.
+                    </p>
+                </div>
+
+                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
+                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">02</span>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Identidad &amp; Estructura</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        Definimos estética visual, logotipo (si partís de cero), arquitectura de contenidos y mensajes comerciales persuasivos.
+                    </p>
+                </div>
+
+                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
+                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">03</span>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Desarrollo &amp; Ajustes</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        Programamos tu plataforma optimizada para móviles, integramos WhatsApp y realizamos las rondas de ajuste acordadas.
+                    </p>
+                </div>
+
+                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
+                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">04</span>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Lanzamiento en Línea</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        Publicamos tu sitio listo para recibir clientes desde cualquier dispositivo, con entrega limpia y total autonomía.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. IDENTIDAD HUMANA ("DETRÁS DEL CÓDIGO" - ARIEL PÁEZ)
+         ===================================================================== -->
+    <section id="sobre-mi" class="py-20 lg:py-28 bg-navy-850 border-b border-slate-800/80">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-center reveal">
                 
-                <!-- Columna Fotográfica Realista de Ariel en su Espacio de Trabajo -->
+                <!-- Columna Fotográfica Realista -->
                 <div class="lg:col-span-5">
                     <div class="relative max-w-md mx-auto">
-                        <!-- Borde tecnológico decorativo -->
                         <div class="absolute -inset-2.5 rounded-3xl bg-gradient-brand opacity-20 blur-md pointer-events-none"></div>
-                        
                         <div class="relative bg-navy-900 p-3 rounded-2xl border border-slate-700/90 shadow-card-dark">
                             <div class="aspect-[4/4.8] rounded-xl overflow-hidden bg-navy-950 relative border border-slate-800">
                                 <img src="./ariel-workspace.jpeg" 
-                                     alt="Ariel Páez en su espacio de trabajo desarrollando sitios web para ClickConecta"
+                                     alt="Ariel Páez - Fundador de ClickConecta"
                                      class="w-full h-full object-cover object-top">
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Columna de Historia Auténtica y Valores Humanos -->
+                <!-- Columna de Historia Auténtica y Enfoque Estratégico -->
                 <div class="lg:col-span-7">
                     <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                        &lt;detrás_del_código&gt;
+                        &lt;detrás_del_código • quién_impulsa_clickconecta&gt;
                     </span>
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-6">
-                        Detrás de cada proyecto hay una persona real que entiende cómo emprender y vender
+                        De Ushuaia para el mundo: criterio comercial, tecnología e Inteligencia Artificial aplicada
                     </h2>
                     
                     <div class="space-y-4 text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
                         <p>
-                            Soy <strong class="text-white">Ariel Páez</strong>, fundador de <strong class="text-electric">ClickConecta</strong>. Desde <strong class="text-white">Ushuaia, Tierra del Fuego</strong>, trabajo todos los días desde mi escritorio —con mi notebook, pantalla auxiliar y un buen mate de por medio— creando marcas y sitios web pensados para generar resultados reales.
+                            Soy <strong class="text-white">Ariel Páez</strong>, fundador de <strong class="text-electric">ClickConecta</strong>. Desde <strong class="text-white">Ushuaia, Tierra del Fuego (Argentina)</strong>, trabajo de manera 100% remota acompañando a emprendedores, comercios, profesionales, pequeñas empresas y organizaciones de cualquier lugar del mundo.
                         </p>
                         <p>
-                            Al haber emprendido en primera persona junto a mi pareja, entiendo perfectamente lo que necesitás: <strong class="text-white">no solo alguien que escriba código, sino un aliado estratégico</strong>. Por eso combino programación web, <strong class="text-white">marketing digital</strong> y el dominio de <strong class="text-white">prompts de Inteligencia Artificial</strong> para ayudarte desde el nombre de tu negocio hasta conseguir tus primeros clientes por WhatsApp.
+                            Mi enfoque une <strong class="text-white">desarrollo web moderno, experiencia comercial real, Marketing Digital e Ingeniería de Prompts con Inteligencia Artificial</strong>. Utilizo la IA de forma estratégica para acelerar análisis, optimizar contenidos persuasivos y elevar la calidad visual, logrando resultados de nivel agencia con agilidad y trato humano directo.
                         </p>
                     </div>
 
                     <!-- 4 Valores Humanos -->
                     <div class="grid sm:grid-cols-2 gap-4 mb-8">
-                        <div class="bg-navy-850/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
+                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
                             <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">01</div>
                             <div>
-                                <h4 class="font-bold text-white text-sm">Visión de emprendedor real</h4>
-                                <p class="text-xs text-slate-400 mt-1">Sé cómo transformar una idea en bruto en una marca comercial lista para vender.</p>
+                                <h4 class="font-bold text-white text-sm">Gestión 100% remota y global</h4>
+                                <p class="text-xs text-slate-400 mt-1">Procesos claros y comunicación fluida estés en Argentina o en cualquier país.</p>
                             </div>
                         </div>
-                        <div class="bg-navy-850/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
+                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
                             <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">02</div>
                             <div>
-                                <h4 class="font-bold text-white text-sm">Marketing + Prompts con IA</h4>
-                                <p class="text-xs text-slate-400 mt-1">Aprovecho la Inteligencia Artificial de forma profesional para potenciar textos, diseño y velocidad.</p>
+                                <h4 class="font-bold text-white text-sm">Marketing + Ingeniería de Prompts IA</h4>
+                                <p class="text-xs text-slate-400 mt-1">IA aplicada con criterio comercial para lograr resultados de agencia sin burocracia.</p>
                             </div>
                         </div>
-                        <div class="bg-navy-850/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
+                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
                             <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">03</div>
                             <div>
-                                <h4 class="font-bold text-white text-sm">Trato directo sin intermediarios</h4>
-                                <p class="text-xs text-slate-400 mt-1">Hablás directamente conmigo por WhatsApp desde el primer boceto hasta el lanzamiento.</p>
+                                <h4 class="font-bold text-white text-sm">Experiencia emprendedora real</h4>
+                                <p class="text-xs text-slate-400 mt-1">Entiendo lo que significa construir una marca desde cero y convertir visitas en ventas.</p>
                             </div>
                         </div>
-                        <div class="bg-navy-850/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
+                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
                             <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">04</div>
                             <div>
-                                <h4 class="font-bold text-white text-sm">Acompañamiento integral</h4>
-                                <p class="text-xs text-slate-400 mt-1">Te guío con naming, logo, textos, redes sociales y publicación web.</p>
+                                <h4 class="font-bold text-white text-sm">Atención directa sin intermediarios</h4>
+                                <p class="text-xs text-slate-400 mt-1">Hablás directamente conmigo desde la idea inicial hasta la publicación.</p>
                             </div>
                         </div>
                     </div>
@@ -693,64 +656,374 @@
     </section>
 
     <!-- =====================================================================
-         SECCIÓN 5: PROCESO DE TRABAJO EN 4 PASOS CLAROS
+         7. INVERSIÓN, PLANES DE REFERENCIA (USD PRINCIPAL + CONVERSIÓN BNA OFICIAL)
          ===================================================================== -->
-    <section id="proceso" class="py-20 lg:py-28 bg-navy-900 border-b border-slate-800/80">
+    <section id="planes" class="py-20 lg:py-28 bg-navy-900 border-b border-slate-800/80">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                    &lt;cómo_trabajamos&gt;
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-                    Un proceso simple, transparente y sin estrés
-                </h2>
-                <p class="text-base sm:text-lg text-slate-400">
-                    En 4 pasos claros pasamos de tu idea inicial a una página web profesional funcionando en internet.
-                </p>
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 reveal">
+                <div class="max-w-2xl">
+                    <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
+                        &lt;inversión_y_planes&gt;
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+                        Planes e inversión de referencia
+                    </h2>
+                    <p class="text-base sm:text-lg text-slate-400">
+                        Valores expresados en <strong class="text-white">Dólares Estadounidenses (USD)</strong> como referencia internacional <strong class="text-white">“desde”</strong>, con su conversión automática a <strong class="text-white">Pesos Argentinos (ARS)</strong> según cotización oficial para facilitar tu lectura.
+                    </p>
+                </div>
+
+                <!-- Indicador de Referencia Cambiaria Dólar Oficial Banco Nación -->
+                <div class="bg-navy-850 border border-slate-700/90 rounded-2xl p-4 shrink-0">
+                    <div class="flex items-center justify-between gap-4 mb-1">
+                        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-400">Dólar Oficial BNA (Venta):</span>
+                        <span id="bna-rate-display" class="font-mono text-sm font-bold text-electric">$1.655 ARS</span>
+                    </div>
+                    <p class="text-[11px] text-slate-400">
+                        Ref. Banco Nación al <span id="bna-date-display" class="text-slate-300 font-medium">13/12/2026</span> • Conversión automática
+                    </p>
+                </div>
             </div>
 
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Paso 1 -->
-                <div class="reveal bg-navy-850 rounded-2xl p-6 border-glow relative">
-                    <span class="font-mono text-3xl font-extrabold text-gradient-brand block mb-4">01</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Charla inicial y diagnóstico</h3>
-                    <p class="text-sm text-slate-400 leading-relaxed">
-                        Conversamos por WhatsApp sobre tu negocio, tus clientes ideales y qué objetivos querés lograr con tu web.
+            <!-- Tabla / Grilla de Servicios con USD Principal y Conversión ARS Oficial -->
+            <div class="reveal bg-navy-850 rounded-3xl border border-slate-700/80 overflow-hidden shadow-card-dark mb-16">
+                <!-- Encabezado de tabla en escritorio -->
+                <div class="hidden md:grid md:grid-cols-12 gap-4 px-8 py-4 bg-navy-950/90 border-b border-slate-800 text-xs font-mono font-bold uppercase tracking-wider text-slate-400">
+                    <div class="col-span-5">Servicio &amp; Alcance Base</div>
+                    <div class="col-span-3 text-right">Inversión desde (USD)</div>
+                    <div class="col-span-2 text-right">Conversión (ARS)*</div>
+                    <div class="col-span-2 text-right">Acción</div>
+                </div>
+
+                <div id="pricing-rows" class="divide-y divide-slate-800/90">
+                    <!-- Servicio 1: Identidad visual -->
+                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="270">
+                        <div class="md:col-span-5">
+                            <div class="flex items-center gap-2.5 mb-1">
+                                <span class="font-mono text-xs text-electric font-bold">01</span>
+                                <h3 class="text-lg font-extrabold text-white">Identidad visual</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Creación desde cero de nombre (naming), logotipo principal y variantes, paleta cromática, tipografías y piezas gráficas base.</p>
+                        </div>
+                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
+                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 270</span>
+                        </div>
+                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
+                            <div>
+                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $446.850 ARS</span>
+                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
+                            <button type="button" onclick="seleccionarServicio('Identidad visual (Desde USD 270)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
+                                <span>Consultar</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 2: Landing page -->
+                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="295">
+                        <div class="md:col-span-5">
+                            <div class="flex items-center gap-2.5 mb-1">
+                                <span class="font-mono text-xs text-electric font-bold">02</span>
+                                <h3 class="text-lg font-extrabold text-white">Landing page</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Página única de alta conversión enfocada en presentar tu oferta y captar consultas directas a WhatsApp.</p>
+                        </div>
+                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
+                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 295</span>
+                        </div>
+                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
+                            <div>
+                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $488.225 ARS</span>
+                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
+                            <button type="button" onclick="seleccionarServicio('Landing page (Desde USD 295)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
+                                <span>Consultar</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 3: Web corporativa -->
+                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="515">
+                        <div class="md:col-span-5">
+                            <div class="flex items-center gap-2.5 mb-1">
+                                <span class="font-mono text-xs text-electric font-bold">03</span>
+                                <h3 class="text-lg font-extrabold text-white">Web corporativa</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Sitio institucional multi-sección para empresas, estudios profesionales y organizaciones con autoridad digital.</p>
+                        </div>
+                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
+                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 515</span>
+                        </div>
+                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
+                            <div>
+                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $852.325 ARS</span>
+                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
+                            <button type="button" onclick="seleccionarServicio('Web corporativa (Desde USD 515)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
+                                <span>Consultar</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 4: Catálogo digital con WhatsApp -->
+                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="575">
+                        <div class="md:col-span-5">
+                            <div class="flex items-center gap-2.5 mb-1">
+                                <span class="font-mono text-xs text-electric font-bold">04</span>
+                                <h3 class="text-lg font-extrabold text-white">Catálogo digital con WhatsApp</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Exhibición interactiva de productos o combos donde el cliente arma su pedido y lo envía listo a tu WhatsApp.</p>
+                        </div>
+                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
+                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 575</span>
+                        </div>
+                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
+                            <div>
+                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $951.625 ARS</span>
+                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
+                            <button type="button" onclick="seleccionarServicio('Catálogo digital con WhatsApp (Desde USD 575)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
+                                <span>Consultar</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 5: Tienda online -->
+                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="845">
+                        <div class="md:col-span-5">
+                            <div class="flex items-center gap-2.5 mb-1">
+                                <span class="font-mono text-xs text-electric font-bold">05</span>
+                                <h3 class="text-lg font-extrabold text-white">Tienda online</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">E-commerce autogestionable completo con carrito, categorías, integración de pasarelas de pago y envíos.</p>
+                        </div>
+                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
+                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 845</span>
+                        </div>
+                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
+                            <div>
+                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $1.398.475 ARS</span>
+                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
+                            <button type="button" onclick="seleccionarServicio('Tienda online (Desde USD 845)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
+                                <span>Consultar</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 6: Marca integral + página web (Destacado) -->
+                    <div class="p-6 md:px-8 md:py-6 grid md:grid-cols-12 gap-4 items-center bg-gradient-to-r from-conecta/15 via-navy-850 to-navy-850 hover:from-conecta/20 transition-colors" data-usd="1090">
+                        <div class="md:col-span-5">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="font-mono text-xs text-electric font-bold">06</span>
+                                <h3 class="text-lg font-extrabold text-white">Marca integral + página web</h3>
+                                <span class="px-2 py-0.5 rounded bg-electric/15 border border-electric/40 text-electric font-mono text-[10px] font-bold">SOLUCIÓN COMPLETA</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-300">De cero a lanzamiento: naming, identidad visual completa, estrategia comercial con marketing e IA + desarrollo de tu plataforma web.</p>
+                        </div>
+                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
+                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 1.090</span>
+                        </div>
+                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
+                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
+                            <div>
+                                <span class="ars-equiv font-mono text-sm font-bold text-white">≈ $1.803.950 ARS</span>
+                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
+                            <button type="button" onclick="seleccionarServicio('Marca integral + página web (Desde USD 1.090)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-conecta hover:bg-electric text-white hover:text-navy-950 font-extrabold text-xs px-4 py-2.5 rounded-xl shadow-glow-blue transition-all">
+                                <span>Consultar</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aviso Aclaratorio sobre Valores "Desde" y Conversión Oficial BNA -->
+                <div class="bg-navy-950/95 px-6 sm:px-8 py-4 border-t border-slate-800 flex items-start gap-3">
+                    <svg class="w-5 h-5 text-electric shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        <strong class="text-slate-200">*Nota sobre valores y conversión cambiaria:</strong> Todos los valores se expresan en dólares estadounidenses (USD) como referencia <strong class="text-slate-200">“desde”</strong>, sujetos al alcance, funcionalidades, contenidos, integraciones y requerimientos particulares de cada proyecto. La conversión a pesos argentinos (ARS) se calcula automáticamente según la cotización del <strong class="text-slate-200">Dólar Oficial del Banco de la Nación Argentina (BNA tipo vendedor)</strong> vigente al momento de la actualización, como referencia orientativa para facilitar tu lectura.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SUBSECCIÓN: PLANES DE MANTENIMIENTO OPCIONALES (USD + CONVERSIÓN BNA) -->
+            <div id="mantenimiento" class="pt-6 mb-16 reveal">
+                <div class="max-w-3xl mb-10">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric/10 border border-electric/30 text-electric font-mono text-xs font-bold mb-3">
+                        <span>100% OPCIONAL • SIN ATADURAS OBLIGATORIAS</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-3">
+                        Planes de mantenimiento mensual (Opcional)
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-400">
+                        Tu sitio es tuyo desde el primer día: <strong class="text-white">el mantenimiento es un servicio opcional y no es obligatorio</strong>. Si querés delegar actualizaciones, respaldos y mejoras continuas, podés elegir un plan mensual acordando previamente su alcance:
                     </p>
                 </div>
 
-                <!-- Paso 2 -->
-                <div class="reveal bg-navy-850 rounded-2xl p-6 border-glow relative">
-                    <span class="font-mono text-3xl font-extrabold text-gradient-brand block mb-4">02</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Diseño e identidad visual</h3>
-                    <p class="text-sm text-slate-400 leading-relaxed">
-                        Definimos estructura, colores, textos persuasivos y estética moderna alineada con la identidad de tu marca.
-                    </p>
+                <div id="maintenance-cards" class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                    <!-- Plan Esencial -->
+                    <div class="bg-navy-850 rounded-2xl p-7 border-glow flex flex-col justify-between" data-usd="33">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Plan 01</span>
+                                <span class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px] font-semibold">Opcional</span>
+                            </div>
+                            <h4 class="text-2xl font-extrabold text-white mb-2">Esencial</h4>
+                            <div class="mb-5 pb-5 border-b border-slate-800">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span class="font-mono text-3xl font-extrabold text-electric">USD 33</span>
+                                    <span class="text-sm text-slate-400">/ mes</span>
+                                </div>
+                                <p class="ars-equiv font-mono text-xs font-semibold text-slate-300 mt-1">≈ $54.615 ARS (BNA Oficial)</p>
+                            </div>
+                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                                Revisión técnica básica periódica, actualizaciones preventivas y copias de seguridad (backups) cuando la plataforma lo permita.
+                            </p>
+                        </div>
+                        <button type="button" onclick="seleccionarServicio('Mantenimiento Opcional: Plan Esencial (USD 33/mes)')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs transition-all">
+                            Consultar Plan Esencial
+                        </button>
+                    </div>
+
+                    <!-- Plan Profesional -->
+                    <div class="bg-navy-850 rounded-2xl p-7 border border-electric/50 shadow-glow flex flex-col justify-between relative" data-usd="57">
+                        <div class="absolute top-0 right-0 px-3 py-1 bg-electric text-navy-950 font-mono text-[10px] font-extrabold rounded-bl-xl rounded-tr-xl">
+                            MÁS ELEGIDO
+                        </div>
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="font-mono text-xs font-bold uppercase tracking-wider text-electric">Plan 02</span>
+                            </div>
+                            <h4 class="text-2xl font-extrabold text-white mb-2">Profesional</h4>
+                            <div class="mb-5 pb-5 border-b border-slate-800">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span class="font-mono text-3xl font-extrabold text-electric">USD 57</span>
+                                    <span class="text-sm text-slate-400">/ mes</span>
+                                </div>
+                                <p class="ars-equiv font-mono text-xs font-semibold text-slate-300 mt-1">≈ $94.335 ARS (BNA Oficial)</p>
+                            </div>
+                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                                Incluye todo el alcance del plan <strong class="text-white">Esencial</strong> más pequeños cambios de contenido, textos o imágenes dentro de un límite mensual acordado.
+                            </p>
+                        </div>
+                        <button type="button" onclick="seleccionarServicio('Mantenimiento Opcional: Plan Profesional (USD 57/mes)')" class="w-full py-3 px-4 rounded-xl bg-conecta hover:bg-electric text-white hover:text-navy-950 font-extrabold text-xs transition-all shadow-glow-blue">
+                            Consultar Plan Profesional
+                        </button>
+                    </div>
+
+                    <!-- Plan Integral -->
+                    <div class="bg-navy-850 rounded-2xl p-7 border-glow flex flex-col justify-between" data-usd="97">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Plan 03</span>
+                                <span class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px] font-semibold">Opcional</span>
+                            </div>
+                            <h4 class="text-2xl font-extrabold text-white mb-2">Integral</h4>
+                            <div class="mb-5 pb-5 border-b border-slate-800">
+                                <div class="flex items-baseline gap-1.5">
+                                    <span class="font-mono text-3xl font-extrabold text-electric">USD 97</span>
+                                    <span class="text-sm text-slate-400">/ mes</span>
+                                </div>
+                                <p class="ars-equiv font-mono text-xs font-semibold text-slate-300 mt-1">≈ $160.535 ARS (BNA Oficial)</p>
+                            </div>
+                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                                Soporte técnico prioritario y una bolsa limitada de horas mensuales de asistencia evolutiva para mejoras y ajustes continuos.
+                            </p>
+                        </div>
+                        <button type="button" onclick="seleccionarServicio('Mantenimiento Opcional: Plan Integral (USD 97/mes)')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs transition-all">
+                            Consultar Plan Integral
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUBSECCIÓN: CONDICIONES COMERCIALES TRANSPARENTES -->
+            <div id="condiciones" class="pt-6 border-t border-slate-800/80 reveal">
+                <div class="mb-8">
+                    <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-2">
+                        &lt;condiciones_comerciales&gt;
+                    </span>
+                    <h3 class="text-2xl font-extrabold text-white tracking-tight">
+                        Condiciones de contratación claras y previsibles
+                    </h3>
                 </div>
 
-                <!-- Paso 3 -->
-                <div class="reveal bg-navy-850 rounded-2xl p-6 border-glow relative">
-                    <span class="font-mono text-3xl font-extrabold text-gradient-brand block mb-4">03</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Desarrollo y pruebas reales</h3>
-                    <p class="text-sm text-slate-400 leading-relaxed">
-                        Programo el sitio con código limpio, optimizo velocidad de carga y verifico su funcionamiento en celulares y PC.
-                    </p>
-                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
+                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">01. FORMA DE PAGO</span>
+                        <h4 class="text-sm font-extrabold text-white mb-1.5">50% Anticipo + 50% Entrega</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Se abona un <strong class="text-slate-200">50% de anticipo</strong> para iniciar el proyecto y el <strong class="text-slate-200">50% restante</strong> antes de la publicación o entrega final.
+                        </p>
+                    </div>
 
-                <!-- Paso 4 -->
-                <div class="reveal bg-navy-850 rounded-2xl p-6 border-glow relative">
-                    <span class="font-mono text-3xl font-extrabold text-gradient-brand block mb-4">04</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Lanzamiento y acompañamiento</h3>
-                    <p class="text-sm text-slate-400 leading-relaxed">
-                        Publicamos tu web en línea, conectamos tus botones de WhatsApp y te acompaño para que empieces a recibir consultas.
-                    </p>
+                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
+                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">02. AJUSTES INCLUIDOS</span>
+                        <h4 class="text-sm font-extrabold text-white mb-1.5">Hasta 2 rondas de ajustes</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Incluye <strong class="text-slate-200">hasta dos (2) rondas de ajustes</strong> dentro del alcance acordado. Cambios adicionales o ampliaciones se cotizan aparte.
+                        </p>
+                    </div>
+
+                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
+                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">03. PLAZOS DE ENTREGA</span>
+                        <h4 class="text-sm font-extrabold text-white mb-1.5">Inicio con anticipo y materiales</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Los plazos se definen en cada presupuesto y comienzan a correr una vez recibidos el <strong class="text-slate-200">anticipo y los materiales necesarios</strong>.
+                        </p>
+                    </div>
+
+                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800 sm:col-span-2 lg:col-span-2">
+                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">04. SERVICIOS DE TERCEROS</span>
+                        <h4 class="text-sm font-extrabold text-white mb-1.5">Dominio, hosting, licencias y pasarelas</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Dominio propio, hosting pago, licencias, plataformas externas, pasarelas de pago y costos recurrentes de terceros se detallan por separado, salvo que el presupuesto indique expresamente lo contrario.
+                        </p>
+                    </div>
+
+                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
+                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">05. VALIDEZ DE PRESUPUESTO</span>
+                        <h4 class="text-sm font-extrabold text-white mb-1.5">Vigencia de 7 días corridos</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Cada presupuesto tiene una validez de <strong class="text-slate-200">7 días corridos</strong>. Los valores de referencia se revisan periódicamente según costos y tipo de cambio.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- =====================================================================
-         SECCIÓN 6: CONTACTO INTERACTIVO Y CIERRE PERSUASIVO
+         8. GENERADOR INTERACTIVO DE CONSULTA A WHATSAPP
          ===================================================================== -->
     <section id="contacto" class="py-20 lg:py-28 bg-navy-850 relative overflow-hidden">
         <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-64 bg-conecta/20 rounded-full blur-[130px] pointer-events-none"></div>
@@ -768,23 +1041,28 @@
                             ¿Listo para impulsar tu presencia digital?
                         </h2>
                         <p class="text-slate-300 text-base leading-relaxed mb-6">
-                            Completá estos datos rápidos y armamos tu mensaje directo a mi WhatsApp para asesorarte sin compromiso.
+                            Elegí el servicio que necesitás, contame brevemente sobre tu negocio o idea y abrí WhatsApp con tu consulta lista para enviar.
                         </p>
 
                         <div class="space-y-3 text-sm text-slate-300 pt-4 border-t border-slate-800">
                             <div class="flex items-center gap-3">
                                 <span class="w-8 h-8 rounded-lg bg-electric/10 text-electric flex items-center justify-center shrink-0">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                                 </span>
-                                <span>WhatsApp: <strong class="text-white font-mono">+54 9 381 545 4742</strong></span>
+                                <span>Ushuaia, Argentina • Atención Remota Global • WhatsApp: <strong class="text-white font-mono">2901 49-1740</strong></span>
                             </div>
                             <div class="flex items-center gap-3">
                                 <span class="w-8 h-8 rounded-lg bg-electric/10 text-electric flex items-center justify-center shrink-0">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                                 </span>
-                                <a id="contact-email-link" href="mailto:arielnpaez@gmail.com" class="hover:text-electric transition-colors">arielnpaez@gmail.com</a>
+                                <a id="contact-email-link" href="mailto:contacto@clickconecta.net" class="hover:text-electric transition-colors">contacto@clickconecta.net</a>
                             </div>
-
+                            <div class="flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-electric/10 text-electric flex items-center justify-center shrink-0">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </span>
+                                <a id="contact-github-link" href="https://github.com/arielnpaez" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">github.com/arielnpaez</a>
+                            </div>
                         </div>
                     </div>
 
@@ -792,24 +1070,29 @@
                     <div class="lg:col-span-6">
                         <form id="whatsapp-builder-form" class="bg-navy-850 p-6 rounded-2xl border border-slate-700/80 space-y-4">
                             <div>
-                                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Tu Nombre</label>
-                                <input type="text" id="client-name" required placeholder="Ej: Martín Gómez" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-electric transition-colors">
+                                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Tu Nombre y Rubro / País</label>
+                                <input type="text" id="client-name" required placeholder="Ej: Martín Gómez - Consultora / Argentina" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-electric transition-colors">
                             </div>
 
                             <div>
-                                <label for="project-type" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">¿En qué etapa está tu proyecto?</label>
+                                <label for="project-type" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Servicio o Plan de Interés</label>
                                 <select id="project-type" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-electric transition-colors">
-                                    <option value="Desarrollo de Marca desde cero + Web (Solo tengo la idea)">Desarrollo de Marca desde cero + Web (Solo tengo la idea)</option>
-                                    <option value="Landing Page de Alta Conversión">Landing Page de Alta Conversión</option>
-                                    <option value="Catálogo Digital / Tienda con pedidos por WhatsApp">Catálogo Digital / Tienda con pedidos por WhatsApp</option>
-                                    <option value="Sitio Web Institucional / Profesional">Sitio Web Institucional / Profesional</option>
-                                    <option value="Rediseño Web + Estrategia de Marketing e IA">Rediseño Web + Estrategia de Marketing e IA</option>
+                                    <option value="Marca integral + página web (Desde USD 1.090)">Marca integral + página web (Desde USD 1.090)</option>
+                                    <option value="Identidad visual (Desde USD 270)">Identidad visual (Desde USD 270)</option>
+                                    <option value="Landing page (Desde USD 295)">Landing page (Desde USD 295)</option>
+                                    <option value="Web corporativa (Desde USD 515)">Web corporativa (Desde USD 515)</option>
+                                    <option value="Catálogo digital con WhatsApp (Desde USD 575)">Catálogo digital con WhatsApp (Desde USD 575)</option>
+                                    <option value="Tienda online (Desde USD 845)">Tienda online (Desde USD 845)</option>
+                                    <option value="Marca integral + página web (Solo tengo la idea inicial)">Consulta desde cero (Solo tengo la idea inicial)</option>
+                                    <option value="Mantenimiento Opcional: Plan Esencial (USD 33/mes)">Mantenimiento Opcional: Plan Esencial (USD 33/mes)</option>
+                                    <option value="Mantenimiento Opcional: Plan Profesional (USD 57/mes)">Mantenimiento Opcional: Plan Profesional (USD 57/mes)</option>
+                                    <option value="Mantenimiento Opcional: Plan Integral (USD 97/mes)">Mantenimiento Opcional: Plan Integral (USD 97/mes)</option>
                                 </select>
                             </div>
 
                             <div>
-                                <label for="project-detail" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Contame brevemente sobre tu idea o negocio</label>
-                                <textarea id="project-detail" rows="3" placeholder="Ej: Quiero lanzar un emprendimiento pero todavía no tengo ni nombre ni logo, me gustaría armar todo desde cero..." class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-electric transition-colors"></textarea>
+                                <label for="project-detail" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Contame brevemente sobre tu proyecto o idea</label>
+                                <textarea id="project-detail" rows="3" placeholder="Ej: Queremos renovar nuestra imagen digital, armar nuestra web y mejorar la captación de clientes..." class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-electric transition-colors"></textarea>
                             </div>
 
                             <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-base py-3.5 px-6 rounded-xl shadow-glow-blue transition-all duration-300">
@@ -825,11 +1108,10 @@
     </section>
 
     <!-- =====================================================================
-         FOOTER CON IDENTIDAD VISUAL CLICKCONECTA
+         FOOTER MINIMALISTA CON LOGO VECTORIAL CLICKCONECTA
          ===================================================================== -->
     <footer class="bg-navy-950 border-t border-slate-800/90 py-12">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <!-- Logo Footer -->
             <div class="flex items-center gap-3">
                 <svg class="w-8 h-8 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                     <path d="M31 10C19.402 10 10 19.402 10 31C10 42.598 19.402 52 31 52C36.8 52 42.05 49.65 45.85 45.85" stroke="#00D2FF" stroke-width="4.5" stroke-linecap="round"/>
@@ -839,12 +1121,21 @@
                 <div>
                     <span class="font-heading text-lg font-extrabold text-white">Click<span class="text-electric">Conecta</span></span>
                     <span class="text-slate-500 mx-2">•</span>
-                    <span class="text-xs text-slate-400">Ariel Páez</span>
+                    <span class="text-xs text-slate-400">Estudio Digital de Ariel Páez</span>
                 </div>
             </div>
 
-            <p class="text-xs sm:text-sm text-slate-400 text-center md:text-right">
-                © 2026 ClickConecta • Desarrollo Web &amp; Estrategia Digital • Ushuaia, Tierra del Fuego.
+            <div class="flex flex-wrap justify-center gap-5 text-xs text-slate-400">
+                <a href="#servicios" class="hover:text-electric transition-colors">Servicios</a>
+                <a href="#proyectos" class="hover:text-electric transition-colors">Proyectos</a>
+                <a href="#proceso" class="hover:text-electric transition-colors">Proceso</a>
+                <a href="#sobre-mi" class="hover:text-electric transition-colors">Sobre Mí</a>
+                <a href="#planes" class="hover:text-electric transition-colors">Planes</a>
+                <a href="#contacto" class="hover:text-electric transition-colors">Contacto</a>
+            </div>
+
+            <p class="text-xs text-slate-500 text-center md:text-right">
+                © 2026 ClickConecta • Argentina para el mundo.
             </p>
         </div>
     </footer>
