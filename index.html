@@ -1,1146 +1,2278 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ClickConecta | Estudio Digital de Ariel Páez — Web, Marca &amp; Estrategia con IA</title>
-    <meta name="description" content="ClickConecta es un estudio digital argentino que acompaña a emprendedores, comercios, profesionales, pequeñas empresas y organizaciones de todo el mundo con atención y gestión 100% remota.">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300D2FF'/%3E%3Cstop offset='100%25' stop-color='%232563EB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230B1120'/%3E%3Cpath d='M32 12a20 20 0 1 0 14.1 34.1' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 19a13 13 0 1 0 9.2 22.2' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='16' r='3' fill='%2300D2FF'/%3E%3Cpath d='M32 32 L50 39 L42 43 L38 51 Z' fill='%2300D2FF' stroke='%23FFFFFF' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="./assets/styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ClickConecta | Programador Web para Negocios Reales</title>
+  <meta name="description" content="Programo páginas web rápidas y catálogos simples para recibir pedidos por WhatsApp. Trato directo, explicación fácil y pensado para tu celular." />
+  <meta name="theme-color" content="#0F355C" />
+
+  <!-- Vista previa al compartir por WhatsApp / redes (subí portada-clickconecta.jpg de 1200x630) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="ClickConecta | Programación Web Simple para tu Negocio" />
+  <meta property="og:description" content="Páginas web claras y catálogos para pedir por WhatsApp. Mirá ejemplos reales en vivo." />
+  <meta property="og:url" content="https://arielnpaez.github.io/ClickConecta/" />
+  <meta property="og:image" content="https://arielnpaez.github.io/ClickConecta/portada-clickconecta.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon SVG integrado (legible en pestañas claras y oscuras) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F355C'/%3E%3Cg transform='translate(49.5 49.5) rotate(-45) scale(1.18)'%3E%3Cellipse cx='0' cy='0' rx='40' ry='19' fill='%2338BDF8'/%3E%3Cellipse cx='0' cy='-1.4' rx='31.5' ry='13.2' fill='%230F355C'/%3E%3Crect x='-7' y='-26' width='14' height='15' rx='1.5' fill='%230F355C'/%3E%3Cpath d='M-1.6 -8.4 Q0 -12.6 1.6 -8.4 L15.6 25.0 Q17.0 28.2 14.0 26.2 L1.8 18.6 Q0 17.4 -1.8 18.6 L-14.0 26.2 Q-17.0 28.2 -15.6 25.0 Z' fill='%230F355C' stroke='%230F355C' stroke-width='6.5' stroke-linejoin='round'/%3E%3Crect x='-4.5' y='-22.2' width='9' height='9' rx='0.9' fill='%23F4B923'/%3E%3Cpath d='M-1.6 -8.4 Q0 -12.6 1.6 -8.4 L15.6 25.0 Q17.0 28.2 14.0 26.2 L1.8 18.6 Q0 17.4 -1.8 18.6 L-14.0 26.2 Q-17.0 28.2 -15.6 25.0 Z' fill='%23FFFFFF'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #FFFFFF;
+      --bg-alt: #F8FAFC;
+      --bg-dark: #0B1120;
+      --brand-navy: #0F355C;
+      --brand-blue: #176BB7;
+      --brand-gold: #F4B923;
+      --text-main: #0B1120;
+      --text-muted: #475569;
+      --primary: #2563EB;
+      --primary-hover: #1D4ED8;
+      --accent: #00D2FF;
+      --green: #16A34A;
+      --green-dark: #15803D;
+      --green-soft: #F0FDF4;
+      --red: #DC2626;
+      --red-soft: #FEF2F2;
+      --border: #E2E8F0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* ANIMACIÓN DEL LOGO CLICK CONECTA */
+    .cc-logo-svg {
+      flex-shrink: 0;
+      overflow: visible;
+    }
+
+    .cc-cursor,
+    .cc-spark,
+    .cc-ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .cc-ripple {
+      opacity: 0;
+    }
+
+    @keyframes cc-cursor-click {
+      0%   { transform: translateY(5px); opacity: 0.9; }
+      35%  { transform: translateY(0); opacity: 1; }
+      58%  { transform: translateY(-2px) scale(0.95); }
+      78%  { transform: translateY(0.8px) scale(1); }
+      100% { transform: translateY(0) scale(1); }
+    }
+
+    @keyframes cc-spark-pulse {
+      0%, 50% { transform: scale(1); }
+      62%     { transform: scale(1.38); }
+      85%     { transform: scale(0.95); }
+      100%    { transform: scale(1); }
+    }
+
+    @keyframes cc-ripple-wave {
+      0%, 52% { transform: scale(1); opacity: 0; }
+      60%     { transform: scale(1.1); opacity: 0.92; }
+      100%    { transform: scale(2.8); opacity: 0; }
+    }
+
+    @keyframes cc-hover-press {
+      0%   { transform: translateY(0) scale(1); }
+      45%  { transform: translateY(-2px) scale(0.94); }
+      100% { transform: translateY(0) scale(1); }
+    }
+
+    @keyframes cc-hover-spark {
+      0%   { transform: scale(1); }
+      35%  { transform: scale(1.38); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes cc-hover-ripple {
+      0%   { transform: scale(1); opacity: 0.95; }
+      100% { transform: scale(2.7); opacity: 0; }
+    }
+
+    .cc-logo-svg .cc-cursor {
+      animation: cc-cursor-click 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.15s 1 both;
+    }
+
+    .cc-logo-svg .cc-spark {
+      animation: cc-spark-pulse 1.15s ease-out 0.15s 1 both;
+    }
+
+    .cc-logo-svg .cc-ripple {
+      animation: cc-ripple-wave 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.15s 1 both;
+    }
+
+    .brand-logo:hover .cc-cursor,
+    .footer-brand:hover .cc-cursor {
+      animation: cc-hover-press 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .brand-logo:hover .cc-spark,
+    .footer-brand:hover .cc-spark {
+      animation: cc-hover-spark 0.45s ease-out;
+    }
+
+    .brand-logo:hover .cc-ripple,
+    .footer-brand:hover .cc-ripple {
+      animation: cc-hover-ripple 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cc-logo-svg .cc-cursor,
+      .cc-logo-svg .cc-spark,
+      .cc-logo-svg .cc-ripple,
+      .brand-logo:hover .cc-cursor,
+      .brand-logo:hover .cc-spark,
+      .brand-logo:hover .cc-ripple,
+      .footer-brand:hover .cc-cursor,
+      .footer-brand:hover .cc-spark,
+      .footer-brand:hover .cc-ripple {
+        animation: none !important;
+      }
+    }
+
+    /* BANNER DINÁMICO DESDE FOOTER DE CLIENTE (?ref=...) */
+    .ref-banner {
+      display: none;
+      background: #0F172A;
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .ref-banner.visible {
+      display: block;
+    }
+
+    .ref-banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.7rem 0;
+      flex-wrap: wrap;
+    }
+
+    .ref-banner-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .ref-cta {
+      background: var(--accent);
+      color: #0B1120;
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+
+    .ref-close {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #CBD5E1;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    /* ENCABEZADO */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+      gap: 1rem;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.58rem;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.12;
+    }
+
+    .brand-name {
+      font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+      font-weight: 400;
+      font-size: 1.24rem;
+      letter-spacing: 0.015em;
+      color: var(--brand-blue);
+      white-space: nowrap;
+    }
+
+    .brand-name strong {
+      font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+      font-weight: 800;
+      color: var(--brand-navy);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #64748B;
+      margin-top: 0.1rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .btn-icon-nav {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-main);
+      padding: 0.58rem 0.9rem;
+      min-height: 42px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn-icon-nav:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-nav {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 0.6rem 1.1rem;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 9px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--accent);
+      transition: 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn-nav:hover {
+      background: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--bg-dark);
+      flex-shrink: 0;
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 0.75rem 1.25rem 1.2rem;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a,
+    .mobile-menu button {
+      padding: 0.75rem 0.6rem;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--text-main);
+      border-radius: 8px;
+      text-align: left;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .mobile-menu a:hover,
+    .mobile-menu button:hover {
+      background: var(--bg-alt);
+      color: var(--primary);
+    }
+
+    /* PORTADA */
+    .hero {
+      padding: 3.4rem 0 3.2rem;
+      background-color: #FFFFFF;
+      background-image:
+        radial-gradient(circle at 88% 18%, rgba(0, 210, 255, 0.13) 0%, transparent 40%),
+        radial-gradient(circle at 12% 85%, rgba(37, 99, 235, 0.08) 0%, transparent 45%),
+        linear-gradient(to right, rgba(226, 232, 240, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 0.35) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.28fr 0.72fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+      background: #EFF6FF;
+      border: 1px solid #DBEAFE;
+      padding: 0.32rem 0.78rem;
+      border-radius: 99px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.1vw, 3.05rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+      color: var(--bg-dark);
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 1.6rem;
+      max-width: 570px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+      padding: 0.92rem 1.55rem;
+      min-height: 48px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: #FFFFFF;
+      padding: 0.92rem 1.5rem;
+      min-height: 48px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--green-dark);
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-main);
+      padding: 0.9rem 1.45rem;
+      min-height: 48px;
+      border-radius: 11px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.15rem;
+      margin-top: 1.7rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .hero-highlights span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 600;
+    }
+
+    .dot-check {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* TARJETA PERSONAL */
+    .profile-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--brand-navy);
+      border-radius: 18px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 16px 36px rgba(11, 17, 32, 0.08);
+      text-align: center;
+    }
+
+    .profile-photo-wrap {
+      width: 124px;
+      height: 124px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--accent), var(--brand-blue));
+      position: relative;
+    }
+
+    .profile-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      background: #0B1120;
+      display: block;
+    }
+
+    .profile-fallback {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #0B1120;
+      color: #FFFFFF;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 2.2rem;
+      letter-spacing: -0.04em;
+    }
+
+    .profile-photo-wrap.no-photo img {
+      display: none;
+    }
+
+    .profile-photo-wrap.no-photo .profile-fallback {
+      display: flex;
+    }
+
+    .profile-card h2 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      margin-bottom: 0.15rem;
+    }
+
+    .profile-role {
+      font-size: 0.88rem;
+      color: var(--brand-blue);
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+    }
+
+    .profile-bio {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1.1rem;
+    }
+
+    .skills-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.42rem;
+    }
+
+    .skills-pills span {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.68rem;
+      border-radius: 99px;
+      color: var(--text-main);
+    }
+
+    /* SECCIONES */
+    section {
+      padding: 4rem 0;
+      scroll-margin-top: 84px;
+    }
+
+    .alt-bg {
+      background: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 2.4rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.65rem;
+      color: var(--bg-dark);
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* COMPARATIVA VISUAL ANTES VS DESPUÉS */
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .ba-card {
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      border: 1.5px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .ba-before {
+      background: var(--red-soft);
+      border-color: #FECACA;
+    }
+
+    .ba-after {
+      background: var(--green-soft);
+      border-color: #BBF7D0;
+    }
+
+    .ba-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .ba-before .ba-label { color: var(--red); }
+    .ba-after .ba-label { color: var(--green-dark); }
+
+    .chat-mock {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .bubble {
+      background: #FFFFFF;
+      border: 1px solid #FECACA;
+      padding: 0.6rem 0.85rem;
+      border-radius: 12px 12px 12px 4px;
+      font-size: 0.88rem;
+      color: #475569;
+      align-self: flex-start;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .bubble.alt {
+      align-self: flex-end;
+      background: #FEE2E2;
+      border-color: #FCA5A5;
+      border-radius: 12px 12px 4px 12px;
+      color: #7F1D1D;
+      font-weight: 500;
+    }
+
+    .web-mock {
+      background: #FFFFFF;
+      border: 1px solid #BBF7D0;
+      border-radius: 12px;
+      padding: 0.9rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .web-mock-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+
+    .web-mock-row strong {
+      color: var(--bg-dark);
+    }
+
+    .web-mock-btn {
+      background: var(--green);
+      color: #FFFFFF;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-align: center;
+      padding: 0.58rem;
+      border-radius: 8px;
+    }
+
+    .ba-foot {
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: var(--bg-dark);
+      margin-top: auto;
+    }
+
+    /* PROBLEMA -> SOLUCIÓN COMPACTO */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .help-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .help-top {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+    }
+
+    .help-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--bg-dark);
+      line-height: 1.25;
+    }
+
+    .help-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* BLOQUE TRANQUILIDAD: POR QUÉ NO PIDO TARJETAS NI DATOS BANCARIOS */
+    .trust-box {
+      margin-top: 1.85rem;
+      background: var(--green-soft);
+      border: 1.5px solid #BBF7D0;
+      border-left: 5px solid var(--green);
+      border-radius: var(--radius);
+      padding: 1.65rem 1.75rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.15rem 1.35rem;
+      align-items: start;
+      scroll-margin-top: 96px;
+    }
+
+    .trust-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #DCFCE7;
+      color: var(--green-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .trust-content h3 {
+      font-size: 1.16rem;
+      font-weight: 800;
+      color: var(--bg-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .trust-content p {
+      font-size: 0.95rem;
+      color: #334155;
+      margin-bottom: 0.95rem;
+    }
+
+    .trust-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.6rem 1.15rem;
+      list-style: none;
+    }
+
+    .trust-points li {
+      position: relative;
+      padding-left: 1.35rem;
+      font-size: 0.9rem;
+      color: #1E293B;
+      font-weight: 600;
+    }
+
+    .trust-points li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--green-dark);
+      font-weight: 800;
+    }
+
+    /* FILTROS DE PORTAFOLIO */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.05rem;
+      min-height: 44px;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background: var(--bg-dark);
+      border-color: var(--bg-dark);
+      color: #FFFFFF;
+    }
+
+    /* PORTAFOLIO / EJEMPLOS REALES */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.45rem;
+    }
+
+    .project-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 18px rgba(11, 17, 32, 0.04);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .project-card.is-hidden {
+      display: none;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px rgba(11, 17, 32, 0.09);
+    }
+
+    .browser-bar {
+      padding: 0.58rem 0.9rem;
+      background: #0F172A;
+      color: #CBD5E1;
+      font-size: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .browser-dots {
+      display: inline-flex;
+      gap: 0.28rem;
+      flex-shrink: 0;
+    }
+
+    .browser-dots i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #475569;
+      display: block;
+    }
+
+    .browser-url {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.16rem 0.55rem;
+      border-radius: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+    }
+
+    .project-banner {
+      padding: 1.25rem 1.35rem 1.05rem;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .banner-pizza { background: linear-gradient(135deg, #991B1B, #DC2626); }
+    .banner-electricista { background: linear-gradient(135deg, #0F172A, #D97706); }
+    .banner-lidherma { background: linear-gradient(135deg, #701A75, #BE185D); }
+    .banner-consultoria { background: linear-gradient(135deg, #0F172A, #1D4ED8); }
+    .banner-estudio { background: linear-gradient(135deg, #1E293B, #475569); }
+    .banner-fundacion { background: linear-gradient(135deg, #065F46, #059669); }
+
+    .project-category {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      opacity: 0.9;
+    }
+
+    .project-banner h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .mini-ui {
+      display: flex;
+      gap: 0.35rem;
+      align-items: center;
+      margin-top: 0.25rem;
+    }
+
+    .mini-ui span {
+      height: 18px;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.22);
+      display: inline-block;
+    }
+
+    .mini-ui .w-lg { flex: 2; }
+    .mini-ui .w-md { flex: 1.2; }
+    .mini-ui .w-sm { flex: 0.8; background: rgba(255, 255, 255, 0.42); }
+
+    .project-body {
+      padding: 1.25rem 1.35rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 0.75rem;
+    }
+
+    .project-summary {
+      font-size: 0.94rem;
+      color: #334155;
+    }
+
+    .project-ideal {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      padding: 0.58rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      color: #475569;
+      margin-top: auto;
+    }
+
+    .btn-demo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      width: 100%;
+      min-height: 46px;
+      padding: 0.78rem 1rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      background: #EFF6FF;
+      color: var(--primary);
+      border: 1px solid #BFDBFE;
+      transition: 0.2s;
+      text-align: center;
+    }
+
+    .btn-demo:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+
+    .btn-demo-pending {
+      background: #F1F5F9;
+      color: #334155;
+      border-color: #CBD5E1;
+    }
+
+    .btn-demo-pending:hover {
+      background: var(--green);
+      color: #FFFFFF;
+      border-color: var(--green);
+    }
+
+    /* SELECTOR INTERACTIVO */
+    .helper-widget {
+      background: #FFFFFF;
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 1.9rem;
+      box-shadow: 0 8px 24px rgba(11, 17, 32, 0.04);
+    }
+
+    .helper-buttons {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .helper-btn {
+      text-align: left;
+      padding: 1rem 1.15rem;
+      min-height: 60px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-alt);
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .helper-btn::before {
+      content: "";
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #94A3B8;
+      flex-shrink: 0;
+    }
+
+    .helper-btn:hover {
+      border-color: var(--primary);
+    }
+
+    .helper-btn.active {
+      background: #EFF6FF;
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .helper-btn.active::before {
+      border-color: var(--primary);
+      background: var(--primary);
+      box-shadow: inset 0 0 0 3px #FFFFFF;
+    }
+
+    .helper-result {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 1.45rem 1.55rem;
+      border-radius: 14px;
+      border-left: 4px solid var(--accent);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.1rem;
+    }
+
+    .helper-result-text {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .helper-result strong {
+      display: block;
+      font-size: 1.12rem;
+      margin-bottom: 0.28rem;
+      color: var(--accent);
+    }
+
+    .helper-result span {
+      font-size: 0.94rem;
+      color: #E2E8F0;
+    }
+
+    .helper-result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .btn-ghost-dark {
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      padding: 0.88rem 1.35rem;
+      min-height: 48px;
+      border-radius: 11px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.2s;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .btn-ghost-dark:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* PASOS SIMPLES */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.85rem;
+    }
+
+    .step-card h3 {
+      font-size: 1.06rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* BLOQUE RECOMENDACIÓN / CIERRE */
+    .cta-box {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 2.85rem 1.75rem;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      margin-bottom: 0.7rem;
+    }
+
+    .cta-box p {
+      color: #CBD5E1;
+      max-width: 560px;
+      margin: 0 auto 1.75rem;
+      font-size: 1.02rem;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .share-strip {
+      margin-top: 1.5rem;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      border-radius: 14px;
+      padding: 1.15rem 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .share-strip p {
+      font-size: 0.94rem;
+      color: #1E3A8A;
+      font-weight: 600;
+    }
+
+    /* PIE DE PÁGINA */
+    footer {
+      padding: 2.3rem 0;
+      background: #0B1120;
+      color: #94A3B8;
+      text-align: center;
+      font-size: 0.88rem;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-brand-name {
+      font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+      font-weight: 400;
+      font-size: 1.08rem;
+      letter-spacing: 0.02em;
+      color: #60A5FA;
+    }
+
+    .footer-brand-name strong {
+      font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.015em;
+    }
+
+    .footer-links {
+      margin-top: 0.85rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.35rem;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      color: #CBD5E1;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: var(--accent);
+    }
+
+    /* BARRA INFERIOR FIJA PARA TABLET Y CELULAR */
+    .tablet-dock {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      background: rgba(11, 17, 32, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 0.45rem 0.5rem calc(0.45rem + env(safe-area-inset-bottom));
+      justify-content: space-around;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .dock-item {
+      flex: 1;
+      min-height: 46px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.18rem;
+      color: #CBD5E1;
+      font-size: 0.72rem;
+      font-weight: 600;
+      border-radius: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.25rem 0.15rem;
+    }
+
+    .dock-item svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .dock-item:active {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .dock-wa {
+      color: #4ADE80;
+    }
+
+    /* MODAL COMPARTIR */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(11, 17, 32, 0.7);
+      backdrop-filter: blur(4px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #FFFFFF;
+      width: 100%;
+      max-width: 410px;
+      border-radius: 18px;
+      padding: 1.65rem;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.28);
+      position: relative;
+      text-align: center;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      color: var(--bg-dark);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .modal-card h3 {
+      font-size: 1.22rem;
+      margin-bottom: 0.35rem;
+      color: var(--bg-dark);
+    }
+
+    .modal-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+    }
+
+    .qr-box {
+      display: none;
+      margin: 0 auto 1.1rem;
+      padding: 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #FFFFFF;
+      width: fit-content;
+    }
+
+    .qr-box.visible {
+      display: block;
+    }
+
+    .qr-box img {
+      width: 170px;
+      height: 170px;
+      display: block;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .modal-actions .btn-whatsapp,
+    .modal-actions .btn-outline,
+    .modal-actions .btn-primary {
+      width: 100%;
+    }
+
+    .copy-feedback {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      min-height: 1.2em;
+      margin-top: 0.65rem;
+    }
+
+    /* ADAPTACIÓN TABLET Y CELULAR */
+    @media (max-width: 1024px) {
+      .tablet-dock {
+        display: flex;
+      }
+      body {
+        padding-bottom: calc(68px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        padding: 2.5rem 0;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .ba-grid,
+      .helper-buttons {
+        grid-template-columns: 1fr;
+      }
+      .nav-links,
+      .btn-nav,
+      .btn-icon-nav {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .trust-box {
+        grid-template-columns: 1fr;
+        padding: 1.35rem 1.25rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero-actions .btn-primary,
+      .hero-actions .btn-outline,
+      .cta-actions a,
+      .helper-result-actions a {
+        width: 100%;
+      }
+      .helper-result {
+        padding: 1.25rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-name {
+        font-size: 1.08rem;
+      }
+      .cc-logo-svg {
+        width: 38px;
+        height: 38px;
+      }
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-electric selection:text-navy-900">
+<body>
 
-    <!-- =====================================================================
-         NAVBAR FIJO CON GLASSMORPHISM Y LOGO VECTORIAL CLICKCONECTA
-         ===================================================================== -->
-    <header class="sticky top-0 z-50 bg-navy-900/85 backdrop-blur-xl border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                
-                <!-- Logotipo Principal Vectorial SVG ClickConecta -->
-                <a href="#" class="flex items-center gap-3 group focus:outline-none">
-                    <svg class="w-10 h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <defs>
-                            <linearGradient id="logoGradNav" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#00D2FF"/>
-                                <stop offset="100%" stop-color="#2563EB"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M31 10C19.402 10 10 19.402 10 31C10 42.598 19.402 52 31 52C36.8 52 42.05 49.65 45.85 45.85" stroke="url(#logoGradNav)" stroke-width="4.2" stroke-linecap="round"/>
-                        <path d="M31 17.5C23.544 17.5 17.5 23.544 17.5 31C17.5 38.456 23.544 44.5 31 44.5C34.4 44.5 37.5 43.25 39.88 41.18" stroke="url(#logoGradNav)" stroke-width="3.8" stroke-linecap="round"/>
-                        <path d="M31 24.5C27.41 24.5 24.5 27.41 24.5 31C24.5 34.59 27.41 37.5 31 37.5" stroke="#00D2FF" stroke-width="3.5" stroke-linecap="round"/>
-                        <line x1="36.5" y1="25.5" x2="46" y2="16" stroke="#00D2FF" stroke-width="3" stroke-linecap="round"/>
-                        <circle cx="48" cy="14" r="3.5" stroke="#00D2FF" stroke-width="2.6" fill="#0B1120"/>
-                        <line x1="41" y1="30" x2="50" y2="30" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
-                        <circle cx="53" cy="30" r="3.2" stroke="#2563EB" stroke-width="2.6" fill="#0B1120"/>
-                        <path d="M32 32L51 39.5L42.5 43.2L38.8 51.8L32 32Z" fill="url(#logoGradNav)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
-                    </svg>
+  <!-- BARRA AUTOMÁTICA SI EL CLIENTE LLEGÓ DESDE EL FOOTER DE OTRA WEB -->
+  <div class="ref-banner" id="ref-banner" role="region" aria-label="Bienvenida por recomendación">
+    <div class="container ref-banner-inner">
+      <span id="ref-banner-text">¡Hola! Llegaste desde una web hecha por ClickConecta. ¿Querés algo así para tu negocio?</span>
+      <div class="ref-banner-actions">
+        <a id="ref-banner-cta" href="#ejemplos" class="ref-cta">Consultar una igual</a>
+        <button type="button" class="ref-close" id="ref-close" aria-label="Cerrar aviso">×</button>
+      </div>
+    </div>
+  </div>
 
-                    <div class="flex flex-col">
-                        <span class="font-heading text-xl sm:text-2xl font-extrabold tracking-tight leading-none text-white">
-                            Click<span class="text-electric">Conecta</span>
-                        </span>
-                        <span class="text-[10px] font-semibold tracking-[0.16em] text-slate-400 uppercase mt-1">
-                            ESTUDIO DIGITAL • ARIEL PÁEZ
-                        </span>
-                    </div>
-                </a>
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand-logo" aria-label="ClickConecta Inicio">
+        <svg class="cc-logo-svg" width="44" height="44" viewBox="12 12 76 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <mask id="cc-mask-header" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#FFFFFF"/>
+              <ellipse cx="0" cy="-2.2" rx="34.5" ry="15.4" fill="#000000"/>
+              <rect x="-5.8" y="-26" width="11.6" height="15" rx="1.4" fill="#000000"/>
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#000000" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+            </mask>
+          </defs>
+          <g transform="translate(49.5 49.5) rotate(-45)">
+            <g mask="url(#cc-mask-header)">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#176BB7"/>
+            </g>
+            <rect class="cc-ripple" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="none" stroke="#F4B923" stroke-width="2.2"/>
+            <rect class="cc-spark" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="#F4B923"/>
+            <g class="cc-cursor">
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#0F355C"/>
+            </g>
+          </g>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name"><strong>CLICK</strong> CONECTA</span>
+          <span class="brand-sub">Ariel Páez · Programador Web</span>
+        </div>
+      </a>
 
-                <!-- Enlaces de navegación (Escritorio - Orden persuasivo) -->
-                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
-                    <a href="#servicios" class="hover:text-electric transition-colors">Servicios</a>
-                    <a href="#caso-la-herencia" class="hover:text-electric transition-colors">Caso de Éxito</a>
-                    <a href="#proyectos" class="hover:text-electric transition-colors">Proyectos</a>
-                    <a href="#proceso" class="hover:text-electric transition-colors">Proceso</a>
-                    <a href="#sobre-mi" class="hover:text-electric transition-colors">Sobre Mí</a>
-                    <a href="#planes" class="hover:text-electric transition-colors">Planes</a>
-                </nav>
+      <nav class="nav-links" aria-label="Menú principal">
+        <a href="#antes-despues">Cómo ayuda</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#ejemplos">Ejemplos</a>
+        <a href="#elegir">¿Cuál me sirve?</a>
+        <a href="precios.html">Valores</a>
+      </nav>
 
-                <!-- Botón CTA Directo -->
-                <div class="hidden sm:flex items-center gap-3">
-                    <a href="#" data-wa-link class="inline-flex items-center gap-2 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-sm px-5 py-2.5 rounded-xl transition-all duration-300 shadow-glow-blue">
-                        <span>Hablemos</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-                    </a>
-                </div>
+      <div class="nav-actions">
+        <button type="button" class="btn-icon-nav" data-open-share>Compartir</button>
+        <a href="#" data-wa-ariel="Hola Ariel, vi tu página ClickConecta y quiero hacerte una consulta para mi negocio" target="_blank" rel="noopener noreferrer" class="btn-nav">Escribime</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
 
-                <!-- Botón Menú Móvil -->
-                <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-xl text-slate-200 hover:bg-slate-800 focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                    </svg>
-                </button>
-            </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#antes-despues">Antes vs. Después</a>
+      <a href="#seguridad">Sin tarjetas ni datos bancarios</a>
+      <a href="#ejemplos">Ejemplos reales</a>
+      <a href="#elegir">Elegir qué me conviene</a>
+      <a href="#como-trabajo">Cómo trabajo</a>
+      <a href="precios.html">Ver valores orientativos</a>
+      <button type="button" data-open-share>Compartir esta página</button>
+      <a href="#" data-wa-ariel="Hola Ariel, vi tu página ClickConecta y quiero hacerte una consulta" target="_blank" rel="noopener noreferrer" style="color: var(--green-dark);">Hablar por WhatsApp →</a>
+    </div>
+  </header>
+
+  <!-- PORTADA -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Programación web simple · Sin palabras técnicas</span>
+        <h1>Programo la web de tu negocio para que <span>te escriban más fácil.</span></h1>
+        <p class="hero-lead">Creo páginas rápidas y catálogos claros para pedir por WhatsApp. Yo me encargo del código y la parte técnica; vos solo recibís los mensajes listos en tu celular.</p>
+        <div class="hero-actions">
+          <a href="#ejemplos" class="btn-primary">Ver trabajos en vivo</a>
+          <a href="#elegir" class="btn-outline">¿Qué necesita mi local?</a>
+        </div>
+        <div class="hero-highlights">
+          <span><i class="dot-check"></i> Ushuaia y a distancia</span>
+          <span><i class="dot-check"></i> Rápida en cualquier celular</span>
+          <span><i class="dot-check"></i> Sin tarjetas ni comisiones</span>
+        </div>
+      </div>
+
+      <!-- TARJETA PERSONAL CON RESPALDO SI FALTA LA FOTO -->
+      <div class="profile-card">
+        <div class="profile-photo-wrap" id="photo-wrap">
+          <img id="profile-img" src="TU-FOTO.jpg" alt="Ariel Páez - Programador Web ClickConecta">
+          <div class="profile-fallback" aria-hidden="true">AP</div>
+        </div>
+        <h2>Ariel Páez</h2>
+        <div class="profile-role">Programador Web · ClickConecta</div>
+        <p class="profile-bio">Vengo de la atención al público y las ventas. Entiendo el ritmo de un mostrador, por eso programo soluciones prácticas que ahorran tiempo y ordenan tus pedidos.</p>
+        <div class="skills-pills">
+          <span>Páginas a medida</span>
+          <span>Catálogos WhatsApp</span>
+          <span>Buscadores</span>
+          <span>Imagen de marca</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES VS DESPUÉS -->
+  <section id="antes-despues">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">La diferencia en el día a día</span>
+        <h2>Así cambia la atención cuando tenés tu web</h2>
+        <p>No necesitás saber de sistemas. Pasás de responder fotos sueltas todo el día a mandar un solo enlace ordenado.</p>
+      </div>
+
+      <div class="ba-grid">
+        <div class="ba-card ba-before">
+          <span class="ba-label">✕ Antes · Todo suelto en el chat</span>
+          <div class="chat-mock">
+            <div class="bubble">“Hola, ¿qué precio tiene?”</div>
+            <div class="bubble alt">“Ahí te busco la foto en la galería...”</div>
+            <div class="bubble">“¿Qué horarios tienen? ¿Hacen envío?”</div>
+          </div>
+          <p class="ba-foot">Respondés lo mismo 20 veces por día y perdés ventas cuando estás ocupado.</p>
         </div>
 
-        <!-- Menú Desplegable Móvil -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-navy-850 border-b border-slate-800 px-4 pt-3 pb-6 space-y-2">
-            <a href="#servicios" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Servicios &amp; Soluciones</a>
-            <a href="#caso-la-herencia" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Caso de Éxito: La Herencia</a>
-            <a href="#proyectos" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Proyectos en Vivo</a>
-            <a href="#proceso" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Proceso de Trabajo</a>
-            <a href="#sobre-mi" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Sobre Mí (Ariel Páez)</a>
-            <a href="#planes" class="block py-2.5 px-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-electric">Inversión &amp; Planes</a>
-            <div class="pt-3">
-                <a href="#" data-wa-link class="w-full flex items-center justify-center gap-2 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold py-3 px-4 rounded-xl transition-colors">
-                    <span>Hablemos por WhatsApp</span>
-                </a>
+        <div class="ba-card ba-after">
+          <span class="ba-label">✓ Después · Con tu web ClickConecta</span>
+          <div class="web-mock">
+            <div class="web-mock-row">
+              <strong>Producto o servicio</strong>
+              <span>Foto + Precio claro</span>
             </div>
+            <div class="web-mock-row">
+              <strong>Horarios y ubicación</strong>
+              <span>A un toque</span>
+            </div>
+            <div class="web-mock-btn">Enviar pedido listo por WhatsApp ✓</div>
+          </div>
+          <p class="ba-foot">El cliente mira tranquilo, elige y te llega el mensaje ordenado para cerrar la venta.</p>
         </div>
-    </header>
+      </div>
 
-    <!-- =====================================================================
-         1. HERO SECTION: POSICIONAMIENTO GLOBAL + IDENTIDAD HUMANA
-         ===================================================================== -->
-    <section class="relative pt-14 pb-20 lg:pt-20 lg:pb-28 overflow-hidden border-b border-slate-800/80 bg-tech-grid">
-        <div class="absolute -top-32 -left-32 w-96 h-96 bg-conecta/20 rounded-full blur-[120px] pointer-events-none"></div>
-        <div class="absolute top-1/3 -right-32 w-96 h-96 bg-electric/15 rounded-full blur-[130px] pointer-events-none"></div>
-
-        <!-- Canvas sutil de nodos conectados -->
-        <canvas id="network-canvas"></canvas>
-
-        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-                
-                <!-- Columna Izquierda: Slogan y Propuesta de Valor -->
-                <div class="lg:col-span-7 text-left">
-                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-navy-850/90 border border-slate-700/80 text-xs sm:text-sm font-semibold text-slate-200 mb-6 shadow-sm">
-                        <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-electric opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-electric"></span>
-                        </span>
-                        <span>Estudio Digital Argentino • Atención y Gestión 100% Remota al Mundo</span>
-                    </div>
-
-                    <h1 class="text-4xl sm:text-5xl lg:text-[50px] font-extrabold text-white tracking-tight leading-[1.12] mb-6">
-                        De una idea inicial a una <span class="text-gradient-brand">marca sólida y una presencia digital que vende</span>
-                    </h1>
-
-                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8 max-w-2xl">
-                        <strong class="text-white">ClickConecta</strong> es un estudio digital argentino que acompaña a emprendedores, comercios, profesionales, pequeñas empresas y organizaciones de todo el mundo a mejorar su <strong class="text-electric">presencia, comunicación y operación digital</strong>, con atención y gestión 100% remota.
-                    </p>
-
-                    <!-- Botones de Acción (Enfocados en conversar y ver resultados primero) -->
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
-                        <a href="#" data-wa-link class="inline-flex items-center justify-center gap-2.5 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-base px-7 py-4 rounded-xl shadow-glow-blue transition-all duration-300 transform hover:-translate-y-0.5">
-                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                            <span>Hablemos por WhatsApp</span>
-                        </a>
-                        <a href="#proyectos" class="inline-flex items-center justify-center gap-2 bg-navy-850/90 hover:bg-slate-800 text-white border border-slate-700 hover:border-electric font-bold text-base px-7 py-4 rounded-xl transition-all">
-                            <span>Ver Proyectos Reales</span>
-                            <svg class="w-4 h-4 text-electric" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
-                        </a>
-                    </div>
-
-                    <!-- Pilares Rápidos -->
-                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/90">
-                        <div>
-                            <p class="font-mono text-lg sm:text-xl font-bold text-electric">GLOBAL</p>
-                            <p class="text-xs sm:text-sm text-slate-400">Gestión 100% remota</p>
-                        </div>
-                        <div>
-                            <p class="font-mono text-lg sm:text-xl font-bold text-white">0 → 100</p>
-                            <p class="text-xs sm:text-sm text-slate-400">Marca, diseño y web</p>
-                        </div>
-                        <div>
-                            <p class="font-mono text-lg sm:text-xl font-bold text-electric">MKT + IA</p>
-                            <p class="text-xs sm:text-sm text-slate-400">Estrategia y prompts pro</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Columna Derecha: Tarjeta Visual del Fundador con Foto Real -->
-                <div class="lg:col-span-5">
-                    <div class="relative mx-auto max-w-md lg:max-w-none">
-                        <div class="bg-navy-850/90 backdrop-blur-md rounded-2xl border border-slate-700/80 p-3.5 shadow-card-dark relative">
-                            <div class="relative aspect-[4/4.6] rounded-xl overflow-hidden bg-navy-900 border border-slate-800">
-                                <img src="./ariel-workspace.jpeg" 
-                                     alt="Ariel Páez - Fundador de ClickConecta"
-                                     class="w-full h-full object-cover object-top">
-
-                                <!-- Tarjeta superpuesta inferior con Identidad -->
-                                <div class="absolute bottom-3 left-3 right-3 bg-navy-900/90 backdrop-blur-md border border-slate-700/90 rounded-xl p-3.5 flex items-center justify-between gap-3">
-                                    <div>
-                                        <p class="font-heading text-sm sm:text-base font-extrabold text-white leading-tight">
-                                            Ariel Páez
-                                        </p>
-                                        <p class="text-xs text-electric font-medium mt-0.5">
-                                            Fundador de ClickConecta • Ushuaia para el mundo
-                                        </p>
-                                    </div>
-                                    <span class="px-2.5 py-1 rounded-lg bg-conecta/20 border border-conecta/40 text-electric font-mono text-[11px] font-bold shrink-0">
-                                        &lt;/&gt;
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Badge flotante -->
-                        <div class="hidden sm:flex items-center gap-3 bg-navy-850 border border-slate-700 shadow-glow rounded-xl p-3.5 absolute -bottom-5 -left-6 animate-float">
-                            <div class="w-10 h-10 rounded-lg bg-gradient-brand text-navy-900 flex items-center justify-center font-bold">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                            </div>
-                            <div>
-                                <p class="text-xs font-extrabold text-white">Alcance Internacional</p>
-                                <p class="text-[11px] text-slate-400">Atención directa desde Argentina</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+      <div class="grid-2">
+        <div class="help-card">
+          <span class="help-top">Pedidos ordenados</span>
+          <h3>Catálogo listo para el celular</h3>
+          <p>Mostrás fotos, medidas y precios con buscador simple. El pedido llega armado directo a tu WhatsApp, sin comisiones ni datos bancarios en la página.</p>
         </div>
-    </section>
-
-    <!-- =====================================================================
-         2. SERVICIOS Y SOLUCIONES (ENFOQUE EN VALOR ANTES DE HABLAR DE PRECIOS)
-         ===================================================================== -->
-    <section id="servicios" class="py-20 lg:py-28 bg-navy-850 border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-14 reveal">
-                <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                    &lt;soluciones_integrales&gt;
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-                    Todo lo que tu negocio necesita para crecer en digital
-                </h2>
-                <p class="text-base sm:text-lg text-slate-400">
-                    Ya sea que partas únicamente con una idea o busques profesionalizar un comercio o empresa en marcha, diseñamos la solución exacta para mejorar tu comunicación, imagen y ventas.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-7 reveal">
-                <!-- Pilar 1: Desarrollo Web & Tiendas -->
-                <div class="bg-navy-900 rounded-2xl p-7 border-glow flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/20 border border-conecta/40 text-electric flex items-center justify-center mb-5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">Desarrollo Web, Catálogos y Tiendas</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
-                            Construimos sitios rápidos, modernos y adaptados a celulares, pensados para convertir visitantes en clientes reales:
-                        </p>
-                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Landing Pages de alta conversión</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Webs Corporativas e Institucionales</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Catálogos digitales con pedidos a WhatsApp</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Tiendas Online completas autogestionables</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Pilar 2: Identidad Visual y Marca desde Cero -->
-                <div class="bg-navy-900 rounded-2xl p-7 border-glow flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-electric/15 border border-electric/35 text-electric flex items-center justify-center mb-5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">Creación de Marca e Identidad Visual</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
-                            Si solo tenés la idea de lo que querés vender o ofrecer, te acompaño en todo el nacimiento visual y conceptual de tu proyecto:
-                        </p>
-                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Creación de nombre (Naming) y concepto</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Diseño de logotipo principal y variantes</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Paleta cromática y sistema tipográfico</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Piezas gráficas para redes y lanzamiento</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Pilar 3: Marketing Digital + Ingeniería de Prompts IA -->
-                <div class="bg-navy-900 rounded-2xl p-7 border-glow flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-conecta/20 border border-conecta/40 text-electric flex items-center justify-center mb-5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                        </div>
-                        <h3 class="text-xl font-extrabold text-white mb-3">Marketing Digital &amp; Estrategia con IA</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
-                            Combinamos criterio comercial real con dominio avanzado de prompts e Inteligencia Artificial para potenciar cada entrega:
-                        </p>
-                        <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Estructura comercial y propuesta de valor</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Copywriting persuasivo orientado a venta</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Generación visual asistida con IA de nivel estudio</li>
-                            <li class="flex items-center gap-2"><span class="text-electric font-bold">✓</span> Optimización de procesos y operación digital</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div class="help-card">
+          <span class="help-top">Confianza inmediata</span>
+          <h3>Página propia y prolija</h3>
+          <p>Cuando te buscan o te recomiendan, ven una web seria con tus trabajos, horarios y contacto directo.</p>
         </div>
-    </section>
-
-    <!-- =====================================================================
-         3. CASO DE ESTUDIO REAL "DE CERO A MARCA COMPLETA"
-         HISTORIA DE "LA HERENCIA — RECETAS DE FAMILIA" + MARKETING & IA
-         ===================================================================== -->
-    <section id="caso-la-herencia" class="py-20 lg:py-28 bg-navy-900 border-b border-slate-800/80 relative overflow-hidden">
-        <div class="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 bg-electric/10 rounded-full blur-[130px] pointer-events-none"></div>
-
-        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="reveal bg-gradient-to-br from-navy-850 via-navy-850 to-slate-900 rounded-3xl border border-slate-700/90 p-7 sm:p-10 lg:p-12 shadow-card-dark">
-                
-                <!-- Encabezado del Caso de Estudio -->
-                <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-800">
-                    <div>
-                        <span class="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-electric mb-2">
-                            <span>★ CASO REAL DE DESARROLLO INTEGRAL DE MARCA</span>
-                        </span>
-                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
-                            Cómo nació <span class="text-gradient-brand">"La Herencia — Recetas de Familia"</span> partiendo únicamente de una idea
-                        </h2>
-                    </div>
-                    <a href="https://la-herencia.github.io/recetasdefamilia/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-sm px-5 py-3 rounded-xl transition-all shadow-glow-blue shrink-0">
-                        <span>Ver web de La Herencia</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </a>
-                </div>
-
-                <!-- Contenido en 2 columnas -->
-                <div class="grid lg:grid-cols-12 gap-10 items-start">
-                    <div class="lg:col-span-5 space-y-5">
-                        <div class="bg-navy-900/90 border border-slate-800 rounded-2xl p-6">
-                            <p class="font-mono text-xs text-electric font-bold uppercase mb-2">El punto de partida</p>
-                            <h3 class="text-lg font-extrabold text-white mb-3">
-                                "Lo único que sabíamos era que íbamos a vender prepizzas con mi mujer"
-                            </h3>
-                            <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-4">
-                                No teníamos nombre, ni logotipo, ni paleta de colores, ni página web. Solo teníamos una receta casera buenísima y las ganas de emprender juntos.
-                            </p>
-                            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-                                A partir de esa única certeza, apliqué mi metodología combinando <strong class="text-white">branding, marketing digital e ingeniería de prompts con Inteligencia Artificial</strong> para construir una identidad cálida, memorable y lista para vender desde el primer día.
-                            </p>
-                        </div>
-
-                        <div class="bg-conecta/10 border border-conecta/35 rounded-2xl p-6">
-                            <div class="flex items-center gap-2.5 mb-3">
-                                <span class="w-8 h-8 rounded-lg bg-electric/20 text-electric flex items-center justify-center font-mono font-bold text-xs">AI</span>
-                                <h4 class="font-extrabold text-white text-base">Marketing + Ingeniería de Prompts</h4>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                                Hoy la Inteligencia Artificial es una herramienta poderosa, pero <strong class="text-white">el valor está en saber qué pedirle y cómo dirigirla con criterio comercial</strong>. Uso prompts estratégicos y conocimientos de marketing para crear conceptos de marca, copywriting persuasivo y visuales comerciales de nivel agencia con agilidad.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-7">
-                        <p class="font-mono text-xs text-slate-400 uppercase tracking-wider mb-4">
-                            Todo lo que se desarrolló desde cero en este proyecto:
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-4">
-                            <div class="bg-navy-900/80 border border-slate-800 rounded-xl p-5">
-                                <span class="font-mono text-xs font-bold text-electric block mb-1">01. NAMING &amp; CONCEPTO</span>
-                                <h4 class="font-bold text-white text-base mb-1.5">Creación del Nombre e Identidad</h4>
-                                <p class="text-xs text-slate-400 leading-relaxed">
-                                    Nació <strong class="text-slate-200">"La Herencia — Recetas de Familia"</strong>, un nombre que transmite tradición artesanal, confianza y sabor casero.
-                                </p>
-                            </div>
-
-                            <div class="bg-navy-900/80 border border-slate-800 rounded-xl p-5">
-                                <span class="font-mono text-xs font-bold text-electric block mb-1">02. DISEÑO VISUAL &amp; LOGO</span>
-                                <h4 class="font-bold text-white text-base mb-1.5">Logotipo, Colores y Gráfica</h4>
-                                <p class="text-xs text-slate-400 leading-relaxed">
-                                    Diseño completo del logotipo, tipografías, etiquetas y piezas gráficas promocionales optimizadas con herramientas visuales e IA.
-                                </p>
-                            </div>
-
-                            <div class="bg-navy-900/80 border border-slate-800 rounded-xl p-5">
-                                <span class="font-mono text-xs font-bold text-electric block mb-1">03. ESTRATEGIA DE MARKETING</span>
-                                <h4 class="font-bold text-white text-base mb-1.5">Combos, Copywriting &amp; Redes</h4>
-                                <p class="text-xs text-slate-400 leading-relaxed">
-                                    Armado de oferta comercial atractiva, textos persuasivos y presencia coordinada en redes sociales (<span class="text-slate-200 font-mono">@laherencia.tdf</span>).
-                                </p>
-                            </div>
-
-                            <div class="bg-navy-900/80 border border-slate-800 rounded-xl p-5">
-                                <span class="font-mono text-xs font-bold text-electric block mb-1">04. TIENDA &amp; PEDIDOS WHATSAPP</span>
-                                <h4 class="font-bold text-white text-base mb-1.5">Catálogo Web Interactivo</h4>
-                                <p class="text-xs text-slate-400 leading-relaxed">
-                                    Sitio web responsive donde cada cliente elige sus productos y combos, y envía el pedido armado directo a WhatsApp.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="mt-6 p-5 rounded-2xl bg-navy-950/90 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                            <div>
-                                <p class="text-sm font-bold text-white">¿Tenés una idea de negocio y no sabés cómo darle forma?</p>
-                                <p class="text-xs text-slate-400 mt-0.5">Hacemos exactamente este mismo proceso de cero a lanzamiento para tu proyecto.</p>
-                            </div>
-                            <button type="button" onclick="seleccionarServicio('Marca integral + página web (Solo tengo la idea inicial)')" class="inline-flex items-center gap-2 bg-electric hover:bg-white text-navy-950 font-extrabold text-xs px-4 py-2.5 rounded-xl transition-colors shrink-0">
-                                <span>Contame tu idea</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="help-card">
+          <span class="help-top">Identidad pareja</span>
+          <h3>Logo, colores y presentación</h3>
+          <p>Si todavía no tenés marca armada, la dejamos lista para que coincida con tus redes, folletos y tu página.</p>
         </div>
-    </section>
-
-    <!-- =====================================================================
-         4. PORTAFOLIO DE PROYECTOS REALES ENLAZADOS
-         ===================================================================== -->
-    <section id="proyectos" class="py-20 lg:py-28 bg-navy-850 border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal">
-                <div class="max-w-2xl">
-                    <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                        &lt;proyectos_reales&gt;
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">
-                        Proyectos reales desarrollados y en línea
-                    </h2>
-                    <p class="text-base sm:text-lg text-slate-400">
-                        Sitios creados a medida que hoy representan negocios, consultoras y profesionales reales. Explorá cada plataforma en vivo.
-                    </p>
-                </div>
-                <div class="inline-flex items-center gap-2 text-xs font-mono text-electric bg-electric/10 border border-electric/25 px-3.5 py-2 rounded-lg">
-                    <span>● 100% Responsivos &amp; Funcionales</span>
-                </div>
-            </div>
-
-            <div class="grid lg:grid-cols-3 gap-8">
-                <!-- PROYECTO 1: Números Claros -->
-                <article class="reveal flex flex-col bg-navy-900 rounded-2xl border-glow overflow-hidden group">
-                    <div class="bg-gradient-to-br from-slate-900 to-navy-950 p-5 border-b border-slate-800 h-52 flex flex-col justify-between relative">
-                        <div class="flex items-center justify-between">
-                            <span class="text-[11px] font-mono text-slate-400 truncate max-w-[210px]">claudiojgodoy.github.io/numeros-claros</span>
-                            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold">EN LÍNEA</span>
-                        </div>
-                        <div class="bg-navy-850/95 border border-slate-700/80 rounded-xl p-4 my-auto group-hover:border-electric/50 transition-colors">
-                            <div class="flex items-center gap-2.5 mb-2">
-                                <div class="w-7 h-7 rounded-lg bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-400 font-bold text-xs">$</div>
-                                <span class="text-white font-bold text-sm">Números Claros</span>
-                            </div>
-                            <p class="text-slate-300 text-xs leading-relaxed">
-                                Plataforma web de consultoría financiera y de gestión con enfoque claro, ordenado y ejecutivo.
-                            </p>
-                        </div>
-                        <div class="flex gap-2">
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Consultoría Financiera</span>
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Gestión</span>
-                        </div>
-                    </div>
-
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <h3 class="text-xl font-extrabold text-white mb-2 group-hover:text-electric transition-colors">
-                                Números Claros
-                            </h3>
-                            <p class="text-sm text-slate-400 leading-relaxed mb-6">
-                                Sitio profesional diseñado para consultoría financiera y de gestión, enfocado en claridad visual, confianza y contacto directo.
-                            </p>
-                        </div>
-                        <a href="https://claudiojgodoy.github.io/numeros-claros/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
-                            <span>Visitar proyecto en vivo</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- PROYECTO 2: La Herencia — Recetas de Familia -->
-                <article class="reveal flex flex-col bg-navy-900 rounded-2xl border-glow overflow-hidden group">
-                    <div class="bg-gradient-to-br from-amber-950/60 to-navy-950 p-5 border-b border-slate-800 h-52 flex flex-col justify-between relative">
-                        <div class="flex items-center justify-between">
-                            <span class="text-[11px] font-mono text-slate-400 truncate max-w-[210px]">la-herencia.github.io/recetasdefamilia</span>
-                            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold">EN LÍNEA</span>
-                        </div>
-                        <div class="bg-navy-850/95 border border-slate-700/80 rounded-xl p-4 my-auto group-hover:border-electric/50 transition-colors">
-                            <div class="flex items-center gap-2.5 mb-2">
-                                <div class="w-7 h-7 rounded-lg bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400 font-bold text-xs">LH</div>
-                                <span class="text-white font-bold text-sm">La Herencia — Recetas de Familia</span>
-                            </div>
-                            <p class="text-slate-300 text-xs leading-relaxed">
-                                Marca integral y catálogo web gastronómico con pedidos armados y enviados directo a WhatsApp.
-                            </p>
-                        </div>
-                        <div class="flex gap-2">
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Branding 0→100</span>
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Catálogo WhatsApp</span>
-                        </div>
-                    </div>
-
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <h3 class="text-xl font-extrabold text-white mb-2 group-hover:text-electric transition-colors">
-                                La Herencia — Recetas de Familia
-                            </h3>
-                            <p class="text-sm text-slate-400 leading-relaxed mb-6">
-                                Desarrollo completo desde cero: naming, identidad visual, gráfica promocional y catálogo web interactivo para gastronomía artesanal.
-                            </p>
-                        </div>
-                        <a href="https://la-herencia.github.io/recetasdefamilia/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
-                            <span>Visitar proyecto en vivo</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- PROYECTO 3: Estudio Jurídico Dra. Mercedes Páez -->
-                <article class="reveal flex flex-col bg-navy-900 rounded-2xl border-glow overflow-hidden group">
-                    <div class="bg-gradient-to-br from-blue-950/70 to-navy-950 p-5 border-b border-slate-800 h-52 flex flex-col justify-between relative">
-                        <div class="flex items-center justify-between">
-                            <span class="text-[11px] font-mono text-slate-400 truncate max-w-[210px]">dramercedes.github.io/estudio</span>
-                            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold">EN LÍNEA</span>
-                        </div>
-                        <div class="bg-navy-850/95 border border-slate-700/80 rounded-xl p-4 my-auto group-hover:border-electric/50 transition-colors">
-                            <div class="flex items-center gap-2.5 mb-2">
-                                <div class="w-7 h-7 rounded-lg bg-electric/20 border border-electric/40 flex items-center justify-center text-electric font-bold text-xs">§</div>
-                                <span class="text-white font-bold text-sm">Estudio Dra. Mercedes Páez</span>
-                            </div>
-                            <p class="text-slate-300 text-xs leading-relaxed">
-                                Presencia digital profesional y captación ágil de consultas jurídicas.
-                            </p>
-                        </div>
-                        <div class="flex gap-2">
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Servicios Legales</span>
-                            <span class="text-[10px] font-semibold bg-white/5 text-slate-300 px-2.5 py-1 rounded">Institucional</span>
-                        </div>
-                    </div>
-
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <h3 class="text-xl font-extrabold text-white mb-2 group-hover:text-electric transition-colors">
-                                Estudio Jurídico Dra. Mercedes Páez
-                            </h3>
-                            <p class="text-sm text-slate-400 leading-relaxed mb-6">
-                                Sitio institucional sobrio y confiable diseñado para presentar áreas de práctica legal y facilitar la captación directa de consultas.
-                            </p>
-                        </div>
-                        <a href="https://dramercedes.github.io/estudio/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-navy-850 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-sm transition-all">
-                            <span>Visitar proyecto en vivo</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                        </a>
-                    </div>
-                </article>
-            </div>
+        <div class="help-card">
+          <span class="help-top">Código liviano</span>
+          <h3>Hecha para cargar rápido</h3>
+          <p>Uso programación limpia (y herramientas modernas para agilizar textos e ideas) revisando todo a mano para que no falle.</p>
         </div>
-    </section>
+      </div>
 
-    <!-- =====================================================================
-         5. PROCESO DE TRABAJO REMOTO EN 4 PASOS CLAROS
-         ===================================================================== -->
-    <section id="proceso" class="py-20 lg:py-24 bg-navy-900 border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-14 reveal">
-                <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                    &lt;metodología_remota&gt;
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-                    Cómo trabajamos juntos de forma ágil y 100% remota
-                </h2>
-                <p class="text-base sm:text-lg text-slate-400">
-                    Un proceso claro, ordenado y sin tecnicismos innecesarios para acompañarte desde la primera charla hasta la publicación.
-                </p>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
-                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
-                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">01</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Diagnóstico y Alcance</h3>
-                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Conversamos sobre tu idea, negocio u organización, definimos objetivos concretos y armamos una propuesta a medida.
-                    </p>
-                </div>
-
-                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
-                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">02</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Identidad &amp; Estructura</h3>
-                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Definimos estética visual, logotipo (si partís de cero), arquitectura de contenidos y mensajes comerciales persuasivos.
-                    </p>
-                </div>
-
-                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
-                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">03</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Desarrollo &amp; Ajustes</h3>
-                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Programamos tu plataforma optimizada para móviles, integramos WhatsApp y realizamos las rondas de ajuste acordadas.
-                    </p>
-                </div>
-
-                <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 relative">
-                    <span class="font-mono text-2xl font-extrabold text-electric/40 block mb-3">04</span>
-                    <h3 class="text-lg font-extrabold text-white mb-2">Lanzamiento en Línea</h3>
-                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                        Publicamos tu sitio listo para recibir clientes desde cualquier dispositivo, con entrega limpia y total autonomía.
-                    </p>
-                </div>
-            </div>
+      <!-- BLOQUE TRANQUILIDAD: POR QUÉ NO PIDO TARJETAS NI DATOS BANCARIOS -->
+      <div class="trust-box" id="seguridad">
+        <div class="trust-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
         </div>
-    </section>
-
-    <!-- =====================================================================
-         6. IDENTIDAD HUMANA ("DETRÁS DEL CÓDIGO" - ARIEL PÁEZ)
-         ===================================================================== -->
-    <section id="sobre-mi" class="py-20 lg:py-28 bg-navy-850 border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 items-center reveal">
-                
-                <!-- Columna Fotográfica Realista -->
-                <div class="lg:col-span-5">
-                    <div class="relative max-w-md mx-auto">
-                        <div class="absolute -inset-2.5 rounded-3xl bg-gradient-brand opacity-20 blur-md pointer-events-none"></div>
-                        <div class="relative bg-navy-900 p-3 rounded-2xl border border-slate-700/90 shadow-card-dark">
-                            <div class="aspect-[4/4.8] rounded-xl overflow-hidden bg-navy-950 relative border border-slate-800">
-                                <img src="./ariel-workspace.jpeg" 
-                                     alt="Ariel Páez - Fundador de ClickConecta"
-                                     class="w-full h-full object-cover object-top">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Columna de Historia Auténtica y Enfoque Estratégico -->
-                <div class="lg:col-span-7">
-                    <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                        &lt;detrás_del_código • quién_impulsa_clickconecta&gt;
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-6">
-                        De Ushuaia para el mundo: criterio comercial, tecnología e Inteligencia Artificial aplicada
-                    </h2>
-                    
-                    <div class="space-y-4 text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
-                        <p>
-                            Soy <strong class="text-white">Ariel Páez</strong>, fundador de <strong class="text-electric">ClickConecta</strong>. Desde <strong class="text-white">Ushuaia, Tierra del Fuego (Argentina)</strong>, trabajo de manera 100% remota acompañando a emprendedores, comercios, profesionales, pequeñas empresas y organizaciones de cualquier lugar del mundo.
-                        </p>
-                        <p>
-                            Mi enfoque une <strong class="text-white">desarrollo web moderno, experiencia comercial real, Marketing Digital e Ingeniería de Prompts con Inteligencia Artificial</strong>. Utilizo la IA de forma estratégica para acelerar análisis, optimizar contenidos persuasivos y elevar la calidad visual, logrando resultados de nivel agencia con agilidad y trato humano directo.
-                        </p>
-                    </div>
-
-                    <!-- 4 Valores Humanos -->
-                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
-                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
-                            <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">01</div>
-                            <div>
-                                <h4 class="font-bold text-white text-sm">Gestión 100% remota y global</h4>
-                                <p class="text-xs text-slate-400 mt-1">Procesos claros y comunicación fluida estés en Argentina o en cualquier país.</p>
-                            </div>
-                        </div>
-                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
-                            <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">02</div>
-                            <div>
-                                <h4 class="font-bold text-white text-sm">Marketing + Ingeniería de Prompts IA</h4>
-                                <p class="text-xs text-slate-400 mt-1">IA aplicada con criterio comercial para lograr resultados de agencia sin burocracia.</p>
-                            </div>
-                        </div>
-                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
-                            <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">03</div>
-                            <div>
-                                <h4 class="font-bold text-white text-sm">Experiencia emprendedora real</h4>
-                                <p class="text-xs text-slate-400 mt-1">Entiendo lo que significa construir una marca desde cero y convertir visitas en ventas.</p>
-                            </div>
-                        </div>
-                        <div class="bg-navy-900/90 p-4 rounded-xl border border-slate-800 flex items-start gap-3.5">
-                            <div class="w-9 h-9 rounded-lg bg-electric/15 text-electric flex items-center justify-center font-mono font-bold text-sm shrink-0">04</div>
-                            <div>
-                                <h4 class="font-bold text-white text-sm">Atención directa sin intermediarios</h4>
-                                <p class="text-xs text-slate-400 mt-1">Hablás directamente conmigo desde la idea inicial hasta la publicación.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <a href="#" data-wa-link class="inline-flex items-center gap-2 font-bold text-electric hover:text-white transition-colors group">
-                        <span>Charlemos sobre tu proyecto por WhatsApp</span>
-                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
-
-            </div>
+        <div class="trust-content">
+          <h3>Por qué no pido tarjetas ni datos bancarios en la web</h3>
+          <p>Trabajo con páginas directas y livianas que derivan cada pedido a tu WhatsApp. Al no cargar ni guardar números de tarjeta, claves ni cuentas bancarias en el sitio, cuidás tu negocio y tus clientes consultan con más tranquilidad.</p>
+          <ul class="trust-points">
+            <li>Menos exposición a filtraciones de datos o estafas en la página.</li>
+            <li>Cobrás por tus medios de siempre (efectivo, transferencia o QR).</li>
+            <li>Sin comisiones por venta ni plataformas intermedias.</li>
+            <li>Confirmás el pedido y el stock antes de cobrar.</li>
+          </ul>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- =====================================================================
-         7. INVERSIÓN, PLANES DE REFERENCIA (USD PRINCIPAL + CONVERSIÓN BNA OFICIAL)
-         ===================================================================== -->
-    <section id="planes" class="py-20 lg:py-28 bg-navy-900 border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 reveal">
-                <div class="max-w-2xl">
-                    <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                        &lt;inversión_y_planes&gt;
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-                        Planes e inversión de referencia
-                    </h2>
-                    <p class="text-base sm:text-lg text-slate-400">
-                        Valores expresados en <strong class="text-white">Dólares Estadounidenses (USD)</strong> como referencia internacional <strong class="text-white">“desde”</strong>, con su conversión automática a <strong class="text-white">Pesos Argentinos (ARS)</strong> según cotización oficial para facilitar tu lectura.
-                    </p>
-                </div>
+  <!-- EJEMPLOS REALES CON FILTROS POR RUBRO -->
+  <section id="ejemplos" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Portfolio en vivo</span>
+        <h2>Mirá páginas reales según tu rubro</h2>
+        <p>Filtrá por tipo de negocio y tocá cualquiera para abrirla y probarla como si fueras tu cliente.</p>
+      </div>
 
-                <!-- Indicador de Referencia Cambiaria Dólar Oficial Banco Nación -->
-                <div class="bg-navy-850 border border-slate-700/90 rounded-2xl p-4 shrink-0">
-                    <div class="flex items-center justify-between gap-4 mb-1">
-                        <span class="text-[11px] font-mono uppercase tracking-wider text-slate-400">Dólar Oficial BNA (Venta):</span>
-                        <span id="bna-rate-display" class="font-mono text-sm font-bold text-electric">$1.655 ARS</span>
-                    </div>
-                    <p class="text-[11px] text-slate-400">
-                        Ref. Banco Nación al <span id="bna-date-display" class="text-slate-300 font-medium">13/12/2026</span> • Conversión automática
-                    </p>
-                </div>
-            </div>
+      <div class="filter-bar" role="group" aria-label="Filtrar ejemplos por rubro">
+        <button type="button" class="filter-btn active" data-filter="todos">Todos (6)</button>
+        <button type="button" class="filter-btn" data-filter="comercio">Comercios y pedidos (3)</button>
+        <button type="button" class="filter-btn" data-filter="servicios">Profesionales (2)</button>
+        <button type="button" class="filter-btn" data-filter="institucional">Instituciones (1)</button>
+      </div>
 
-            <!-- Tabla / Grilla de Servicios con USD Principal y Conversión ARS Oficial -->
-            <div class="reveal bg-navy-850 rounded-3xl border border-slate-700/80 overflow-hidden shadow-card-dark mb-16">
-                <!-- Encabezado de tabla en escritorio -->
-                <div class="hidden md:grid md:grid-cols-12 gap-4 px-8 py-4 bg-navy-950/90 border-b border-slate-800 text-xs font-mono font-bold uppercase tracking-wider text-slate-400">
-                    <div class="col-span-5">Servicio &amp; Alcance Base</div>
-                    <div class="col-span-3 text-right">Inversión desde (USD)</div>
-                    <div class="col-span-2 text-right">Conversión (ARS)*</div>
-                    <div class="col-span-2 text-right">Acción</div>
-                </div>
+      <div class="projects-grid">
+        <!-- 1. La Herencia -->
+        <article class="project-card" data-category="comercio">
+          <div class="browser-bar">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url">la-herencia.github.io/recetasdefamilia</span>
+          </div>
+          <div class="project-banner banner-pizza">
+            <span class="project-category">Comida · Marca + Catálogo</span>
+            <h3>La Herencia</h3>
+            <div class="mini-ui" aria-hidden="true"><span class="w-lg"></span><span class="w-sm"></span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-summary">Marca desde cero y catálogo simple para elegir productos desde el celular y mandar el pedido listo por WhatsApp.</p>
+            <div class="project-ideal"><strong>Ideal para:</strong> rotiserías, pastelerías y venta por pedido.</div>
+            <a href="https://la-herencia.github.io/recetasdefamilia/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+          </div>
+        </article>
 
-                <div id="pricing-rows" class="divide-y divide-slate-800/90">
-                    <!-- Servicio 1: Identidad visual -->
-                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="270">
-                        <div class="md:col-span-5">
-                            <div class="flex items-center gap-2.5 mb-1">
-                                <span class="font-mono text-xs text-electric font-bold">01</span>
-                                <h3 class="text-lg font-extrabold text-white">Identidad visual</h3>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-400">Creación desde cero de nombre (naming), logotipo principal y variantes, paleta cromática, tipografías y piezas gráficas base.</p>
-                        </div>
-                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
-                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 270</span>
-                        </div>
-                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
-                            <div>
-                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $446.850 ARS</span>
-                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
-                            </div>
-                        </div>
-                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
-                            <button type="button" onclick="seleccionarServicio('Identidad visual (Desde USD 270)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
-                                <span>Consultar</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
+        <!-- 2. El Electricista -->
+        <article class="project-card" data-category="comercio">
+          <div class="browser-bar">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url" id="url-electricista">En etapa final</span>
+          </div>
+          <div class="project-banner banner-electricista">
+            <span class="project-category">Comercio · Buscador + Presupuestos</span>
+            <h3>El Electricista</h3>
+            <div class="mini-ui" aria-hidden="true"><span class="w-lg"></span><span class="w-md"></span><span class="w-sm"></span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-summary">Catálogo con buscador de materiales (cables, herramientas, cámaras) que deriva cada presupuesto por WhatsApp o correo.</p>
+            <div class="project-ideal"><strong>Ideal para:</strong> ferreterías, corralones y locales con muchos artículos.</div>
+            <a id="link-electricista" href="#" data-wa-ariel="Hola Ariel, vi El Electricista en tu web y me gustaría ver una demo" target="_blank" rel="noopener noreferrer" class="btn-demo btn-demo-pending">Pedime la demo por WhatsApp</a>
+          </div>
+        </article>
 
-                    <!-- Servicio 2: Landing page -->
-                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="295">
-                        <div class="md:col-span-5">
-                            <div class="flex items-center gap-2.5 mb-1">
-                                <span class="font-mono text-xs text-electric font-bold">02</span>
-                                <h3 class="text-lg font-extrabold text-white">Landing page</h3>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-400">Página única de alta conversión enfocada en presentar tu oferta y captar consultas directas a WhatsApp.</p>
-                        </div>
-                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
-                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 295</span>
-                        </div>
-                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
-                            <div>
-                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $488.225 ARS</span>
-                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
-                            </div>
-                        </div>
-                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
-                            <button type="button" onclick="seleccionarServicio('Landing page (Desde USD 295)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
-                                <span>Consultar</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
+        <!-- 3. Lidherma -->
+        <article class="project-card" data-category="comercio">
+          <div class="browser-bar">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url" id="url-lidherma">En etapa final</span>
+          </div>
+          <div class="project-banner banner-lidherma">
+            <span class="project-category">Local · Catálogo + Guía de piel</span>
+            <h3>Lidherma Ushuaia Skinhouse</h3>
+            <div class="mini-ui" aria-hidden="true"><span class="w-md"></span><span class="w-lg"></span><span class="w-sm"></span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-summary">Catálogo por línea con buscador, guía rápida según tipo de piel y pedido directo a WhatsApp.</p>
+            <div class="project-ideal"><strong>Ideal para:</strong> estética, perfumerías, farmacias e indumentaria.</div>
+            <a id="link-lidherma" href="#" data-wa-ariel="Hola Ariel, vi Lidherma Ushuaia Skinhouse en tu web y me gustaría ver una demo" target="_blank" rel="noopener noreferrer" class="btn-demo btn-demo-pending">Pedime la demo por WhatsApp</a>
+          </div>
+        </article>
 
-                    <!-- Servicio 3: Web corporativa -->
-                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="515">
-                        <div class="md:col-span-5">
-                            <div class="flex items-center gap-2.5 mb-1">
-                                <span class="font-mono text-xs text-electric font-bold">03</span>
-                                <h3 class="text-lg font-extrabold text-white">Web corporativa</h3>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-400">Sitio institucional multi-sección para empresas, estudios profesionales y organizaciones con autoridad digital.</p>
-                        </div>
-                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
-                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 515</span>
-                        </div>
-                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
-                            <div>
-                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $852.325 ARS</span>
-                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
-                            </div>
-                        </div>
-                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
-                            <button type="button" onclick="seleccionarServicio('Web corporativa (Desde USD 515)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
-                                <span>Consultar</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
+        <!-- 4. Números Claros -->
+        <article class="project-card" data-category="servicios">
+          <div class="browser-bar">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url">claudiojgodoy.github.io/numeros-claros</span>
+          </div>
+          <div class="project-banner banner-consultoria">
+            <span class="project-category">Asesoría · Servicios y casos</span>
+            <h3>Números Claros</h3>
+            <div class="mini-ui" aria-hidden="true"><span class="w-md"></span><span class="w-md"></span><span class="w-sm"></span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-summary">Página directa con casos prácticos y ejemplos simples para que comercios entiendan rápido cómo mejorar sus ganancias.</p>
+            <div class="project-ideal"><strong>Ideal para:</strong> asesores, estudios contables e inmobiliarias.</div>
+            <a href="https://claudiojgodoy.github.io/numeros-claros/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+          </div>
+        </article>
 
-                    <!-- Servicio 4: Catálogo digital con WhatsApp -->
-                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="575">
-                        <div class="md:col-span-5">
-                            <div class="flex items-center gap-2.5 mb-1">
-                                <span class="font-mono text-xs text-electric font-bold">04</span>
-                                <h3 class="text-lg font-extrabold text-white">Catálogo digital con WhatsApp</h3>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-400">Exhibición interactiva de productos o combos donde el cliente arma su pedido y lo envía listo a tu WhatsApp.</p>
-                        </div>
-                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
-                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 575</span>
-                        </div>
-                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
-                            <div>
-                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $951.625 ARS</span>
-                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
-                            </div>
-                        </div>
-                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
-                            <button type="button" onclick="seleccionarServicio('Catálogo digital con WhatsApp (Desde USD 575)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
-                                <span>Consultar</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
+        <!-- 5. Estudio Jurídico -->
+        <article class="project-card" data-category="servicios">
+          <div class="browser-bar">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url">dramercedes.github.io/estudio</span>
+          </div>
+          <div class="project-banner banner-estudio">
+            <span class="project-category">Profesionales · Presencia y turnos</span>
+            <h3>Estudio Dra. Mercedes Páez</h3>
+            <div class="mini-ui" aria-hidden="true"><span class="w-lg"></span><span class="w-sm"></span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-summary">Imagen seria que respalda el nombre del estudio en internet y facilita pedir consulta sin vueltas.</p>
+            <div class="project-ideal"><strong>Ideal para:</strong> abogados, consultorios y arquitectos.</div>
+            <a href="https://dramercedes.github.io/estudio/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+          </div>
+        </article>
 
-                    <!-- Servicio 5: Tienda online -->
-                    <div class="p-6 md:px-8 md:py-5 grid md:grid-cols-12 gap-4 items-center hover:bg-navy-800/40 transition-colors" data-usd="845">
-                        <div class="md:col-span-5">
-                            <div class="flex items-center gap-2.5 mb-1">
-                                <span class="font-mono text-xs text-electric font-bold">05</span>
-                                <h3 class="text-lg font-extrabold text-white">Tienda online</h3>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-400">E-commerce autogestionable completo con carrito, categorías, integración de pasarelas de pago y envíos.</p>
-                        </div>
-                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
-                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 845</span>
-                        </div>
-                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
-                            <div>
-                                <span class="ars-equiv font-mono text-sm font-bold text-slate-200">≈ $1.398.475 ARS</span>
-                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
-                            </div>
-                        </div>
-                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
-                            <button type="button" onclick="seleccionarServicio('Tienda online (Desde USD 845)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs px-4 py-2.5 rounded-xl transition-all">
-                                <span>Consultar</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
+        <!-- 6. Fundación Kiri Allichay -->
+        <article class="project-card" data-category="institucional">
+          <div class="browser-bar">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url">arielnpaez.github.io/quiriallichay</span>
+          </div>
+          <div class="project-banner banner-fundacion">
+            <span class="project-category">Instituciones · Talleres e historia</span>
+            <h3>Fundación Kiri Allichay</h3>
+            <div class="mini-ui" aria-hidden="true"><span class="w-md"></span><span class="w-lg"></span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-summary">Sitio ordenado para mostrar talleres, historia y vías de contacto en un solo enlace fácil de compartir.</p>
+            <div class="project-ideal"><strong>Ideal para:</strong> fundaciones, clubes, cursos y academias.</div>
+            <a href="https://arielnpaez.github.io/quiriallichay/" target="_blank" rel="noopener noreferrer" class="btn-demo">Abrir página en vivo →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-                    <!-- Servicio 6: Marca integral + página web (Destacado) -->
-                    <div class="p-6 md:px-8 md:py-6 grid md:grid-cols-12 gap-4 items-center bg-gradient-to-r from-conecta/15 via-navy-850 to-navy-850 hover:from-conecta/20 transition-colors" data-usd="1090">
-                        <div class="md:col-span-5">
-                            <div class="flex flex-wrap items-center gap-2 mb-1">
-                                <span class="font-mono text-xs text-electric font-bold">06</span>
-                                <h3 class="text-lg font-extrabold text-white">Marca integral + página web</h3>
-                                <span class="px-2 py-0.5 rounded bg-electric/15 border border-electric/40 text-electric font-mono text-[10px] font-bold">SOLUCIÓN COMPLETA</span>
-                            </div>
-                            <p class="text-xs sm:text-sm text-slate-300">De cero a lanzamiento: naming, identidad visual completa, estrategia comercial con marketing e IA + desarrollo de tu plataforma web.</p>
-                        </div>
-                        <div class="md:col-span-3 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">Desde (USD):</span>
-                            <span class="font-mono text-xl font-extrabold text-electric">Desde USD 1.090</span>
-                        </div>
-                        <div class="md:col-span-2 flex md:block justify-between items-center md:text-right">
-                            <span class="md:hidden text-xs text-slate-400">En Pesos (ARS)*:</span>
-                            <div>
-                                <span class="ars-equiv font-mono text-sm font-bold text-white">≈ $1.803.950 ARS</span>
-                                <span class="block text-[10px] text-slate-400">BNA Oficial</span>
-                            </div>
-                        </div>
-                        <div class="md:col-span-2 md:text-right pt-2 md:pt-0">
-                            <button type="button" onclick="seleccionarServicio('Marca integral + página web (Desde USD 1.090)')" class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-conecta hover:bg-electric text-white hover:text-navy-950 font-extrabold text-xs px-4 py-2.5 rounded-xl shadow-glow-blue transition-all">
-                                <span>Consultar</span>
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                </div>
+  <!-- SELECTOR RÁPIDO -->
+  <section id="elegir">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">En 10 segundos</span>
+        <h2>Tocá lo que más se parece a tu negocio hoy</h2>
+        <p>Te digo al instante qué te conviene armar y cuál es el valor orientativo.</p>
+      </div>
 
-                <!-- Aviso Aclaratorio sobre Valores "Desde" y Conversión Oficial BNA -->
-                <div class="bg-navy-950/95 px-6 sm:px-8 py-4 border-t border-slate-800 flex items-start gap-3">
-                    <svg class="w-5 h-5 text-electric shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    <p class="text-xs text-slate-400 leading-relaxed">
-                        <strong class="text-slate-200">*Nota sobre valores y conversión cambiaria:</strong> Todos los valores se expresan en dólares estadounidenses (USD) como referencia <strong class="text-slate-200">“desde”</strong>, sujetos al alcance, funcionalidades, contenidos, integraciones y requerimientos particulares de cada proyecto. La conversión a pesos argentinos (ARS) se calcula automáticamente según la cotización del <strong class="text-slate-200">Dólar Oficial del Banco de la Nación Argentina (BNA tipo vendedor)</strong> vigente al momento de la actualización, como referencia orientativa para facilitar tu lectura.
-                    </p>
-                </div>
-            </div>
+      <div class="helper-widget">
+        <div class="helper-buttons">
+          <button type="button" class="helper-btn active"
+            data-title="Te conviene: Catálogo con WhatsApp"
+            data-desc="Ordenás fotos y precios en un solo enlace. El cliente arma el pedido y te lo manda listo, cobrando como siempre y sin comisiones."
+            data-plan="catalogo"
+            data-msg="Hola Ariel, vi tu web y creo que me serviría un Catálogo con pedidos por WhatsApp">
+            Recibo pedidos por WhatsApp y quiero ordenarlos
+          </button>
 
-            <!-- SUBSECCIÓN: PLANES DE MANTENIMIENTO OPCIONALES (USD + CONVERSIÓN BNA) -->
-            <div id="mantenimiento" class="pt-6 mb-16 reveal">
-                <div class="max-w-3xl mb-10">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric/10 border border-electric/30 text-electric font-mono text-xs font-bold mb-3">
-                        <span>100% OPCIONAL • SIN ATADURAS OBLIGATORIAS</span>
-                    </div>
-                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-3">
-                        Planes de mantenimiento mensual (Opcional)
-                    </h3>
-                    <p class="text-sm sm:text-base text-slate-400">
-                        Tu sitio es tuyo desde el primer día: <strong class="text-white">el mantenimiento es un servicio opcional y no es obligatorio</strong>. Si querés delegar actualizaciones, respaldos y mejoras continuas, podés elegir un plan mensual acordando previamente su alcance:
-                    </p>
-                </div>
+          <button type="button" class="helper-btn"
+            data-title="Te conviene: Página puntual de presentación"
+            data-desc="Ideal para empezar simple: una página directa que genera confianza, explica qué ofrecés y lleva a tu WhatsApp en un toque."
+            data-plan="puntual"
+            data-msg="Hola Ariel, vi tu web y quiero consultar por una Página puntual de presentación">
+            Quiero dar confianza y que me escriban clientes
+          </button>
 
-                <div id="maintenance-cards" class="grid md:grid-cols-3 gap-6 lg:gap-8">
-                    <!-- Plan Esencial -->
-                    <div class="bg-navy-850 rounded-2xl p-7 border-glow flex flex-col justify-between" data-usd="33">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Plan 01</span>
-                                <span class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px] font-semibold">Opcional</span>
-                            </div>
-                            <h4 class="text-2xl font-extrabold text-white mb-2">Esencial</h4>
-                            <div class="mb-5 pb-5 border-b border-slate-800">
-                                <div class="flex items-baseline gap-1.5">
-                                    <span class="font-mono text-3xl font-extrabold text-electric">USD 33</span>
-                                    <span class="text-sm text-slate-400">/ mes</span>
-                                </div>
-                                <p class="ars-equiv font-mono text-xs font-semibold text-slate-300 mt-1">≈ $54.615 ARS (BNA Oficial)</p>
-                            </div>
-                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
-                                Revisión técnica básica periódica, actualizaciones preventivas y copias de seguridad (backups) cuando la plataforma lo permita.
-                            </p>
-                        </div>
-                        <button type="button" onclick="seleccionarServicio('Mantenimiento Opcional: Plan Esencial (USD 33/mes)')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs transition-all">
-                            Consultar Plan Esencial
-                        </button>
-                    </div>
+          <button type="button" class="helper-btn"
+            data-title="Te conviene: Combo Marca + Página o Catálogo"
+            data-desc="Armamos tu logo, colores y página o catálogo juntos para que todo se vea parejo desde el primer día y listo para compartir."
+            data-plan="pack"
+            data-msg="Hola Ariel, vi tu web y me interesa el combo de marca más página o catálogo">
+            Quiero logo y página o catálogo todo junto
+          </button>
 
-                    <!-- Plan Profesional -->
-                    <div class="bg-navy-850 rounded-2xl p-7 border border-electric/50 shadow-glow flex flex-col justify-between relative" data-usd="57">
-                        <div class="absolute top-0 right-0 px-3 py-1 bg-electric text-navy-950 font-mono text-[10px] font-extrabold rounded-bl-xl rounded-tr-xl">
-                            MÁS ELEGIDO
-                        </div>
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="font-mono text-xs font-bold uppercase tracking-wider text-electric">Plan 02</span>
-                            </div>
-                            <h4 class="text-2xl font-extrabold text-white mb-2">Profesional</h4>
-                            <div class="mb-5 pb-5 border-b border-slate-800">
-                                <div class="flex items-baseline gap-1.5">
-                                    <span class="font-mono text-3xl font-extrabold text-electric">USD 57</span>
-                                    <span class="text-sm text-slate-400">/ mes</span>
-                                </div>
-                                <p class="ars-equiv font-mono text-xs font-semibold text-slate-300 mt-1">≈ $94.335 ARS (BNA Oficial)</p>
-                            </div>
-                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
-                                Incluye todo el alcance del plan <strong class="text-white">Esencial</strong> más pequeños cambios de contenido, textos o imágenes dentro de un límite mensual acordado.
-                            </p>
-                        </div>
-                        <button type="button" onclick="seleccionarServicio('Mantenimiento Opcional: Plan Profesional (USD 57/mes)')" class="w-full py-3 px-4 rounded-xl bg-conecta hover:bg-electric text-white hover:text-navy-950 font-extrabold text-xs transition-all shadow-glow-blue">
-                            Consultar Plan Profesional
-                        </button>
-                    </div>
-
-                    <!-- Plan Integral -->
-                    <div class="bg-navy-850 rounded-2xl p-7 border-glow flex flex-col justify-between" data-usd="97">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">Plan 03</span>
-                                <span class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px] font-semibold">Opcional</span>
-                            </div>
-                            <h4 class="text-2xl font-extrabold text-white mb-2">Integral</h4>
-                            <div class="mb-5 pb-5 border-b border-slate-800">
-                                <div class="flex items-baseline gap-1.5">
-                                    <span class="font-mono text-3xl font-extrabold text-electric">USD 97</span>
-                                    <span class="text-sm text-slate-400">/ mes</span>
-                                </div>
-                                <p class="ars-equiv font-mono text-xs font-semibold text-slate-300 mt-1">≈ $160.535 ARS (BNA Oficial)</p>
-                            </div>
-                            <p class="text-sm text-slate-300 leading-relaxed mb-6">
-                                Soporte técnico prioritario y una bolsa limitada de horas mensuales de asistencia evolutiva para mejoras y ajustes continuos.
-                            </p>
-                        </div>
-                        <button type="button" onclick="seleccionarServicio('Mantenimiento Opcional: Plan Integral (USD 97/mes)')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-conecta text-white border border-slate-700 hover:border-conecta font-bold text-xs transition-all">
-                            Consultar Plan Integral
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- SUBSECCIÓN: CONDICIONES COMERCIALES TRANSPARENTES -->
-            <div id="condiciones" class="pt-6 border-t border-slate-800/80 reveal">
-                <div class="mb-8">
-                    <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-2">
-                        &lt;condiciones_comerciales&gt;
-                    </span>
-                    <h3 class="text-2xl font-extrabold text-white tracking-tight">
-                        Condiciones de contratación claras y previsibles
-                    </h3>
-                </div>
-
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
-                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">01. FORMA DE PAGO</span>
-                        <h4 class="text-sm font-extrabold text-white mb-1.5">50% Anticipo + 50% Entrega</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Se abona un <strong class="text-slate-200">50% de anticipo</strong> para iniciar el proyecto y el <strong class="text-slate-200">50% restante</strong> antes de la publicación o entrega final.
-                        </p>
-                    </div>
-
-                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
-                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">02. AJUSTES INCLUIDOS</span>
-                        <h4 class="text-sm font-extrabold text-white mb-1.5">Hasta 2 rondas de ajustes</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Incluye <strong class="text-slate-200">hasta dos (2) rondas de ajustes</strong> dentro del alcance acordado. Cambios adicionales o ampliaciones se cotizan aparte.
-                        </p>
-                    </div>
-
-                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
-                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">03. PLAZOS DE ENTREGA</span>
-                        <h4 class="text-sm font-extrabold text-white mb-1.5">Inicio con anticipo y materiales</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Los plazos se definen en cada presupuesto y comienzan a correr una vez recibidos el <strong class="text-slate-200">anticipo y los materiales necesarios</strong>.
-                        </p>
-                    </div>
-
-                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800 sm:col-span-2 lg:col-span-2">
-                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">04. SERVICIOS DE TERCEROS</span>
-                        <h4 class="text-sm font-extrabold text-white mb-1.5">Dominio, hosting, licencias y pasarelas</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Dominio propio, hosting pago, licencias, plataformas externas, pasarelas de pago y costos recurrentes de terceros se detallan por separado, salvo que el presupuesto indique expresamente lo contrario.
-                        </p>
-                    </div>
-
-                    <div class="bg-navy-850/90 rounded-2xl p-5 border border-slate-800">
-                        <span class="font-mono text-xs font-bold text-electric block mb-1.5">05. VALIDEZ DE PRESUPUESTO</span>
-                        <h4 class="text-sm font-extrabold text-white mb-1.5">Vigencia de 7 días corridos</h4>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Cada presupuesto tiene una validez de <strong class="text-slate-200">7 días corridos</strong>. Los valores de referencia se revisan periódicamente según costos y tipo de cambio.
-                        </p>
-                    </div>
-                </div>
-            </div>
+          <button type="button" class="helper-btn"
+            data-title="Te conviene: Logo e imagen de marca"
+            data-desc="Definimos tu logo, colores y estilo para que tus redes, cartelería y futura web se vean prolijos y fáciles de reconocer."
+            data-plan="logo"
+            data-msg="Hola Ariel, vi tu web y quiero mejorar el logo y la imagen de mi marca">
+            Todavía no tengo logo ni colores fijos
+          </button>
         </div>
-    </section>
 
-    <!-- =====================================================================
-         8. GENERADOR INTERACTIVO DE CONSULTA A WHATSAPP
-         ===================================================================== -->
-    <section id="contacto" class="py-20 lg:py-28 bg-navy-850 relative overflow-hidden">
-        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-64 bg-conecta/20 rounded-full blur-[130px] pointer-events-none"></div>
-
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
-            <div class="bg-navy-900 rounded-3xl border border-slate-700/80 p-8 sm:p-12 shadow-card-dark">
-                <div class="grid lg:grid-cols-12 gap-10 items-center">
-                    
-                    <!-- Columna Izquierda: Llamado a la acción -->
-                    <div class="lg:col-span-6">
-                        <span class="inline-block font-mono text-xs font-bold uppercase tracking-widest text-electric mb-3">
-                            &lt;conectemos_hoy&gt;
-                        </span>
-                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4 leading-tight">
-                            ¿Listo para impulsar tu presencia digital?
-                        </h2>
-                        <p class="text-slate-300 text-base leading-relaxed mb-6">
-                            Elegí el servicio que necesitás, contame brevemente sobre tu negocio o idea y abrí WhatsApp con tu consulta lista para enviar.
-                        </p>
-
-                        <div class="space-y-3 text-sm text-slate-300 pt-4 border-t border-slate-800">
-                            <div class="flex items-center gap-3">
-                                <span class="w-8 h-8 rounded-lg bg-electric/10 text-electric flex items-center justify-center shrink-0">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                                </span>
-                                <span>Ushuaia, Argentina • Atención Remota Global • WhatsApp: <strong class="text-white font-mono">+54 9 381 545 4742 </strong></span>
-                            </div>
-                            <div class="flex items-center gap-3">
-                                <span class="w-8 h-8 rounded-lg bg-electric/10 text-electric flex items-center justify-center shrink-0">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                                </span>
-                                <a id="contact-email-link" href="mailto:contacto@clickconecta.net" class="hover:text-electric transition-colors">contacto@clickconecta.net</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Columna Derecha: Formulario Generador de Mensaje WhatsApp -->
-                    <div class="lg:col-span-6">
-                        <form id="whatsapp-builder-form" class="bg-navy-850 p-6 rounded-2xl border border-slate-700/80 space-y-4">
-                            <div>
-                                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Tu Nombre y Rubro / País</label>
-                                <input type="text" id="client-name" required placeholder="Ej: Martín Gómez - Consultora / Argentina" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-electric transition-colors">
-                            </div>
-
-                            <div>
-                                <label for="project-type" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Servicio o Plan de Interés</label>
-                                <select id="project-type" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-electric transition-colors">
-                                    <option value="Marca integral + página web (Desde USD 1.090)">Marca integral + página web (Desde USD 1.090)</option>
-                                    <option value="Identidad visual (Desde USD 270)">Identidad visual (Desde USD 270)</option>
-                                    <option value="Landing page (Desde USD 295)">Landing page (Desde USD 295)</option>
-                                    <option value="Web corporativa (Desde USD 515)">Web corporativa (Desde USD 515)</option>
-                                    <option value="Catálogo digital con WhatsApp (Desde USD 575)">Catálogo digital con WhatsApp (Desde USD 575)</option>
-                                    <option value="Tienda online (Desde USD 845)">Tienda online (Desde USD 845)</option>
-                                    <option value="Marca integral + página web (Solo tengo la idea inicial)">Consulta desde cero (Solo tengo la idea inicial)</option>
-                                    <option value="Mantenimiento Opcional: Plan Esencial (USD 33/mes)">Mantenimiento Opcional: Plan Esencial (USD 33/mes)</option>
-                                    <option value="Mantenimiento Opcional: Plan Profesional (USD 57/mes)">Mantenimiento Opcional: Plan Profesional (USD 57/mes)</option>
-                                    <option value="Mantenimiento Opcional: Plan Integral (USD 97/mes)">Mantenimiento Opcional: Plan Integral (USD 97/mes)</option>
-                                </select>
-                            </div>
-
-                            <div>
-                                <label for="project-detail" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Contame brevemente sobre tu proyecto o idea</label>
-                                <textarea id="project-detail" rows="3" placeholder="Ej: Queremos renovar nuestra imagen digital, armar nuestra web y mejorar la captación de clientes..." class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-electric transition-colors"></textarea>
-                            </div>
-
-                            <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 bg-conecta hover:bg-electric text-white hover:text-navy-900 font-bold text-base py-3.5 px-6 rounded-xl shadow-glow-blue transition-all duration-300">
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                                <span>Enviar consulta por WhatsApp</span>
-                            </button>
-                        </form>
-                    </div>
-
-                </div>
-            </div>
+        <div class="helper-result" id="helper-result">
+          <div class="helper-result-text">
+            <strong id="helper-title">Te conviene: Catálogo con WhatsApp</strong>
+            <span id="helper-desc">Ordenás fotos y precios en un solo enlace. El cliente arma el pedido y te lo manda listo, cobrando como siempre y sin comisiones.</span>
+          </div>
+          <div class="helper-result-actions">
+            <a id="helper-price-link" href="precios.html?plan=catalogo" class="btn-ghost-dark">Ver valor orientativo</a>
+            <a id="helper-cta" href="#" data-wa-ariel="Hola Ariel, vi tu web y creo que me serviría un Catálogo con pedidos por WhatsApp" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">Consultar por WhatsApp</a>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- =====================================================================
-         FOOTER MINIMALISTA CON LOGO VECTORIAL CLICKCONECTA
-         ===================================================================== -->
-    <footer class="bg-navy-950 border-t border-slate-800/90 py-12">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="flex items-center gap-3">
-                <svg class="w-8 h-8 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <path d="M31 10C19.402 10 10 19.402 10 31C10 42.598 19.402 52 31 52C36.8 52 42.05 49.65 45.85 45.85" stroke="#00D2FF" stroke-width="4.5" stroke-linecap="round"/>
-                    <path d="M31 18C23.82 18 18 23.82 18 31C18 38.18 23.82 44 31 44" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
-                    <path d="M32 32L51 39.5L42.5 43.2L38.8 51.8L32 32Z" fill="#00D2FF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
-                </svg>
-                <div>
-                    <span class="font-heading text-lg font-extrabold text-white">Click<span class="text-electric">Conecta</span></span>
-                    <span class="text-slate-500 mx-2">•</span>
-                    <span class="text-xs text-slate-400">Estudio Digital de Ariel Páez</span>
-                </div>
-            </div>
+  <!-- CÓMO TRABAJAMOS -->
+  <section id="como-trabajo" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Sin sorpresas</span>
+        <h2>Así trabajamos en 4 pasos</h2>
+      </div>
 
-            <div class="flex flex-wrap justify-center gap-5 text-xs text-slate-400">
-                <a href="#servicios" class="hover:text-electric transition-colors">Servicios</a>
-                <a href="#proyectos" class="hover:text-electric transition-colors">Proyectos</a>
-                <a href="#proceso" class="hover:text-electric transition-colors">Proceso</a>
-                <a href="#sobre-mi" class="hover:text-electric transition-colors">Sobre Mí</a>
-                <a href="#planes" class="hover:text-electric transition-colors">Planes</a>
-                <a href="#contacto" class="hover:text-electric transition-colors">Contacto</a>
-            </div>
-
-            <p class="text-xs text-slate-500 text-center md:text-right">
-                © 2026 ClickConecta • Argentina para el mundo.
-            </p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h3>Charla de 10 minutos</h3>
+          <p>Me contás qué vendés y te recomiendo la opción más práctica, sin compromiso.</p>
         </div>
-    </footer>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h3>Presupuesto por escrito</h3>
+          <p>Queda claro qué incluye, los tiempos y el valor final en pesos antes de arrancar.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h3>La programo y probás</h3>
+          <p>Vas viendo cómo queda en tu celular, ajustamos detalles y la dejamos fácil de usar.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">4</span>
+          <h3>Publicada y tuya</h3>
+          <p>Lista para compartir en WhatsApp e Instagram, sin guardar tarjetas ni datos de tus clientes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- =====================================================================
-         BOTÓN FLOTANTE DE WHATSAPP
-         ===================================================================== -->
-    <a href="#" data-wa-link aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-400 text-navy-950 p-4 rounded-full shadow-xl shadow-emerald-950/50 flex items-center gap-2.5 transition-all transform hover:scale-105">
-        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-        <span class="hidden sm:inline font-extrabold text-sm pr-1">WhatsApp</span>
+  <!-- CIERRE + RECOMENDAR -->
+  <section>
+    <div class="container">
+      <div class="cta-box">
+        <h2>¿Armamos algo así para tu negocio?</h2>
+        <p>Escribime sin compromiso o pasame tu Instagram. Te respondo con una idea clara de qué te serviría más.</p>
+        <div class="cta-actions">
+          <a href="#" data-wa-ariel="Hola Ariel, me gustaría que me asesores para la página de mi negocio" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">Hablar por WhatsApp</a>
+          <a href="precios.html" class="btn-ghost-dark">Ver valores orientativos →</a>
+        </div>
+      </div>
+
+      <div class="share-strip">
+        <p>¿Te gustó mi trabajo o conocés un negocio que necesite una web simple?</p>
+        <button type="button" class="btn-primary" data-open-share>Compartir esta página</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="container">
+      <a href="#inicio" class="footer-brand" aria-label="Volver arriba ClickConecta">
+        <svg class="cc-logo-svg" width="28" height="28" viewBox="12 12 76 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <mask id="cc-mask-footer" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#FFFFFF"/>
+              <ellipse cx="0" cy="-2.2" rx="34.5" ry="15.4" fill="#000000"/>
+              <rect x="-5.8" y="-26" width="11.6" height="15" rx="1.4" fill="#000000"/>
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#000000" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+            </mask>
+          </defs>
+          <g transform="translate(49.5 49.5) rotate(-45)">
+            <g mask="url(#cc-mask-footer)">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#38BDF8"/>
+            </g>
+            <rect class="cc-ripple" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="none" stroke="#F4B923" stroke-width="2.2"/>
+            <rect class="cc-spark" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="#F4B923"/>
+            <g class="cc-cursor">
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#FFFFFF"/>
+            </g>
+          </g>
+        </svg>
+        <span class="footer-brand-name"><strong>CLICK</strong> CONECTA</span>
+      </a>
+      <p>Ariel Páez · Programador Web en Ushuaia · Atención presencial y a distancia en toda la Argentina.</p>
+      <div class="footer-links">
+        <a href="#seguridad">Sin datos bancarios</a>
+        <a href="#ejemplos">Ejemplos reales</a>
+        <a href="precios.html">Valores orientativos</a>
+        <button type="button" data-open-share>Compartir</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA INFERIOR FIJA PARA TABLET Y CELULAR -->
+  <nav class="tablet-dock" aria-label="Acceso rápido">
+    <a href="#inicio" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+      <span>Inicio</span>
     </a>
-    <script src="./assets/script.js"></script>
+    <a href="#ejemplos" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Ejemplos</span>
+    </a>
+    <a href="#elegir" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><circle cx="12" cy="16.5" r=".5" fill="currentColor"/></svg>
+      <span>Elegir</span>
+    </a>
+    <a href="precios.html" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Valores</span>
+    </a>
+    <button type="button" class="dock-item" data-open-share>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>
+      <span>Compartir</span>
+    </button>
+    <a href="#" data-wa-ariel="Hola Ariel, vi tu web ClickConecta y quiero hacerte una consulta" target="_blank" rel="noopener noreferrer" class="dock-item dock-wa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </nav>
+
+  <!-- MODAL COMPARTIR -->
+  <div class="modal-backdrop" id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="share-close" aria-label="Cerrar">×</button>
+      <h3 id="share-title">Compartir ClickConecta</h3>
+      <p>Ideal para recomendarme a un conocido o guardarte el enlace directo.</p>
+
+      <div class="qr-box" id="qr-box">
+        <img id="qr-img" src="" alt="Código QR hacia ClickConecta">
+      </div>
+
+      <div class="modal-actions">
+        <a id="share-wa-forward" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">Enviar por WhatsApp a un contacto</a>
+        <button type="button" id="share-copy" class="btn-outline">Copiar enlace</button>
+        <button type="button" id="share-native" class="btn-primary" style="display: none;">Más opciones para compartir</button>
+      </div>
+      <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURACION (Editá solo este bloque)
+    // =========================================================================
+    const TELEFONO_WHATSAPP = "5492901000000"; // Tu número real (sin + ni espacios)
+    const URL_SITIO = "https://arielnpaez.github.io/ClickConecta/";
+    const URL_EL_ELECTRICISTA = ""; // Ej: "https://elelectricista.com.ar/"
+    const URL_LIDHERMA = "";        // Ej: "https://arielnpaez.github.io/skinhouse.paseodelfuego/"
+    const FOTO_PERFIL = "TU-FOTO.jpg"; // Nombre exacto de tu foto subida
+    const QR_IMAGEN = "qr-clickconecta.png"; // Opcional: si no existe, se oculta solo
+
+    // 1. Foto de perfil con respaldo automático a iniciales "AP"
+    const photoWrap = document.getElementById("photo-wrap");
+    const profileImg = document.getElementById("profile-img");
+    if (profileImg && photoWrap) {
+      profileImg.addEventListener("error", function () {
+        photoWrap.classList.add("no-photo");
+      });
+      profileImg.src = FOTO_PERFIL;
+    }
+
+    // 2. Actualización segura de enlaces directos a tu WhatsApp
+    function buildWaUrl(mensaje) {
+      return "https://wa.me/" + TELEFONO_WHATSAPP + "?text=" + encodeURIComponent(mensaje);
+    }
+
+    document.querySelectorAll("[data-wa-ariel]").forEach(function (link) {
+      link.href = buildWaUrl(link.getAttribute("data-wa-ariel"));
+    });
+
+    // 3. Banner automático si el visitante vino desde el footer (?ref=...)
+    const CLIENTES_REF = {
+      "la-herencia": "La Herencia",
+      "numeros-claros": "Números Claros",
+      "estudio": "Estudio Dra. Mercedes Páez",
+      "kiri-allichay": "Fundación Kiri Allichay",
+      "el-electricista": "El Electricista",
+      "lidherma": "Lidherma Ushuaia Skinhouse"
+    };
+
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const refRaw = (params.get("ref") || "").trim().toLowerCase();
+      if (refRaw) {
+        const refBanner = document.getElementById("ref-banner");
+        const refText = document.getElementById("ref-banner-text");
+        const refCta = document.getElementById("ref-banner-cta");
+        const nombreCliente = CLIENTES_REF[refRaw];
+
+        if (nombreCliente) {
+          refText.textContent = "¡Hola! Llegaste desde una página que hice para " + nombreCliente + ". ¿Querés una parecida para tu negocio?";
+          refCta.href = buildWaUrl("Hola Ariel, vi tu trabajo en " + nombreCliente + " y quiero consultar por una página para mi negocio");
+        } else {
+          refText.textContent = "¡Hola! Llegaste desde una web hecha por ClickConecta. ¿Querés algo así para tu negocio?";
+          refCta.href = buildWaUrl("Hola Ariel, vi una página creada por ClickConecta y quiero consultar para mi negocio");
+        }
+        refCta.target = "_blank";
+        refCta.rel = "noopener noreferrer";
+        refBanner.classList.add("visible");
+
+        document.getElementById("ref-close").addEventListener("click", function () {
+          refBanner.classList.remove("visible");
+        });
+      }
+    } catch (e) {}
+
+    // 4. Proyectos en etapa final (se activan solos al pegar la URL oficial)
+    function configurarProyectoPendiente(idLink, idUrlLabel, urlOficial) {
+      const link = document.getElementById(idLink);
+      const label = document.getElementById(idUrlLabel);
+      if (!link || !label) return;
+
+      if (urlOficial && urlOficial.trim() !== "") {
+        const limpia = urlOficial.trim();
+        link.href = limpia;
+        link.removeAttribute("data-wa-ariel");
+        link.textContent = "Abrir página en vivo →";
+        link.classList.remove("btn-demo-pending");
+        label.textContent = limpia.replace(/^https?:\/\//, "").replace(/\/$/, "");
+      }
+    }
+    configurarProyectoPendiente("link-electricista", "url-electricista", URL_EL_ELECTRICISTA);
+    configurarProyectoPendiente("link-lidherma", "url-lidherma", URL_LIDHERMA);
+
+    // 5. Menú celular
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuToggle.addEventListener("click", function () {
+      const abierto = mobileMenu.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", abierto ? "true" : "false");
+    });
+
+    mobileMenu.querySelectorAll("a, button").forEach(function (el) {
+      el.addEventListener("click", function () {
+        mobileMenu.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // 6. Filtros de ejemplos por rubro
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const filter = btn.getAttribute("data-filter");
+        filterButtons.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+
+        projectCards.forEach(function (card) {
+          const cat = card.getAttribute("data-category");
+          if (filter === "todos" || cat === filter) {
+            card.classList.remove("is-hidden");
+          } else {
+            card.classList.add("is-hidden");
+          }
+        });
+      });
+    });
+
+    // 7. Selector rápido -> conecta WhatsApp y precios.html?plan=...
+    const helperButtons = document.querySelectorAll(".helper-btn");
+    const helperTitle = document.getElementById("helper-title");
+    const helperDesc = document.getElementById("helper-desc");
+    const helperCta = document.getElementById("helper-cta");
+    const helperPriceLink = document.getElementById("helper-price-link");
+
+    helperButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        helperButtons.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        helperTitle.textContent = btn.getAttribute("data-title");
+        helperDesc.textContent = btn.getAttribute("data-desc");
+        helperCta.href = buildWaUrl(btn.getAttribute("data-msg"));
+        helperPriceLink.href = "precios.html?plan=" + encodeURIComponent(btn.getAttribute("data-plan"));
+      });
+    });
+
+    // 8. Modal Compartir
+    const shareModal = document.getElementById("share-modal");
+    const shareClose = document.getElementById("share-close");
+    const shareWaForward = document.getElementById("share-wa-forward");
+    const shareCopy = document.getElementById("share-copy");
+    const shareNative = document.getElementById("share-native");
+    const copyFeedback = document.getElementById("copy-feedback");
+    const qrBox = document.getElementById("qr-box");
+    const qrImg = document.getElementById("qr-img");
+
+    const mensajeRecomendacion = "Te paso la página de Ariel Páez (ClickConecta), programador web. Arma páginas y catálogos simples para negocios: " + URL_SITIO;
+    shareWaForward.href = "https://wa.me/?text=" + encodeURIComponent(mensajeRecomendacion);
+
+    if (QR_IMAGEN && QR_IMAGEN.trim() !== "") {
+      qrImg.addEventListener("load", function () {
+        qrBox.classList.add("visible");
+      });
+      qrImg.addEventListener("error", function () {
+        qrBox.classList.remove("visible");
+      });
+      qrImg.src = QR_IMAGEN;
+    }
+
+    if (navigator.share) {
+      shareNative.style.display = "inline-flex";
+      shareNative.addEventListener("click", function () {
+        navigator.share({
+          title: "ClickConecta | Programador Web",
+          text: "Páginas web claras y catálogos por WhatsApp para negocios.",
+          url: URL_SITIO
+        }).catch(function () {});
+      });
+    }
+
+    function openShare() {
+      copyFeedback.textContent = "";
+      shareModal.classList.add("open");
+    }
+
+    function closeShare() {
+      shareModal.classList.remove("open");
+    }
+
+    document.querySelectorAll("[data-open-share]").forEach(function (el) {
+      el.addEventListener("click", openShare);
+    });
+    shareClose.addEventListener("click", closeShare);
+    shareModal.addEventListener("click", function (e) {
+      if (e.target === shareModal) closeShare();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeShare();
+    });
+
+    shareCopy.addEventListener("click", function () {
+      function confirmarCopia() {
+        copyFeedback.textContent = "¡Enlace copiado! Ya podés pegarlo donde quieras.";
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(URL_SITIO).then(confirmarCopia).catch(copiaFallback);
+      } else {
+        copiaFallback();
+      }
+      function copiaFallback() {
+        const temp = document.createElement("textarea");
+        temp.value = URL_SITIO;
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.focus();
+        temp.select();
+        try {
+          document.execCommand("copy");
+          confirmarCopia();
+        } catch (err) {
+          copyFeedback.textContent = "Enlace: " + URL_SITIO;
+        }
+        document.body.removeChild(temp);
+      }
+    });
+  </script>
+
 </body>
 </html>

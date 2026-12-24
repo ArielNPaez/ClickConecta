@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Valores Orientativos | ClickConecta</title>
+  <meta name="description" content="Valores claros en pesos argentinos (con referencia en dólares) para páginas web, catálogos por WhatsApp, logos y acompañamiento opcional." />
+  <meta name="theme-color" content="#0F355C" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="Valores Orientativos | ClickConecta" />
+  <meta property="og:description" content="Valores orientativos en pesos argentinos (con referencia en USD) para tu página web o catálogo por WhatsApp." />
+  <meta property="og:url" content="https://arielnpaez.github.io/ClickConecta/precios.html" />
+
+  <!-- Favicon SVG integrado (legible en pestañas claras y oscuras) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F355C'/%3E%3Cg transform='translate(49.5 49.5) rotate(-45) scale(1.18)'%3E%3Cellipse cx='0' cy='0' rx='40' ry='19' fill='%2338BDF8'/%3E%3Cellipse cx='0' cy='-1.4' rx='31.5' ry='13.2' fill='%230F355C'/%3E%3Crect x='-7' y='-26' width='14' height='15' rx='1.5' fill='%230F355C'/%3E%3Cpath d='M-1.6 -8.4 Q0 -12.6 1.6 -8.4 L15.6 25.0 Q17.0 28.2 14.0 26.2 L1.8 18.6 Q0 17.4 -1.8 18.6 L-14.0 26.2 Q-17.0 28.2 -15.6 25.0 Z' fill='%230F355C' stroke='%230F355C' stroke-width='6.5' stroke-linejoin='round'/%3E%3Crect x='-4.5' y='-22.2' width='9' height='9' rx='0.9' fill='%23F4B923'/%3E%3Cpath d='M-1.6 -8.4 Q0 -12.6 1.6 -8.4 L15.6 25.0 Q17.0 28.2 14.0 26.2 L1.8 18.6 Q0 17.4 -1.8 18.6 L-14.0 26.2 Q-17.0 28.2 -15.6 25.0 Z' fill='%23FFFFFF'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #FFFFFF;
+      --bg-alt: #F8FAFC;
+      --bg-dark: #0B1120;
+      --brand-navy: #0F355C;
+      --brand-blue: #176BB7;
+      --brand-gold: #F4B923;
+      --text-main: #0B1120;
+      --text-muted: #475569;
+      --primary: #2563EB;
+      --primary-hover: #1D4ED8;
+      --accent: #00D2FF;
+      --green: #16A34A;
+      --green-dark: #15803D;
+      --border: #E2E8F0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* ANIMACIÓN DEL LOGO CLICK CONECTA */
+    .cc-logo-svg {
+      flex-shrink: 0;
+      overflow: visible;
+    }
+
+    .cc-cursor,
+    .cc-spark,
+    .cc-ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .cc-ripple {
+      opacity: 0;
+    }
+
+    @keyframes cc-cursor-click {
+      0%   { transform: translateY(5px); opacity: 0.9; }
+      35%  { transform: translateY(0); opacity: 1; }
+      58%  { transform: translateY(-2px) scale(0.95); }
+      78%  { transform: translateY(0.8px) scale(1); }
+      100% { transform: translateY(0) scale(1); }
+    }
+
+    @keyframes cc-spark-pulse {
+      0%, 50% { transform: scale(1); }
+      62%     { transform: scale(1.38); }
+      85%     { transform: scale(0.95); }
+      100%    { transform: scale(1); }
+    }
+
+    @keyframes cc-ripple-wave {
+      0%, 52% { transform: scale(1); opacity: 0; }
+      60%     { transform: scale(1.1); opacity: 0.92; }
+      100%    { transform: scale(2.8); opacity: 0; }
+    }
+
+    @keyframes cc-hover-press {
+      0%   { transform: translateY(0) scale(1); }
+      45%  { transform: translateY(-2px) scale(0.94); }
+      100% { transform: translateY(0) scale(1); }
+    }
+
+    @keyframes cc-hover-spark {
+      0%   { transform: scale(1); }
+      35%  { transform: scale(1.38); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes cc-hover-ripple {
+      0%   { transform: scale(1); opacity: 0.95; }
+      100% { transform: scale(2.7); opacity: 0; }
+    }
+
+    .cc-logo-svg .cc-cursor {
+      animation: cc-cursor-click 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.15s 1 both;
+    }
+
+    .cc-logo-svg .cc-spark {
+      animation: cc-spark-pulse 1.15s ease-out 0.15s 1 both;
+    }
+
+    .cc-logo-svg .cc-ripple {
+      animation: cc-ripple-wave 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.15s 1 both;
+    }
+
+    .brand-logo:hover .cc-cursor,
+    .footer-brand:hover .cc-cursor {
+      animation: cc-hover-press 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .brand-logo:hover .cc-spark,
+    .footer-brand:hover .cc-spark {
+      animation: cc-hover-spark 0.45s ease-out;
+    }
+
+    .brand-logo:hover .cc-ripple,
+    .footer-brand:hover .cc-ripple {
+      animation: cc-hover-ripple 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cc-logo-svg .cc-cursor,
+      .cc-logo-svg .cc-spark,
+      .cc-logo-svg .cc-ripple,
+      .brand-logo:hover .cc-cursor,
+      .brand-logo:hover .cc-spark,
+      .brand-logo:hover .cc-ripple,
+      .footer-brand:hover .cc-cursor,
+      .footer-brand:hover .cc-spark,
+      .footer-brand:hover .cc-ripple {
+        animation: none !important;
+      }
+    }
+
+    /* ENCABEZADO */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+      gap: 1rem;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.56rem;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.12;
+    }
+
+    .brand-name {
+      font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+      font-weight: 400;
+      font-size: 1.22rem;
+      letter-spacing: 0.015em;
+      color: var(--brand-blue);
+      white-space: nowrap;
+    }
+
+    .brand-name strong {
+      font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+      font-weight: 800;
+      color: var(--brand-navy);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #64748B;
+      margin-top: 0.1rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn-back {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-main);
+      padding: 0.58rem 0.95rem;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn-back:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-nav {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 0.6rem 1.1rem;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 9px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--accent);
+      transition: 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn-nav:hover {
+      background: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    /* CABECERA */
+    .page-intro {
+      padding: 2.8rem 0 2.1rem;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.65rem;
+      background: #EFF6FF;
+      border: 1px solid #DBEAFE;
+      padding: 0.3rem 0.75rem;
+      border-radius: 99px;
+    }
+
+    .page-intro h1 {
+      font-size: clamp(1.85rem, 3.6vw, 2.55rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--bg-dark);
+      margin-bottom: 0.65rem;
+    }
+
+    .page-intro p {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      max-width: 690px;
+    }
+
+    /* RESUMEN RÁPIDO EN PESOS */
+    .quick-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.35rem;
+    }
+
+    .quick-pill {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.85rem;
+      border-radius: 99px;
+      font-size: 0.86rem;
+      color: #334155;
+      font-weight: 500;
+    }
+
+    .quick-pill strong {
+      color: var(--bg-dark);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* SECCIONES */
+    section {
+      padding: 3.5rem 0;
+      scroll-margin-top: 84px;
+    }
+
+    .alt-bg {
+      background: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.2rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.55rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* AVISO DE DÓLAR */
+    .fx-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 0.95rem 1.35rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+      border-left: 4px solid var(--accent);
+      font-size: 0.93rem;
+    }
+
+    .fx-date {
+      color: #CBD5E1;
+      font-size: 0.82rem;
+    }
+
+    /* TARJETAS */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 12px rgba(11, 17, 32, 0.03);
+      position: relative;
+      scroll-margin-top: 96px;
+      transition: box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .card-inner-wide {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .card.featured {
+      border-color: var(--primary);
+    }
+
+    .card.recommended {
+      border: 2.5px solid var(--green);
+      box-shadow: 0 0 0 5px rgba(22, 163, 74, 0.14);
+    }
+
+    .badge {
+      position: absolute;
+      top: -12px;
+      right: 16px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.24rem 0.72rem;
+      border-radius: 99px;
+    }
+
+    .badge-rec {
+      display: none;
+      position: absolute;
+      top: -12px;
+      left: 16px;
+      background: var(--green);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.24rem 0.72rem;
+      border-radius: 99px;
+    }
+
+    .card.recommended .badge-rec {
+      display: inline-block;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 0.45rem;
+      color: var(--bg-dark);
+    }
+
+    .card-desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .card-mini-list {
+      list-style: none;
+      margin-bottom: 1.15rem;
+    }
+
+    .card-mini-list li {
+      position: relative;
+      padding-left: 1.2rem;
+      font-size: 0.89rem;
+      color: #334155;
+      margin-bottom: 0.36rem;
+    }
+
+    .card-mini-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    /* PRECIO CORREGIDO: TODO EL MONTO EN PESOS GRANDE, SOLO ".currency" CHICO */
+    .price-box {
+      padding-top: 0.9rem;
+      margin-top: auto;
+      margin-bottom: 1.15rem;
+      border-top: 1px solid #F1F5F9;
+    }
+
+    .from-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748B;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    .price-ars-main {
+      font-size: clamp(1.68rem, 2.4vw, 2rem);
+      font-weight: 800;
+      color: var(--bg-dark);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .price-ars-main .currency {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #64748B;
+      white-space: nowrap;
+      letter-spacing: 0;
+    }
+
+    .price-usd-ref {
+      font-size: 0.84rem;
+      color: #64748B;
+      font-weight: 600;
+      margin-top: 0.24rem;
+    }
+
+    .btn-card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0.78rem 1rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      border: 1.5px solid var(--primary);
+      color: var(--primary);
+      transition: 0.2s;
+      text-align: center;
+    }
+
+    .btn-card:hover {
+      background: #EFF6FF;
+    }
+
+    .btn-card-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .btn-card-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .legal-note {
+      margin-top: 1.8rem;
+      font-size: 0.88rem;
+      color: #475569;
+      background: #F8FAFC;
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .legal-note a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .help-strip {
+      margin-top: 1.2rem;
+      text-align: center;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .help-strip a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* CIERRE */
+    .cta-box {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 2.8rem 1.75rem;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      margin-bottom: 0.7rem;
+    }
+
+    .cta-box p {
+      color: #CBD5E1;
+      max-width: 540px;
+      margin: 0 auto 1.65rem;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: #FFFFFF;
+      padding: 0.92rem 1.6rem;
+      min-height: 48px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--green-dark);
+    }
+
+    .btn-ghost-dark {
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      padding: 0.9rem 1.45rem;
+      min-height: 48px;
+      border-radius: 11px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-ghost-dark:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      padding: 2.2rem 0;
+      background: #0B1120;
+      color: #94A3B8;
+      text-align: center;
+      font-size: 0.88rem;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .footer-brand-name {
+      font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+      font-weight: 400;
+      font-size: 1.08rem;
+      letter-spacing: 0.02em;
+      color: #60A5FA;
+    }
+
+    .footer-brand-name strong {
+      font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.015em;
+    }
+
+    /* DOCK INFERIOR TABLET Y CELULAR */
+    .tablet-dock {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      background: rgba(11, 17, 32, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 0.45rem 0.5rem calc(0.45rem + env(safe-area-inset-bottom));
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .dock-item {
+      flex: 1;
+      min-height: 46px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.18rem;
+      color: #CBD5E1;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .dock-item svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .dock-wa {
+      color: #4ADE80;
+    }
+
+    /* BALANCE EN ESCRITORIO PARA 5 TARJETAS */
+    @media (min-width: 960px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .card-span-2 {
+        grid-column: span 2;
+      }
+      .card-span-2 .card-inner-wide {
+        display: grid;
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 1.75rem;
+        align-items: center;
+      }
+      .card-span-2 .card-mini-list {
+        margin-bottom: 0;
+      }
+      .card-span-2 .card-action-col {
+        border-left: 1px solid #F1F5F9;
+        padding-left: 1.5rem;
+      }
+      .card-span-2 .price-box {
+        border-top: none;
+        padding-top: 0;
+        margin-top: 0;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .tablet-dock {
+        display: flex;
+      }
+      body {
+        padding-bottom: calc(68px + env(safe-area-inset-bottom));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .btn-nav {
+        display: none;
+      }
+      .cta-actions a {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-name {
+        font-size: 1.06rem;
+      }
+      .cc-logo-svg {
+        width: 36px;
+        height: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-logo" aria-label="Volver a ClickConecta">
+        <svg class="cc-logo-svg" width="42" height="42" viewBox="12 12 76 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <mask id="cc-mask-precios-header" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#FFFFFF"/>
+              <ellipse cx="0" cy="-2.2" rx="34.5" ry="15.4" fill="#000000"/>
+              <rect x="-5.8" y="-26" width="11.6" height="15" rx="1.4" fill="#000000"/>
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#000000" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+            </mask>
+          </defs>
+          <g transform="translate(49.5 49.5) rotate(-45)">
+            <g mask="url(#cc-mask-precios-header)">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#176BB7"/>
+            </g>
+            <rect class="cc-ripple" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="none" stroke="#F4B923" stroke-width="2.2"/>
+            <rect class="cc-spark" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="#F4B923"/>
+            <g class="cc-cursor">
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#0F355C"/>
+            </g>
+          </g>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name"><strong>CLICK</strong> CONECTA</span>
+          <span class="brand-sub">Valores de referencia</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn-back">← Volver</a>
+        <a href="#" data-wa-ariel="Hola Ariel, estuve viendo los valores y quiero consultar por mi negocio" target="_blank" rel="noopener noreferrer" class="btn-nav">Escribime</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PRESENTACIÓN -->
+  <div class="page-intro">
+    <div class="container">
+      <span class="tag">Valores claros de lanzamiento</span>
+      <h1>Precios orientativos en pesos para comercios reales</h1>
+      <p>Tomamos el dólar oficial solo como referencia para que los valores no queden desactualizados, pero siempre te paso el presupuesto final en pesos argentinos y por escrito antes de empezar.</p>
+      <div class="quick-strip">
+        <a href="#plan-logo" class="quick-pill">Imagen: <strong>$<span class="ars-calc" data-usd="100">163.000</span></strong></a>
+        <a href="#plan-puntual" class="quick-pill">Página: <strong>$<span class="ars-calc" data-usd="120">195.000</span> – $<span class="ars-calc" data-usd="220">358.000</span></strong></a>
+        <a href="#plan-catalogo" class="quick-pill">Catálogo WhatsApp: <strong>$<span class="ars-calc" data-usd="260">424.000</span></strong></a>
+        <a href="#plan-pack" class="quick-pill">Combo Marca + Web: <strong>$<span class="ars-calc" data-usd="330">538.000</span></strong></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PLANES -->
+  <section id="planes">
+    <div class="container">
+      <div class="fx-banner">
+        <span>Referencia oficial usada para calcular: <strong>1 USD = $<span id="fx-rate-display">1.628,92</span> ARS</strong></span>
+        <span class="fx-date" id="fx-status-display">Valor de referencia al 20/12/2026</span>
+      </div>
+
+      <div class="grid-3 services-grid">
+        <!-- 1. Logo e imagen -->
+        <div class="card" id="plan-logo" data-plan-id="logo">
+          <span class="badge-rec">Tu opción recomendada</span>
+          <div>
+            <h3>Logo e imagen de tu marca</h3>
+            <p class="card-desc">Para que tus redes, folletos y el local se vean prolijos y fáciles de reconocer.</p>
+            <ul class="card-mini-list">
+              <li>Logo principal y versiones para redes</li>
+              <li>Colores y tipografía definidos</li>
+              <li>Archivos listos para usar o imprimir</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-box">
+              <span class="from-label">Desde</span>
+              <div class="price-ars-main">$<span class="ars-calc" data-usd="100">163.000</span> <span class="currency">ARS</span></div>
+              <div class="price-usd-ref">Ref. USD 100</div>
+            </div>
+            <a href="#" data-wa-ariel="Hola Ariel, quiero consultar por el logo e imagen de mi marca" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar logo e imagen</a>
+          </div>
+        </div>
+
+        <!-- 2. Página puntual -->
+        <div class="card" id="plan-puntual" data-plan-id="puntual">
+          <span class="badge-rec">Tu opción recomendada</span>
+          <div>
+            <h3>Página puntual de presentación</h3>
+            <p class="card-desc">Una sola página clara para mostrar tu servicio o negocio y llevarte directo al WhatsApp.</p>
+            <ul class="card-mini-list">
+              <li>Pensada para celular y computadora</li>
+              <li>Textos simples y botón a WhatsApp</li>
+              <li>Ideal para arrancar rápido</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-box">
+              <span class="from-label">Desde</span>
+              <div class="price-ars-main">$<span class="ars-calc" data-usd="120">195.000</span> <span class="currency">ARS</span></div>
+              <div class="price-usd-ref">Ref. USD 120</div>
+            </div>
+            <a href="#" data-wa-ariel="Hola Ariel, quiero consultar por una página puntual de presentación" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar esta opción</a>
+          </div>
+        </div>
+
+        <!-- 3. Página completa -->
+        <div class="card" id="plan-completa" data-plan-id="completa">
+          <span class="badge-rec">Tu opción recomendada</span>
+          <div>
+            <h3>Página completa para tu negocio</h3>
+            <p class="card-desc">Varias secciones ordenadas (quién sos, servicios, trabajos, horarios y contacto).</p>
+            <ul class="card-mini-list">
+              <li>Múltiples secciones ordenadas</li>
+              <li>Galería de trabajos o ejemplos</li>
+              <li>Mapa, horarios y contacto directo</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-box">
+              <span class="from-label">Desde</span>
+              <div class="price-ars-main">$<span class="ars-calc" data-usd="220">358.000</span> <span class="currency">ARS</span></div>
+              <div class="price-usd-ref">Ref. USD 220</div>
+            </div>
+            <a href="#" data-wa-ariel="Hola Ariel, quiero consultar por una página completa para mi negocio" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar esta opción</a>
+          </div>
+        </div>
+
+        <!-- 4. Catálogo WhatsApp -->
+        <div class="card featured" id="plan-catalogo" data-plan-id="catalogo">
+          <span class="badge-rec">Tu opción recomendada</span>
+          <span class="badge">Más elegida</span>
+          <div>
+            <h3>Catálogo con pedidos por WhatsApp</h3>
+            <p class="card-desc">El cliente mira fotos y precios, arma su pedido y te lo envía listo a tu WhatsApp.</p>
+            <ul class="card-mini-list">
+              <li>Carga inicial de 30 a 50 productos</li>
+              <li>Buscador y categorías simples</li>
+              <li>Sin comisiones ni pagos dentro de la web</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-box">
+              <span class="from-label">Desde</span>
+              <div class="price-ars-main">$<span class="ars-calc" data-usd="260">424.000</span> <span class="currency">ARS</span></div>
+              <div class="price-usd-ref">Ref. USD 260</div>
+            </div>
+            <a href="#" data-wa-ariel="Hola Ariel, me interesa un catálogo con pedidos por WhatsApp" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Consultar catálogo</a>
+          </div>
+        </div>
+
+        <!-- 5. Pack Marca + Web -->
+        <div class="card card-span-2" id="plan-pack" data-plan-id="pack">
+          <span class="badge-rec">Tu opción recomendada</span>
+          <div class="card-inner-wide">
+            <div>
+              <h3>Marca completa + Página o Catálogo</h3>
+              <p class="card-desc">Combo ideal para arrancar o renovarte: armamos tu logo, colores y dejamos lista tu página o catálogo todo parejo.</p>
+              <ul class="card-mini-list">
+                <li>Logo, colores y estilo para redes</li>
+                <li>Página de negocio o catálogo inicial por WhatsApp</li>
+                <li>Todo alineado y listo para compartir desde el primer día</li>
+              </ul>
+            </div>
+            <div class="card-action-col">
+              <div class="price-box">
+                <span class="from-label">Desde</span>
+                <div class="price-ars-main">$<span class="ars-calc" data-usd="330">538.000</span> <span class="currency">ARS</span></div>
+                <div class="price-usd-ref">Ref. USD 330</div>
+              </div>
+              <a href="#" data-wa-ariel="Hola Ariel, me interesa el combo de marca más página o catálogo" target="_blank" rel="noopener noreferrer" class="btn-card">Consultar combo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="help-strip">¿No sabés cuál elegir? <a href="index.html#elegir">Usá el selector rápido de 10 segundos →</a></p>
+
+      <p class="legal-note">
+        <strong>Aclaración importante:</strong> Los valores son orientativos (“desde”) y se acuerdan en pesos argentinos al valor de referencia del día de seña. Si tu local necesita cargar cientos de productos o funciones especiales, armamos un número a medida. Todos los pedidos se coordinan por WhatsApp: no se guardan tarjetas ni datos bancarios en la página, y cobrás directo por los medios que ya usás (<a href="index.html#seguridad">ver por qué</a>). No incluye costos externos opcionales (como dominio “.com.ar” / “.com”).
+      </p>
+    </div>
+  </section>
+
+  <!-- ACOMPAÑAMIENTO MENSUAL OPCIONAL -->
+  <section id="mensual" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Opcional · Sin ataduras</span>
+        <h2>Acompañamiento mensual</h2>
+        <p>Tu página queda tuya igual. Si preferís que yo me encargue de revisarla y actualizarla por vos, podés elegir un plan.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <h3>Plan Esencial</h3>
+            <div class="price-ars-main" style="margin-top: 0.55rem;">$<span class="ars-calc" data-usd="20">33.000</span> <span class="currency">ARS / mes</span></div>
+            <div class="price-usd-ref" style="margin-bottom: 0.95rem;">Ref. USD 20 / mes</div>
+            <ul class="card-mini-list">
+              <li>Revisión general de funcionamiento</li>
+              <li>Actualizaciones preventivas</li>
+              <li>Copias de resguardo periódicas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Plan Profesional</h3>
+            <div class="price-ars-main" style="margin-top: 0.55rem;">$<span class="ars-calc" data-usd="35">57.000</span> <span class="currency">ARS / mes</span></div>
+            <div class="price-usd-ref" style="margin-bottom: 0.95rem;">Ref. USD 35 / mes</div>
+            <ul class="card-mini-list">
+              <li>Todo lo incluido en Esencial</li>
+              <li>Cambios chicos de textos, precios o fotos (con tope acordado)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Plan Integral</h3>
+            <div class="price-ars-main" style="margin-top: 0.55rem;">$<span class="ars-calc" data-usd="60">98.000</span> <span class="currency">ARS / mes</span></div>
+            <div class="price-usd-ref" style="margin-bottom: 0.95rem;">Ref. USD 60 / mes</div>
+            <ul class="card-mini-list">
+              <li>Todo lo incluido en Profesional</li>
+              <li>Prioridad para consultas o problemas</li>
+              <li>Tiempo mensual reservado para mejoras</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <p class="legal-note" style="background: #FFFFFF;">
+        <strong>Nota:</strong> Podés dar de baja el acompañamiento cuando quieras. Antes de empezar te detallo por escrito qué incluye cada plan y los plazos de respuesta.
+      </p>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section>
+    <div class="container">
+      <div class="cta-box">
+        <h2>¿Querés un número exacto para tu caso?</h2>
+        <p>Contame qué hacés y te armo una propuesta clara adaptada a tu negocio.</p>
+        <div class="cta-actions">
+          <a href="#" data-wa-ariel="Hola Ariel, quisiera pedir un presupuesto para mi negocio" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">Pedir presupuesto por WhatsApp</a>
+          <a href="index.html#ejemplos" class="btn-ghost-dark">← Ver ejemplos reales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <a href="index.html" class="footer-brand" aria-label="Volver al inicio ClickConecta">
+        <svg class="cc-logo-svg" width="26" height="26" viewBox="12 12 76 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <mask id="cc-mask-precios-footer" maskUnits="userSpaceOnUse" x="-60" y="-60" width="120" height="120">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#FFFFFF"/>
+              <ellipse cx="0" cy="-2.2" rx="34.5" ry="15.4" fill="#000000"/>
+              <rect x="-5.8" y="-26" width="11.6" height="15" rx="1.4" fill="#000000"/>
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#000000" stroke="#000000" stroke-width="6.5" stroke-linejoin="round"/>
+            </mask>
+          </defs>
+          <g transform="translate(49.5 49.5) rotate(-45)">
+            <g mask="url(#cc-mask-precios-footer)">
+              <ellipse cx="0" cy="0" rx="42" ry="19.5" fill="#38BDF8"/>
+            </g>
+            <rect class="cc-ripple" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="none" stroke="#F4B923" stroke-width="2.2"/>
+            <rect class="cc-spark" x="-3.7" y="-22.2" width="7.4" height="7.4" rx="0.8" fill="#F4B923"/>
+            <g class="cc-cursor">
+              <path d="M -1.5 -8.5 Q 0 -12.6 1.5 -8.5 L 15.2 25.0 Q 16.5 28.0 13.7 26.2 L 1.8 18.8 Q 0 17.7 -1.8 18.8 L -13.7 26.2 Q -16.5 28.0 -15.2 25.0 Z" fill="#FFFFFF"/>
+            </g>
+          </g>
+        </svg>
+        <span class="footer-brand-name"><strong>CLICK</strong> CONECTA</span>
+      </a>
+      <p>Ariel Páez · Programador Web en Ushuaia · Atención presencial y a distancia en toda la Argentina.</p>
+    </div>
+  </footer>
+
+  <!-- BARRA INFERIOR TABLET Y CELULAR -->
+  <nav class="tablet-dock" aria-label="Acceso rápido">
+    <a href="index.html" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      <span>Inicio</span>
+    </a>
+    <a href="#planes" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Planes</span>
+    </a>
+    <a href="#mensual" class="dock-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>Mensual</span>
+    </a>
+    <a href="#" data-wa-ariel="Hola Ariel, vi los precios de ClickConecta y quiero consultar" target="_blank" rel="noopener noreferrer" class="dock-item dock-wa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </nav>
+
+  <script>
+    // =========================================================================
+    // CONFIGURACION
+    // =========================================================================
+    const TELEFONO_WHATSAPP = "5492901000000";
+    const COTIZACION_RESPALDO = 1628.92; // Referencia USD/ARS al 20/12/2026
+    const FECHA_RESPALDO = "20/12/2026";
+
+    // Actualiza enlaces de WhatsApp
+    document.querySelectorAll("[data-wa-ariel]").forEach(function (link) {
+      link.href = "https://wa.me/" + TELEFONO_WHATSAPP + "?text=" + encodeURIComponent(link.getAttribute("data-wa-ariel"));
+    });
+
+    // Resalta la opción elegida desde index.html (?plan=catalogo, puntual, completa, pack, logo)
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const planSeleccionado = (params.get("plan") || "").trim().toLowerCase();
+      if (planSeleccionado) {
+        const card = document.querySelector('[data-plan-id="' + planSeleccionado + '"]');
+        if (card) {
+          card.classList.add("recommended");
+          setTimeout(function () {
+            card.scrollIntoView({ behavior: "smooth", block: "center" });
+          }, 180);
+        }
+      }
+    } catch (e) {}
+
+    // Renderiza valores en pesos redondeados al millar (resumen + tarjetas)
+    function renderizarPrecios(cotizacion, fechaTexto, enVivo) {
+      document.getElementById("fx-rate-display").textContent = cotizacion.toLocaleString("es-AR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+
+      const statusEl = document.getElementById("fx-status-display");
+      statusEl.textContent = enVivo
+        ? "Actualizado en vivo · " + fechaTexto
+        : "Valor de referencia al " + fechaTexto;
+
+      document.querySelectorAll(".ars-calc").forEach(function (el) {
+        const usd = parseFloat(el.getAttribute("data-usd"));
+        const ars = Math.round((usd * cotizacion) / 1000) * 1000;
+        el.textContent = ars.toLocaleString("es-AR");
+      });
+    }
+
+    // 1) Respaldo inmediato (funciona sin internet en un local)
+    renderizarPrecios(COTIZACION_RESPALDO, FECHA_RESPALDO, false);
+
+    // 2) Actualización en vivo (promedio compra/venta oficial)
+    fetch("https://dolarapi.com/v1/dolares/oficial")
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("Sin respuesta");
+        return resp.json();
+      })
+      .then(function (data) {
+        let cotizacion = 0;
+        if (typeof data.compra === "number" && typeof data.venta === "number" && data.compra > 0 && data.venta > 0) {
+          cotizacion = (data.compra + data.venta) / 2;
+        } else if (typeof data.venta === "number" && data.venta > 0) {
+          cotizacion = data.venta;
+        }
+        if (cotizacion > 0) {
+          let fechaTexto = FECHA_RESPALDO;
+          if (data.fechaActualizacion) {
+            const fechaObj = new Date(data.fechaActualizacion);
+            if (!isNaN(fechaObj.getTime())) {
+              fechaTexto = fechaObj.toLocaleDateString("es-AR");
+            }
+          }
+          renderizarPrecios(cotizacion, fechaTexto, true);
+        }
+      })
+      .catch(function () {
+        // Sin señal: mantiene valor de respaldo sin mostrar error
+      });
+  </script>
+
+</body>
+</html>
